@@ -45,7 +45,7 @@ Num | Observation |
 
 ## Starting State
 
-Random position from -0.6 to -0.4
+Random position from -0.6 to -0.4 with no velocity.
 
 ## Episode Termination
 
