@@ -33,10 +33,11 @@ Num | Observation  | Min  | Max
 
 Type: Discrete(3)
 
-Num | Observation  | Min | Max  
-----|--------------|-----|----   
-0   | force on car | -2.0| 2.0
-0   | force on car | -2.0| 2.0
+Num | Observation |
+----|-------------|
+0   | push left   |
+1   | no push     |
+2   | push right  |
 
 ## Reward
 
@@ -44,12 +45,11 @@ Num | Observation  | Min | Max
 
 ## Starting State
 
-Random angle from -pi to pi, and random velocity between -1 and 1
+Random position from -0.6 to -0.4
 
 ## Episode Termination
 
-There is no specified termination.
-Adding a maximum number of steps might be a good idea.
+The episode ends when you read 0.5 position
 
 ## Solved Requirements
 
