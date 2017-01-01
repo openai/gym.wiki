@@ -49,7 +49,7 @@ Random position from -0.6 to -0.4
 
 ## Episode Termination
 
-The episode ends when you read 0.5 position
+The episode ends when you reach 0.5 position
 
 ## Solved Requirements
 
