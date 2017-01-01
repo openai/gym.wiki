@@ -21,7 +21,7 @@ Unknown
 
 ## Observation
 
-Type: Box(1)
+Type: Box(3)
 
 Num | Observation  | Min | Max  
 ----|--------------|-----|----   
