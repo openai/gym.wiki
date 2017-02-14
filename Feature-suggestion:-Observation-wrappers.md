@@ -59,4 +59,4 @@ Example: Stacking four frames (observations).
 
 This can be seen as either the function phi having *state* or that it takes the previous output as input.
 
-If there was no previous state, (like on a call to env.reset()) we would have the observation wrapper do what it needed to do to keep the observation fixed. In the frame stacking case a Box(dim1, dim2, ..., dimN) would be mapped to Box(dim1, dim2, ..., dimN, 4) or Box(4, dim1, dim2, ...., dimN) depending on preference and the output would always have to match the contract by env.observation_space.
+If there was no previous state, (like on a call to env.reset()) we would have the observation wrapper do what it needed to do to keep the observation fixed. In the frame stacking case a Box(dim1, dim2, ..., dimN) would be mapped to Box(4, dim1, dim2, ...., dimN) since the output observation would always have to match the contract of the env.observation_space property.
