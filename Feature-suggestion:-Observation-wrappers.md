@@ -70,6 +70,7 @@ Q: When do we reset our observation wrappers? Should the environment call a rese
 
 ## Prototype class
 
+```
 class ObservationWrapper(object):
     """Observation wrapper base class."""
     def __init__(self, observation_space):
@@ -89,3 +90,4 @@ class ObservationWrapper(object):
     def reset(self):
         """Reset internal state."""
         pass
+```
