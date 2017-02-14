@@ -75,7 +75,6 @@ class ObservationWrapper(object):
     """Observation wrapper base class."""
     def __init__(self, observation_space):
         self._observation_space = observation_space
-        pass
 
     @property
     def observation_space(self):
