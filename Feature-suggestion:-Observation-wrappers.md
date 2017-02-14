@@ -54,7 +54,7 @@ What if the observation wrapper is a "frame stacking" kind of observation?
 
 Example: Stacking four frames (observations).
 
-    phi(x_t) = (x_{t-3}, x_{t-2} x_{t-1}, x_t), where x_k = zeros_like(x_t) for k < 0,
+    phi(x_t) = (x_{t-3}, x_{t-2}, x_{t-1}, x_t), where x_k = zeros_like(x_t) for k < 0,
                                                    or x_k = x_t, for k < 0.
 
 This can be seen as either the function phi having *state* or that it takes the previous output as input.
