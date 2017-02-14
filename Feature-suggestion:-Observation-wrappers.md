@@ -47,6 +47,11 @@ We would use it as follows:
 
 Comments? Ideas?
 
+Comment:
+
+    We might need the observation_space as an input. Say we have an observation wrapper called
+    downscale_2x which downscale an image to half width and half height. The observation_space
+    is not determined fully until we have an input observation_space.
 
 ## Stateful observation wrappers
 
@@ -55,8 +60,32 @@ What if the observation wrapper is a "frame stacking" kind of observation?
 Example: Stacking four frames (observations).
 
     phi(x_t) = (x_{t-3}, x_{t-2}, x_{t-1}, x_t), where x_k = zeros_like(x_t) for k < 0,
-                                                   or x_k = x_t, for k < 0.
+                                                    or x_k = x_t, for k < 0.
 
 This can be seen as either the function phi having *state* or that it takes the previous output as input.
 
 If there was no previous state, (like on a call to env.reset()) we would have the observation wrapper do what it needed to do to keep the observation fixed. In the frame stacking case a Box(dim1, dim2, ..., dimN) would be mapped to Box(4, dim1, dim2, ...., dimN) since the output observation would always have to match the contract of the env.observation_space property.
+
+Q: When do we reset our observation wrappers? Should the environment call a reset() method on the wrappers?
+
+## Prototype class
+
+class ObservationWrapper(object):
+    """Observation wrapper base class."""
+    def __init__(self, observation_space):
+        self._observation_space = observation_space
+        pass
+
+    @property
+    def observation_space(self):
+        return self._observation_space
+
+    def phi(self, observation):
+        # assert observation is an instance of self._observation_space  # input obs. space.
+        output = observation
+        # assert output is an instance of self.observation_space  # output obs. space
+        return output
+
+    def reset(self):
+        """Reset internal state."""
+        pass
