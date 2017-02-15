@@ -93,8 +93,9 @@ class ObservationWrapper(object):
 
 Comment (from @rldotai): 
 
-> One alternative might be to actually wrap the environment in a class (since directly subclassing requires registration and may cause issues).
->  That way, it can override the environment's methods on a case-by-case basis while still presenting the same API (so when downsampling and wrapping frames, the environment provides the correct `Box(...)` observation space).
+> I agree it's probably better to wrap the environment in a class (since directly subclassing requires registration and may cause issues).
+> It's possible to implement such a wrapper so that it overrides the environment's methods on a case-by-case basis while still presenting the same API (so when downsampling and wrapping frames, the environment provides the correct `Box(...)` observation space).
+> It would also be easier to keep track of the metadata in order to ensure reproducibility.
 > The `reset()` method would have to be defined so that it calls the wrapped environment's `reset()` method, and also resets whatever else it is keeping track of (e.g., previous frames).
 > This might be preferable because it is somewhat more general-- for example, it would be really straightforward to alter environments to work at different timescales by overriding `step` so that it executes the selected action for multiple timesteps.
 > 
