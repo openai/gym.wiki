@@ -90,3 +90,16 @@ class ObservationWrapper(object):
         """Reset internal state."""
         pass
 ```
+
+Comment (from @rldotai): 
+
+    One alternative might be to actually wrap the environment in a class (since directly subclassing requires registration and may cause issues).
+    That way, it can override the environment's methods on a case-by-case basis while still presenting the same API (so when downsampling and wrapping frames, the environment provides the correct `Box(...)` observation space).
+    The `reset()` method would have to be defined so that it calls the wrapped environment's `reset()` method, and also resets whatever else it is keeping track of (e.g., previous frames).
+    This might be preferable because it is somewhat more general-- for example, it would be really straightforward to alter environments to work at different timescales by overriding `step` so that it executes the selected action for multiple timesteps.
+
+    Another alternative (which I am somewhat less happy with) is setting up an `Agent` class to interface between the environment and the learning algorithm.
+    In my implementation, the agent has a feature function (phi) which transforms the observation before passing it to the learning algorithm.
+    The problem being that in this case too you have to be careful to call reset on the agent and the environment, which would not be necessary if the environment was wrapped as above.
+    
+    (This wiki entry just popped up on my feed, and having implemented [something similar](https://github.com/rldotai/varcompfa) for benchmarking RL with function approximation I thought to share my experience)
