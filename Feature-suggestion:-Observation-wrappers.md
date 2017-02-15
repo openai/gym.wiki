@@ -95,9 +95,13 @@ Comment (from @rldotai):
 
 > I agree it's probably better to wrap the environment in a class (since directly subclassing requires registration and may cause issues).
 > It's possible to implement such a wrapper so that it overrides the environment's methods on a case-by-case basis while still presenting the same API (so when downsampling and wrapping frames, the environment provides the correct `Box(...)` observation space).
-> It would also be easier to keep track of the metadata in order to ensure reproducibility.
+> 
 > The `reset()` method would have to be defined so that it calls the wrapped environment's `reset()` method, and also resets whatever else it is keeping track of (e.g., previous frames).
 > This might be preferable because it is somewhat more general-- for example, it would be really straightforward to alter environments to work at different timescales by overriding `step` so that it executes the selected action for multiple timesteps.
+>
+> As noted, a problem arises when the transformations to the features have a graph-like structure, where you could end up calling `reset` or `step` multiple times.
+> In that case, it's probably better to define the `phi` function separately in order to avoid that issue.
+> This is easily achievable on a case-by-case basis, but to make it general it would be necessary to work with some sort of algebra over the feature space (e.g., like how TensorFlow determines the shapes of each node in its computation graph).
 > 
 > Another alternative (which I am somewhat less happy with) is setting up an `Agent` class to interface between the environment and the learning algorithm.
 > In my implementation, the agent has a feature function (phi) which transforms the observation before passing it to the learning algorithm.
