@@ -1,5 +1,5 @@
 
-# How to I modify an environment to make it easier to learn?
+# How do I modify an environment to make it easier to learn?
 
 The short answer is: don't. Environments are intended to have various levels of difficulty, in order to benchmark the ability of reinforcement learning agents to solve them. Many of the environments are beyond the current state of the art, so don't expect to solve all of them. (If you do, please [apply](https://openai.com/jobs/)).
 
