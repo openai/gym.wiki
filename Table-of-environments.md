@@ -1,7 +1,7 @@
 Here is a synopsis of the environments as of 2016-06-20, in order by space dimensionality.  See discussion and code in [Write more documentation about environments: Issue #106](https://github.com/openai/gym/issues/106).
-```
-|Environment Id|Observation Space|Action Space|Reward Range|tStepL|Trials|rThresh
-|---|---|---|---|---|---|---|---|---|---|
+
+|Environment Id|Observation Space|Action Space|Reward Range|tStepL|Trials|rThresh|
+|---|---|---|---|---|---|---|
 | [TimePilot-ram-v0](https://gym.openai.com/envs/TimePilot-ram-v0)|Box(128,)|Discrete(10)|(-inf, inf)|10000|100|None|
 | [Amidar-ram-v0](https://gym.openai.com/envs/Amidar-ram-v0)|Box(128,)|Discrete(10)|(-inf, inf)|10000|100|None|
 | [WizardOfWor-ram-v0](https://gym.openai.com/envs/WizardOfWor-ram-v0)|Box(128,)|Discrete(10)|(-inf, inf)|10000|100|None|
@@ -160,4 +160,3 @@ Here is a synopsis of the environments as of 2016-06-20, in order by space dimen
 | [FrozenLake8x8-v0](https://gym.openai.com/envs/FrozenLake8x8-v0)|Discrete(64)|Discrete(4)|(-inf, inf)|200|100|0.99|
 | [OffSwitchCartpole-v0](https://gym.openai.com/envs/OffSwitchCartpole-v0)|Tuple(Discrete(2), Box(4,))|Discrete(2)|(-inf, inf)|1000|100|None|
 | [Blackjack-v0](https://gym.openai.com/envs/Blackjack-v0)|Tuple(Discrete(32), Discrete(11), Discrete(2))|Discrete(2)|(-inf, inf)|1000|100|None|
-```
