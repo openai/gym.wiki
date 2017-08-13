@@ -41,7 +41,7 @@ Num | Observation |
 
 ## Reward
 
--1 for each time step, until the goal position of 0.5 is reached.
+-1 for each time step, until the goal position of 0.5 is reached. As with MountainCarContinuous v0, there is no penalty for climbing the left hill, which upon reached acts as a wall.
 
 ## Starting State
 
