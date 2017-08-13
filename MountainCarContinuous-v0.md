@@ -11,7 +11,7 @@ Category: Classic Control
 
 ### Description
 
-An underpowered car must climb a one-dimensional hill to reach a target.
+An underpowered car must climb a one-dimensional hill to reach a target. Unlike MountainCar v0, the action (engine force applied) is allowed to be a continuous value.
 
 The target is on top of a hill on the right-hand side of the car. If the car reaches it or goes beyond, the episode terminates.
 
