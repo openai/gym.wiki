@@ -99,7 +99,7 @@ Here is a synopsis of the environments as of 2016-06-20, in order by space dimen
 | [Qbert-v0](https://gym.openai.com/envs/Qbert-v0)|Box(210, 160, 3)|Discrete(6)|(-inf, inf)|10000|100|None|
 | [UpNDown-v0](https://gym.openai.com/envs/UpNDown-v0)|Box(210, 160, 3)|Discrete(6)|(-inf, inf)|10000|100|None|
 | [Pong-v0](https://gym.openai.com/envs/Pong-v0)|Box(210, 160, 3)|Discrete(6)|(-inf, inf)|10000|100|None|
-| [Breakout-v0](https://gym.openai.com/envs/Breakout-v0)|Box(210, 160, 3)|Discrete(6)|(-inf, inf)|10000|100|None|
+| [Breakout-v0](https://gym.openai.com/envs/Breakout-v0)|Box(210, 160, 3)|Discrete(4)|(-inf, inf)|10000|100|None|
 | [SpaceInvaders-v0](https://gym.openai.com/envs/SpaceInvaders-v0)|Box(210, 160, 3)|Discrete(6)|(-inf, inf)|10000|100|None|
 | [Phoenix-v0](https://gym.openai.com/envs/Phoenix-v0)|Box(210, 160, 3)|Discrete(8)|(-inf, inf)|10000|100|None|
 | [BeamRider-v0](https://gym.openai.com/envs/BeamRider-v0)|Box(210, 160, 3)|Discrete(9)|(-inf, inf)|10000|100|None|
