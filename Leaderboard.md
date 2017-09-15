@@ -1,6 +1,6 @@
 This page tracks the performance of user algorithms for various tasks in gym. Previously, users can submit their scores directly to [gym.openai.com/envs](https://gym.openai.com/envs/), but it has been decided that a simpler wiki might do this task more efficiently.
 
-This wiki page is a community driven. We encourage you to contribute and modify this page and add your scores and links to your write-ups and code to reproduce your results. We also encourage you to add new tasks with the gym interface, but not in the core gym library (such as roboschool) to this page as well.
+This wiki page is a community driven page. Anyone can edit this page and add to it. We encourage you to contribute and modify this page and add your scores and links to your write-ups and code to reproduce your results. We also encourage you to add new tasks with the gym interface, but not in the core gym library (such as roboschool) to this page as well.
 
 Links to videos can be to youtube, instagram, or other public sources. Write-ups should explain how to reproduce the result, and can be in the form of a simple gist link, blog post, or github repo.
 
