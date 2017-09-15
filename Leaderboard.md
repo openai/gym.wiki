@@ -2,7 +2,7 @@ This page tracks the performance of user algorithms for various tasks in gym. Pr
 
 This wiki page is a community driven page. Anyone can edit this page and add to it. We encourage you to contribute and modify this page and add your scores and links to your write-ups and code to reproduce your results. We also encourage you to add new tasks with the gym interface, but not in the core gym library (such as roboschool) to this page as well.
 
-Links to videos can be to youtube, instagram, or other public sources. Write-ups should explain how to reproduce the result, and can be in the form of a simple gist link, blog post, or github repo.
+Links to videos are optional, but encouraged. Videos can be youtube, instagram, a tweet, or other public links. Write-ups should explain how to reproduce the result, and can be in the form of a simple gist link, blog post, or github repo.
 
 We have begun to copy over the previous performance scores and write-up links over from the the [previous page](https://gym.openai.com/envs/). This is an ongoing effort, and we can use some help.
 
