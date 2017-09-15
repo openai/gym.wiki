@@ -4,3 +4,4 @@ Feel free to jump in and help document how the [OpenAI gym](https://github.com/o
 
 * [FAQ](https://github.com/openai/gym/wiki/FAQ)
 * [Table of environments](https://github.com/openai/gym/wiki/Table-of-environments)
+* [Leaderboard](https://github.com/openai/gym/wiki/Leaderboard)
