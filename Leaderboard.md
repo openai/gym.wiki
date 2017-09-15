@@ -22,7 +22,7 @@ _Walker2d-v1 is an unsolved environment, which means it does not have a specifie
 
 _The robot model is based on work by Erez, Tassa, and Todorov [Erez11]._
 
-| User | 100-Episode Average Score | Write-up | Video (Optional) |
+| User | 100-Episode Average Score | Write-up | Video |
 | --- | --- | --- | --- |
 | [pat-coady](https://github.com/pat-coady/) | 7167.24 | [link](https://gist.github.com/pat-coady/e9aab9b1de85c28f5eff4d55d63db5cf#file-walker2d-ipynb) | [video](https://gym.openai.com/evaluations/eval_ntItD029SsiNvxn0WGJdw/) |
 | [joschu](https://gist.github.com/joschu/) | 5594.75 | [link](https://gist.github.com/joschu/6de0710846dff7230543016fc7639f82#file-2-trpo-scripts-txt) | [video](https://gym.openai.com/evaluations/eval_3KevpXcVQnifFFwGX70xag/) |
