@@ -10,6 +10,22 @@ We have begun to copy over the previous performance scores and write-up links ov
 
 ## Classic control
 
+### CartPole-v0
+
+A pole is attached by an un-actuated joint to a cart, which moves along a frictionless track. The system is controlled by applying a force of +1 or -1 to the cart. The pendulum starts upright, and the goal is to prevent it from falling over. A reward of +1 is provided for every timestep that the pole remains upright. The episode ends when the pole is more than 15 degrees from vertical, or the cart moves more than 2.4 units from the center.
+
+*CartPole-v0 defines "solving" as getting average reward of 195.0 over 100 consecutive trials.*
+
+*This environment corresponds to the version of the cart-pole problem described by Barto, Sutton, and Anderson [Barto83].*
+
+| User         | Episodes before solve | Write-up | Video | 
+|--------------|-----------------------|----------|-------| 
+| [n1try](https://github.com/n1try)        | 85                    | [writeup](https://gist.github.com/n1try/2a6722407117e4d668921fce53845432#file-dqn_cartpole-py)  |       | 
+| [mbalunovic](https://github.com/mbalunovic)   | 306                   | [writeup](https://gist.github.com/mbalunovic/fb7392e2c09b2c3895a354c3ad36497e#file-cartpole_q_network-py)  |       | 
+| [ruippeixotog](https://github.com/ruippeixotog) | 933                   | [writeup](https://gist.github.com/ruippeixotog/cde7cae770e72916e209b915521bb18f#file-cartpole_v0-py)  |       | 
+
+
+
 ## Box2D
 
 ## MuJoCo
