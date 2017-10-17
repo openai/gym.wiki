@@ -24,6 +24,18 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 | [mbalunovic](https://github.com/mbalunovic)   | 306                   | [writeup](https://gist.github.com/mbalunovic/fb7392e2c09b2c3895a354c3ad36497e#file-cartpole_q_network-py)  |       | 
 | [ruippeixotog](https://github.com/ruippeixotog) | 933                   | [writeup](https://gist.github.com/ruippeixotog/cde7cae770e72916e209b915521bb18f#file-cartpole_v0-py)  |       | 
 
+### MountainCar-v0
+
+A car is on a one-dimensional track, positioned between two "mountains". The goal is to drive up the mountain on the right; however, the car's engine is not strong enough to scale the mountain in a single pass. Therefore, the only way to succeed is to drive back and forth to build up momentum.
+
+*MountainCar-v0 defines "solving" as getting average reward of -110.0 over 100 consecutive trials.*
+
+*This problem was first described by Andrew Moore in his PhD thesis [Moore90].*
+
+| User               | Episodes before solve | Write-up | Video | 
+|--------------------|-----------------------|----------|-------| 
+| [jing582](https://github.com/jing582)            | 1119                  |          |       | 
+| [DaveLeongSingapore](https://github.com/DaveLeongSingapore) | 1967                  |          |       | 
 
 
 ## Box2D
