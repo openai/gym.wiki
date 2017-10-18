@@ -37,6 +37,23 @@ A car is on a one-dimensional track, positioned between two "mountains". The goa
 | [jing582](https://github.com/jing582)            | 1119                  |          |       | 
 | [DaveLeongSingapore](https://github.com/DaveLeongSingapore) | 1967                  |          |       | 
 
+### MountainCarContinuous-v0
+
+A car is on a one-dimensional track, positioned between two "mountains". The goal is to drive up the mountain on the right; however, the car's engine is not strong enough to scale the mountain in a single pass. Therefore, the only way to succeed is to drive back and forth to build up momentum. Here, the reward is greater if you spend less energy to reach the goal
+
+Here, this is the continuous version.
+
+*MountainCarContinuous-v0 defines "solving" as getting average reward of 90.0 over 100 consecutive trials.*
+
+*This problem was first described by Andrew Moore in his PhD thesis [Moore90].*
+
+| User                                    | Episodes before solve | Write-up                                                                                        | Video | 
+|-----------------------------------------|-----------------------|-------------------------------------------------------------------------------------------------|-------| 
+| [Ashioto](https://github.com/Ashioto)   | 1                     | [writeup](https://gist.github.com/Ashioto/10ec680395db48ddac1ad848f5f7382c#file-actorcritic-py) |       | 
+| [camigord](https://github.com/camigord) | 18                    | [writeup](https://gist.github.com/camigord/48d193a61c624a20071465bcf3504565#file-readme-md)     |       | 
+| [lirnli](https://github.com/lirnli)     | 33                    | [writeup](https://gist.github.com/lirnli/d46639c867e1a4620fa3002326bd2f1f#file-ddpg-md)         |       | 
+
+
 ### Pendulum-v0
 
 The inverted pendulum swingup problem is a classic problem in the control literature. In this version of the problem, the pendulum starts in a random position, and the goal is to swing it up so it stays upright.
