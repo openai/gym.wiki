@@ -15,9 +15,11 @@ We have begun to copy over the previous performance scores and write-up links ov
 <img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31701291-3b9f3d94-b384-11e7-8ee1-70fb1e7deb63.PNG">
 A pole is attached by an un-actuated joint to a cart, which moves along a frictionless track. The system is controlled by applying a force of +1 or -1 to the cart. The pendulum starts upright, and the goal is to prevent it from falling over. A reward of +1 is provided for every timestep that the pole remains upright. The episode ends when the pole is more than 15 degrees from vertical, or the cart moves more than 2.4 units from the center.
 
-*CartPole-v0 defines "solving" as getting average reward of 195.0 over 100 consecutive trials.*
+* [Environment Details](https://github.com/openai/gym/wiki/CartPole-v0)
 
-*This environment corresponds to the version of the cart-pole problem described by Barto, Sutton, and Anderson [Barto83].*
+* *CartPole-v0 defines "solving" as getting average reward of 195.0 over 100 consecutive trials.*
+
+* *This environment corresponds to the version of the cart-pole problem described by Barto, Sutton, and Anderson [Barto83].*
 
 | User         | Episodes before solve | Write-up | Video | 
 |--------------|-----------------------|----------|-------| 
@@ -30,9 +32,9 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 <img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31701297-3ebf291c-b384-11e7-8289-24f1d392fb48.PNG">
 A car is on a one-dimensional track, positioned between two "mountains". The goal is to drive up the mountain on the right; however, the car's engine is not strong enough to scale the mountain in a single pass. Therefore, the only way to succeed is to drive back and forth to build up momentum.
 
-*MountainCar-v0 defines "solving" as getting average reward of -110.0 over 100 consecutive trials.*
-
-*This problem was first described by Andrew Moore in his PhD thesis [Moore90].*
+* [Environment details](https://github.com/openai/gym/wiki/MountainCar-v0)
+* *MountainCar-v0 defines "solving" as getting average reward of -110.0 over 100 consecutive trials.*
+* *This problem was first described by Andrew Moore in his PhD thesis [Moore90].*
 
 | User               | Episodes before solve | Write-up | Video | 
 |--------------------|-----------------------|----------|-------| 
@@ -46,9 +48,9 @@ A car is on a one-dimensional track, positioned between two "mountains". The goa
 
 Here, this is the continuous version.
 
-*MountainCarContinuous-v0 defines "solving" as getting average reward of 90.0 over 100 consecutive trials.*
-
-*This problem was first described by Andrew Moore in his PhD thesis [Moore90].*
+* [Environment details](https://github.com/openai/gym/wiki/MountainCarContinuous-v0)
+* *MountainCarContinuous-v0 defines "solving" as getting average reward of 90.0 over 100 consecutive trials.*
+* *This problem was first described by Andrew Moore in his PhD thesis [Moore90].*
 
 | User                                    | Episodes before solve | Write-up                                                                                        | Video | 
 |-----------------------------------------|-----------------------|-------------------------------------------------------------------------------------------------|-------| 
@@ -61,7 +63,8 @@ Here, this is the continuous version.
 <img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31701471-726f54c0-b385-11e7-9f05-5c50f2affbb4.PNG">
 The inverted pendulum swingup problem is a classic problem in the control literature. In this version of the problem, the pendulum starts in a random position, and the goal is to swing it up so it stays upright.
 
-*Pendulum-v0 is an unsolved environment, which means it does not have a specified reward threshold at which it's considered solved.*
+* [Environment details](https://github.com/openai/gym/wiki/Pendulum-v0)
+* *Pendulum-v0 is an unsolved environment, which means it does not have a specified reward threshold at which it's considered solved.*
 
 | User                                        | Best 100-episode performance | Write-up                                                                                            | Video | 
 |---------------------------------------------|------------------------------|-----------------------------------------------------------------------------------------------------|-------| 
