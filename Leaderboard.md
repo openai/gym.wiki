@@ -80,9 +80,8 @@ The inverted pendulum swingup problem is a classic problem in the control litera
 <img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31702728-c2b8db88-b38d-11e7-8d1e-d15450303bdd.PNG">
 Landing pad is always at coordinates (0,0). Coordinates are the first two numbers in state vector. Reward for moving from the top of the screen to landing pad and zero speed is about 100..140 points. If lander moves away from landing pad it loses reward back. Episode finishes if the lander crashes or comes to rest, receiving additional -100 or +100 points. Each leg ground contact is +10. Firing main engine is -0.3 points each frame. Solved is 200 points. Landing outside landing pad is possible. Fuel is infinite, so an agent can learn to fly and then land on its first attempt. Four discrete actions available: do nothing, fire left orientation engine, fire main engine, fire right orientation engine.
 
-*LunarLander-v2 defines "solving" as getting average reward of 200 over 100 consecutive trials.*
-
-*by @olegklimov*
+* *LunarLander-v2 defines "solving" as getting average reward of 200 over 100 consecutive trials.*=
+* *by @olegklimov*
 
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
@@ -93,15 +92,27 @@ Landing pad is always at coordinates (0,0). Coordinates are the first two number
 <img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31702845-786ae5a2-b38e-11e7-8a8c-0952bf6490c0.PNG">
 Reward is given for moving forward, total 300+ points up to the far end. If the robot falls, it gets -100. Applying motor torque costs a small amount of points, more optimal agent will get better score. State consists of hull angle speed, angular velocity, horizontal speed, vertical speed, position of joints and joints angular speed, legs contact with ground, and 10 lidar rangefinder measurements. There's no coordinates in the state vector.
 
-*BipedalWalker-v2 defines "solving" as getting average reward of 300 over 100 consecutive trials.*
-
-*by @olegklimov*
+* *BipedalWalker-v2 defines "solving" as getting average reward of 300 over 100 consecutive trials.*
+* *by @olegklimov*
 
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
 | [koltafrickenfer](https://github.com/koltafrickenfer) | N/A                   | [writeup](https://gist.github.com/koltafrickenfer/7465e70d0f0f34581eda42d8342318d0#file-gistfile1-txt) |       | 
 | [alirezamika](https://github.com/alirezamika)         | N/A                   | [writeup](https://gist.github.com/alirezamika/c7144e4961708ef3481e0b5c34c38600#file-bipedal-es-gist)   |       | 
 | [404akhan](https://github.com/404akhan)               | N/A                   | [writeup](https://gist.github.com/404akhan/44f39c9a13f28d59d0000ab8bdb22e21#file-bipedal-py)           |       | 
+
+### CarRacing-v0
+
+<img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31704419-298c707e-b396-11e7-8858-b9041db8198e.PNG">
+Easiest continuous control task to learn from pixels, a top-down racing environment. Discreet control is reasonable in this environment as well, on/off discretisation is fine. State consists of 96x96 pixels. Reward is -0.1 every frame and +1000/N for every track tile visited, where N is the total number of tiles in track. For example, if you have finished in 732 frames, your reward is 1000 - 0.1*732 = 926.8 points. Episode finishes when all tiles are visited. Some indicators shown at the bottom of the window and the state RGB buffer. From left to right: true speed, four ABS sensors, steering wheel position, gyroscope.
+
+* by @olegklimov
+* *CarRacing-v0 defines "solving" as getting average reward of 900 over 100 consecutive trials.*
+
+| User                                  | Episodes before solve | Write-up                                                                                                                               | Video | 
+|---------------------------------------|-----------------------|----------------------------------------------------------------------------------------------------------------------------------------|-------| 
+| [lmclupr](https://github.com/lmclupr) | N/A                   | [writeup](https://gist.github.com/lmclupr/b35c89b2f8f81b443166e88b787b03ab#file-race-car-cv2-nn-network-td0-15-possible-actions-ipynb) |       | 
+
 
 ## MuJoCo
 
