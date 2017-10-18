@@ -101,6 +101,20 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 | [alirezamika](https://github.com/alirezamika)         | N/A                   | [writeup](https://gist.github.com/alirezamika/c7144e4961708ef3481e0b5c34c38600#file-bipedal-es-gist)   |       | 
 | [404akhan](https://github.com/404akhan)               | N/A                   | [writeup](https://gist.github.com/404akhan/44f39c9a13f28d59d0000ab8bdb22e21#file-bipedal-py)           |       | 
 
+### BipedalWalkerHardcore-v2
+
+
+<img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31704513-996d6a56-b396-11e7-8a05-5bd45b35d352.PNG">
+Hardcore version with ladders, stumps, pitfalls. Time limit is increased due to obstacles. Reward is given for moving forward, total 300+ points up to the far end. If the robot falls, it gets -100. Applying motor torque costs a small amount of points, more optimal agent will get better score. State consists of hull angle speed, angular velocity, horizontal speed, vertical speed, position of joints and joints angular speed, legs contact with ground, and 10 lidar rangefinder measurements. There's no coordinates in the state vector.
+
+* *BipedalWalkerHardcore-v2 defines "solving" as getting average reward of 300 over 100 consecutive trials.*
+
+| User                                            | Episodes before solve | Write-up                                                                                                                 | Video | 
+|-------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------------------------|-------| 
+| [DollarAkshay](https://github.com/DollarAkshay) | N/A                   | [writeup](https://gist.github.com/DollarAkshay/0453d8ef144b2dd35056180229ec42f4#file-openai_bipedalwalkerhardcore_v2-py) |       | 
+| [ryogrid](https://github.com/ryogrid)           | N/A                   | [writeup](https://gist.github.com/ryogrid/f344aa0909c5eda5ecbf95d3ccbd99f7#file-ai_gym_dqn-py)                           |       | 
+
+
 ### CarRacing-v0
 
 <img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31704419-298c707e-b396-11e7-8858-b9041db8198e.PNG">
