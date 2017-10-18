@@ -72,6 +72,34 @@ The inverted pendulum swingup problem is a classic problem in the control litera
 
 ## Box2D
 
+### LunarLander-v2
+
+<img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31702728-c2b8db88-b38d-11e7-8d1e-d15450303bdd.PNG">
+Landing pad is always at coordinates (0,0). Coordinates are the first two numbers in state vector. Reward for moving from the top of the screen to landing pad and zero speed is about 100..140 points. If lander moves away from landing pad it loses reward back. Episode finishes if the lander crashes or comes to rest, receiving additional -100 or +100 points. Each leg ground contact is +10. Firing main engine is -0.3 points each frame. Solved is 200 points. Landing outside landing pad is possible. Fuel is infinite, so an agent can learn to fly and then land on its first attempt. Four discrete actions available: do nothing, fire left orientation engine, fire main engine, fire right orientation engine.
+
+*LunarLander-v2 defines "solving" as getting average reward of 200 over 100 consecutive trials.*
+
+*by @olegklimov*
+
+| User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
+|-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
+| [koltafrickenfer](https://github.com/koltafrickenfer) | 499474                | [writeup](https://gist.github.com/koltafrickenfer/7465e70d0f0f34581eda42d8342318d0#file-gistfile1-txt) |       | 
+
+### BipedalWalker-v2
+
+<img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31702845-786ae5a2-b38e-11e7-8a8c-0952bf6490c0.PNG">
+Reward is given for moving forward, total 300+ points up to the far end. If the robot falls, it gets -100. Applying motor torque costs a small amount of points, more optimal agent will get better score. State consists of hull angle speed, angular velocity, horizontal speed, vertical speed, position of joints and joints angular speed, legs contact with ground, and 10 lidar rangefinder measurements. There's no coordinates in the state vector.
+
+*BipedalWalker-v2 defines "solving" as getting average reward of 300 over 100 consecutive trials.*
+
+*by @olegklimov*
+
+| User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
+|-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
+| [koltafrickenfer](https://github.com/koltafrickenfer) | N/A                   | [writeup](https://gist.github.com/koltafrickenfer/7465e70d0f0f34581eda42d8342318d0#file-gistfile1-txt) |       | 
+| [alirezamika](https://github.com/alirezamika)         | N/A                   | [writeup](https://gist.github.com/alirezamika/c7144e4961708ef3481e0b5c34c38600#file-bipedal-es-gist)   |       | 
+| [404akhan](https://github.com/404akhan)               | N/A                   | [writeup](https://gist.github.com/404akhan/44f39c9a13f28d59d0000ab8bdb22e21#file-bipedal-py)           |       | 
+
 ## MuJoCo
 
 ### Walker2d-v1
@@ -93,3 +121,4 @@ _The robot model is based on work by Erez, Tassa, and Todorov [Erez11]._
 ## Roboschool
 
 ## Doom
+
