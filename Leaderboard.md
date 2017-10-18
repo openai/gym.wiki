@@ -37,6 +37,18 @@ A car is on a one-dimensional track, positioned between two "mountains". The goa
 | [jing582](https://github.com/jing582)            | 1119                  |          |       | 
 | [DaveLeongSingapore](https://github.com/DaveLeongSingapore) | 1967                  |          |       | 
 
+### Pendulum-v0
+
+The inverted pendulum swingup problem is a classic problem in the control literature. In this version of the problem, the pendulum starts in a random position, and the goal is to swing it up so it stays upright.
+
+*Pendulum-v0 is an unsolved environment, which means it does not have a specified reward threshold at which it's considered solved.*
+
+| User                                        | Best 100-episode performance | Write-up                                                                                            | Video | 
+|---------------------------------------------|------------------------------|-----------------------------------------------------------------------------------------------------|-------| 
+| [heerad](https://github.com/heerad)         | -134.48 ± 9.07               | [writeup](https://gist.github.com/heerad/1983d50c6657a55298b67e69a2ceeb44#file-ddpg-pendulum-v0-py) |       | 
+| [ThyrixYang](https://github.com/ThyrixYang) | -136.16 ± 11.97              | [writeup](https://gist.github.com/ThyrixYang/0422de21ed1aa7de29f2c946eff78faf#file-cem_pendulum-py) |       | 
+| [lirnli](https://github.com/lirnli)         | -152.24 ± 10.87              | [writeup](https://gist.github.com/lirnli/de83ef1cdf57b9ac030cc30aa231102f#file-ddpg-pendulum-v0-md) |       | 
+
 
 ## Box2D
 
