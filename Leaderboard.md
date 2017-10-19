@@ -135,9 +135,8 @@ Easiest continuous control task to learn from pixels, a top-down racing environm
 <img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31702336-36cd4606-b38b-11e7-9b59-4d5018de8572.PNG">
 Make a two-dimensional bipedal robot walk forward as fast as possible.
 
-_Walker2d-v1 is an unsolved environment, which means it does not have a specified reward threshold at which it's considered solved._
-
-_The robot model is based on work by Erez, Tassa, and Todorov [Erez11]._
+* *Walker2d-v1 is an unsolved environment, which means it does not have a specified reward threshold at which it's considered solved.*
+* *The robot model is based on work by Erez, Tassa, and Todorov [Erez11].*
 
 | User | 100-Episode Average Score | Write-up | Video |
 | --- | --- | --- | --- |
