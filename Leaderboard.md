@@ -146,6 +146,20 @@ _The robot model is based on work by Erez, Tassa, and Todorov [Erez11]._
 | [songrotek](https://github.com/songrotek) | 1222.12 | [link](https://gist.github.com/songrotek/72a901b4570006f84a98dfa295555e75#file-ddpg) | [video](https://gym.openai.com/evaluations/eval_JYZtl35TryxzjnhJJIWA/) |
 | [your name](https://github.com/your_github_name) | your score | [link](https://github.com/your_github_name/write_up) | [video](https://instagram.com/your_video/) |
 
+### Ant-v1
+
+<img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31752126-30384f76-b43e-11e7-94b9-2b32b52abe85.PNG">
+Make a four-legged creature walk forward as fast as possible.
+
+* *Ant-v1 defines "solving" as getting average reward of 6000.0 over 100 consecutive trials.*
+* *This task originally appeared in [Schulman15].*
+
+| User                                      | Episodes before solve | Write-up                                                                                            | Video | 
+|-------------------------------------------|-----------------------|-----------------------------------------------------------------------------------------------------|-------| 
+| [pat-coady](https://github.com/pat-coady) | 69154                 | [writeup](https://gist.github.com/pat-coady/bac60888f011199aad72d2f1e6f5a4fa#file-ant-ipynb)        |       | 
+| [joschu](https://github.com/joschu)       | N/A                   | [writeup](https://gist.github.com/joschu/f8c5e6ba94d8bbd8c13ee2fbd6c4a604#file-1-cem-v1-writeup-md) |       | 
+
+
 ## Roboschool
 
 ## Doom
