@@ -158,6 +158,22 @@ Make a four-legged creature walk forward as fast as possible.
 | [pat-coady](https://github.com/pat-coady) | 69154                 | [writeup](https://gist.github.com/pat-coady/bac60888f011199aad72d2f1e6f5a4fa#file-ant-ipynb)        |       | 
 | [joschu](https://github.com/joschu)       | N/A                   | [writeup](https://gist.github.com/joschu/f8c5e6ba94d8bbd8c13ee2fbd6c4a604#file-1-cem-v1-writeup-md) |       | 
 
+## PyGame Learning Environment
+
+### FlappyBird-v0
+<img align="right" height="200" src="https://user-images.githubusercontent.com/8510097/31752540-4e2cf6f6-b440-11e7-9186-852fa5b93ccf.PNG">
+This environment adapts a game from the PyGame Learning Environment (PLE) (http://pygame-learning-environment.readthedocs.io/en/latest/). To run it, you will need to install gym-ple from https://github.com/lusob/gym-ple.
+
+Flappybird is a side-scrolling game where the agent must successfully navigate through gaps between pipes. The up arrow causes the bird to accelerate upwards. If the bird makes contact with the ground or pipes, or goes above the top of the screen, the game is over. For each pipe it passes through it gains a positive reward of +1. Each time a terminal state is reached it receives a negative reward of -1.
+
+* *FlappyBird-v0 is an unsolved environment, which means it does not have a specified reward threshold at which it's considered solved.*
+* *by @lusob*
+
+| User                                              | Best 100-episode performance | Write-up                                                                                         | Video | 
+|---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|-------| 
+| [andreimuntean](https://github.com/andreimuntean) | 261.12 ± 2.61                | [writeup](https://gist.github.com/andreimuntean/4357873dcbcb33657a667f3688cef5b2#file-readme-md) |       | 
+| [chuchro3](https://github.com/chuchro3)           | 62.26 ± 7.81                 | [writeup](https://gist.github.com/chuchro3/eb454a8e2a5e96e536938e2d6f050fa0#file-flappybird-dqn) |       | 
+
 
 ## Roboschool
 
