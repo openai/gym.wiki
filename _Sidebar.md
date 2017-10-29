@@ -9,6 +9,6 @@
   * [MountainCarContinuous-v0](https://github.com/openai/gym/wiki/MountainCarContinuous-v0)
 * [FAQ](https://github.com/openai/gym/wiki/FAQ)
 * [Resources](https://github.com/openai/gym/wiki/Learning-resources)
-* Misc
-  * [Feature req: Wrapper info](https://github.com/openai/gym/wiki/Feature-suggestion:-Observation-wrappers)
-  * [Feature req: Wrapper Q&A](https://github.com/openai/gym/wiki/QA--for-experimental-feature:-Wrappers)
+* Feature Requests
+  * [Wrapper info](https://github.com/openai/gym/wiki/Feature-suggestion:-Observation-wrappers)
+  * [Wrapper Q&A](https://github.com/openai/gym/wiki/QA--for-experimental-feature:-Wrappers)
