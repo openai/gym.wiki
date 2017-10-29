@@ -1,10 +1,12 @@
 ## Overview
 
 ### Details
-Name: CartPole-v0  
-Category: Classic Control  
-[Environment Page](https://gym.openai.com/envs/CartPole-v0)  
-[Algorithms Page](https://gym.openai.com/algorithms?groups=classic_control)
+* Name: CartPole-v0  
+* Category: Classic Control
+* [Leaderboard Page](https://github.com/openai/gym/wiki/Leaderboard#cartpole-v0)
+* Old links:
+  * [Environment Page](https://gym.openai.com/envs/CartPole-v0)  
+  * [Algorithms Page](https://gym.openai.com/algorithms?groups=classic_control)
 
 ### Description
 A pole is attached by an un-actuated joint to a cart, which moves along a frictionless track. The pendulum starts upright, and the goal is to prevent it from falling over by increasing and reducing the cart's velocity.
