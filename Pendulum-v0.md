@@ -4,10 +4,12 @@
 
 ### Details
 
-Name: Pendulum-v0  
-Category: Classic Control  
-[Environment Page](https://gym.openai.com/envs/Pendulum-v0)  
-[Algorithms Page](https://gym.openai.com/algorithms?groups=classic_control) 
+* Name: Pendulum-v0
+* Category: Classic Control  
+* [Leaderboard Page](https://github.com/openai/gym/wiki/Leaderboard#pendulum-v0)
+* Old links:
+  * [Environment Page](https://gym.openai.com/envs/Pendulum-v0)
+  * [Algorithms Page](https://gym.openai.com/algorithms?groups=classic_control)
 
 ### Description
 
