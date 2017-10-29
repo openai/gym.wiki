@@ -4,10 +4,12 @@
 
 ### Details
 
-Name: MountainCarContinuous-v0  
-Category: Classic Control  
-[Environment Page](https://gym.openai.com/envs/MountainCarContinuous-v0)  
-[Algorithms Page](https://gym.openai.com/algorithms?groups=classic_control) 
+* Name: MountainCarContinuous-v0  
+* Category: Classic Control  
+* [Leaderboard Page](https://github.com/openai/gym/wiki/Leaderboard#mountaincarcontinuous-v0)
+* Old links:
+  * [Environment Page](https://gym.openai.com/envs/MountainCarContinuous-v0)  
+  * [Algorithms Page](https://gym.openai.com/algorithms?groups=classic_control) 
 
 ### Description
 
