@@ -72,6 +72,29 @@ The inverted pendulum swingup problem is a classic problem in the control litera
 | [ThyrixYang](https://github.com/ThyrixYang) | -136.16 ± 11.97              | [writeup](https://gist.github.com/ThyrixYang/0422de21ed1aa7de29f2c946eff78faf#file-cem_pendulum-py) |       | 
 | [lirnli](https://github.com/lirnli)         | -152.24 ± 10.87              | [writeup](https://gist.github.com/lirnli/de83ef1cdf57b9ac030cc30aa231102f#file-ddpg-pendulum-v0-md) |       | 
 
+### Acrobot-v1
+<img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/32645660-4117b140-c59d-11e7-8290-43ed1b384dac.PNG">
+
+The acrobot system includes two joints and two links, where the joint between the two links is actuated. Initially, the links are hanging downwards, and the goal is to swing the end of the lower link up to a given height.
+
+* *Acrobot-v1* is an unsolved environment, which means it does not have a specified reward threshold at which it's considered solved.*
+* *The acrobot was first described by Sutton [Sutton96]. We are using the version from RLPy [Geramiford15], which uses Runge-Kutta integration for better accuracy.*
+
+
+| User               | Best 100-episode performance | Write-up | Video | 
+|--------------------|------------------------------|----------|-------| 
+| mallochio          | -42.37 ± 4.83                |          |       | 
+| MontrealAI         | -65.63 ± 0.58                |          |       | 
+| lirnli             | -72.09 ± 1.15                |          |       | 
+| tsdaemon           | -77.87 ± 1.54                |          |       | 
+| a7b23              | -80.68 ± 1.18                |          |       | 
+| DaveLeongSingapore | -84.02 ± 1.46                |          |       | 
+| loicmarie          | -99.18 ± 2.60                |          |       | 
+| simonoso           | -113.66 ± 5.15               |          |       | 
+| alebac             | -427.26 ± 15.02              |          |       | 
+| mehdimerai         | -500.00 ± 0.00               |          |       | 
+
+
 
 ## Box2D
 
