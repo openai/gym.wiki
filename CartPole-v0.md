@@ -44,7 +44,7 @@ Reward is 1 for every step taken, including the termination step
 All observations are assigned a uniform random value between ±0.05
 
 ### Episode Termination
-1. Pole Angle is more than ±20.9°
+1. Pole Angle is more than ±12°
 2. Cart Position is more than ±2.4 (center of the cart reaches the edge of the display)
 3. Episode length is greater than 200
 
