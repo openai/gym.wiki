@@ -115,6 +115,7 @@ Landing pad is always at coordinates (0,0). Coordinates are the first two number
 <img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31702845-786ae5a2-b38e-11e7-8a8c-0952bf6490c0.PNG">
 Reward is given for moving forward, total 300+ points up to the far end. If the robot falls, it gets -100. Applying motor torque costs a small amount of points, more optimal agent will get better score. State consists of hull angle speed, angular velocity, horizontal speed, vertical speed, position of joints and joints angular speed, legs contact with ground, and 10 lidar rangefinder measurements. There's no coordinates in the state vector.
 
+* [Environment Details](https://github.com/openai/gym/wiki/BipedalWalker-v2)
 * *BipedalWalker-v2 defines "solving" as getting average reward of 300 over 100 consecutive trials.*
 * *by @olegklimov*
 
