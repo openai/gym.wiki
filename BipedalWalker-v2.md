@@ -9,7 +9,7 @@
 
 ### Description
 
-Get a 2D biped walker to walk trough rough terrain.
+Get a 2D biped walker to walk through rough terrain.
 
 ### Environment
 
@@ -33,7 +33,7 @@ Num   | Observation                |  Min   |   Max  | Mean
 11    | knee_joint_2_angle         |  -inf  |  +inf  |  -
 12    | knee_joint_2_speed         |  -inf  |  +inf  |  -
 13    | leg_2_ground_contact_flag  |  0     |  1     |  -
-14-23 | 10 lider readings          |  -inf  |  +inf  |  -
+14-23 | 10 lidar readings          |  -inf  |  +inf  |  -
 
 
 ## Actions
@@ -56,7 +56,7 @@ Random position upright and mostly straight legs.
 
 ## Episode Termination
 
-The episode ends when The robot body touches ground or the robot reaches far right side of the environment.
+The episode ends when the robot body touches ground or the robot reaches far right side of the environment.
 
 ## Solved Requirements
 
