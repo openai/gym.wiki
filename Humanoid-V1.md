@@ -1,5 +1,5 @@
 ## Overview
-
+Incomplete page. Please contribute if you can. Use [this file](https://github.com/openai/gym/blob/master/gym/envs/mujoco/assets/humanoid.xml) to get hint
 
 
 ### Details
@@ -23,7 +23,7 @@ Num   | Observation                |  Min   |   Max  | Mean
 
 ## Actions
 
-Type: Box(4) - Torque control
+Type: Box(17) - Torque control
 
 Num | Name                 | [Gear](http://www.mujoco.org/book/modeling.html) | 
 ----|----------------------|-------|
