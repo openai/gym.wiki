@@ -45,7 +45,6 @@ Num    | Observation                                     |  Min    |   Max   | M
   19   | left_shoulder_1 (rotation)                      | -85     | +60     | 0
   20   | left_shoulder_2 (rotation)                      | -85     | +60     | 0
   21   | left_elbow (rotation)                           | -90     | +50     | 0
-
 22:45  | qvel (velocity of joints)                       | unknown | unknown | unknown
 45:185 | cinert (center of mass based inertia)           | unknown | unknown | unknown
 185:269| cvel (center of mass based velocity)            | unknown | unknown | unknown
