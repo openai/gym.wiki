@@ -1,5 +1,7 @@
 ## Overview
-Incomplete page. Please contribute if you can. Use [this file](https://github.com/openai/gym/blob/master/gym/envs/mujoco/assets/humanoid.xml) and this [file](http://www.mujoco.org/book/source/mjdata.h)to get hint
+Incomplete page. Please contribute if you can. Use [this file](https://github.com/openai/gym/blob/master/gym/envs/mujoco/assets/humanoid.xml) and [this file](http://www.mujoco.org/book/source/mjdata.h) to get hint
+
+Get your quaternion conversion straight. It is active Hamiltonian convention. See [this site](https://www.euclideanspace.com/maths/geometry/rotations/conversions/eulerToQuaternion/steps/index.htm) for clarification.
 
 
 ### Details
@@ -15,12 +17,35 @@ Make a three-dimensional bipedal robot walk forward as fast as possible, without
 ### Environment
 
 ## Observation
+The openai gym environment hides first 2 dimensions of `qpos` returned by MoJoCo. The correspond to `x` and `y` co-ordinate of the robot root (abdomen). The reason is these quantity can grow boundlessly and their absolute value do not carry any significance. If you want to obtain the full state just use `env.env.state_vector()` and you will get a 47 dimensional vector containing `qpos` and `qvel`. reffer to `mujoco_env.py`. All the joint angles are in degrees.
 
 Type: Box(376)
 
 Num    | Observation                                     |  Min    |   Max   | Mean
 -------|-------------------------------------------------|---------|---------|-------
-0:22   | qpos (position of joints)                       | unknown | unknown | unknown
+  0    | root_z (Position)                               | -inf    | +inf    | 1.4
+  1    | root_w (global orientation quaternion)          | -1      | +1      | 1
+  2    | root_x (global orientation quaternion)          | -1      | +1      | 0
+  3    | root_y (global orientation quaternion)          | -1      | +1      | 0
+  4    | root_z (global orientation quaternion)          | -1      | +1      | 0
+  5    | abdomen_z (rotation)                            | -45     | +45     | 0
+  6    | abdomen_y (rotation)                            | -75     | +30     | 0
+  7    | abdomen_x (rotation)                            | -35     | +35     | 0
+  8    | right_hip_x (rotation)                          | -25     | +5      | 0
+  9    | right_hip_z (rotation)                          | -60     | +35     | 0
+  10   | right_hip_y (rotation)                          | -110    | +20     | 0
+  11   | right_knee (rotation)                           | -160    | -2      | 0
+  12   | left_hip_x (rotation)                           | -25     | +5      | 0
+  13   | left_hip_z (rotation)                           | -60     | +35     | 0
+  14   | left_hip_y (rotation)                           | -110    | +20     | 0
+  15   | left_knee (rotation)                            | -160    | -2      | 0
+  16   | right_shoulder_1 (rotation)                     | -85     | +60     | 0
+  17   | right_shoulder_2 (rotation)                     | -85     | +60     | 0
+  18   | right_elbow (rotation)                          | -90     | +50     | 0
+  19   | left_shoulder_1 (rotation)                      | -85     | +60     | 0
+  20   | left_shoulder_2 (rotation)                      | -85     | +60     | 0
+  21   | left_elbow (rotation)                           | -90     | +50     | 0
+
 22:45  | qvel (velocity of joints)                       | unknown | unknown | unknown
 45:185 | cinert (center of mass based inertia)           | unknown | unknown | unknown
 185:269| cvel (center of mass based velocity)            | unknown | unknown | unknown
@@ -56,7 +81,7 @@ Num | Name                 | [Gear](http://www.mujoco.org/book/modeling.html) |
 Reward is given for ... To be completed
 
 ## Starting State
-To be completed
+`qpos = [0, 0, 1.4, 1, 0, 0 ... 0]` and `qvel = np.zeros((23,))`
 
 ## Episode Termination
 
