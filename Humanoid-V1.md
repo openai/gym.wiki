@@ -1,5 +1,5 @@
 ## Overview
-Incomplete page. Please contribute if you can. Use [this file](https://github.com/openai/gym/blob/master/gym/envs/mujoco/assets/humanoid.xml) to get hint
+Incomplete page. Please contribute if you can. Use [this file](https://github.com/openai/gym/blob/master/gym/envs/mujoco/assets/humanoid.xml) and this [file](http://www.mujoco.org/book/source/mjdata.h)to get hint
 
 
 ### Details
@@ -18,8 +18,14 @@ Make a three-dimensional bipedal robot walk forward as fast as possible, without
 
 Type: Box(376)
 
-Num   | Observation                |  Min   |   Max  | Mean
-------|----------------------------|--------|--------|------   
+Num    | Observation                                     |  Min    |   Max   | Mean
+-------|-------------------------------------------------|---------|---------|-------
+0:22   | qpos (position of joints)                       | unknown | unknown | unknown
+22:45  | qvel (velocity of joints)                       | unknown | unknown | unknown
+45:185 | cinert (center of mass based inertia)           | unknown | unknown | unknown
+185:269| cvel (center of mass based velocity)            | unknown | unknown | unknown
+269:292| qfrac_actuator (actuator force)                 | unknown | unknown | unknown
+292:376| cfrac_ext (center of mass based external force) | unknown | unknown | unknown
 
 ## Actions
 
