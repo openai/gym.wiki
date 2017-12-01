@@ -51,6 +51,8 @@ Num    | Observation                                     |  Min    |   Max   | M
 269:292| qfrac_actuator (actuator force)                 | unknown | unknown | unknown
 292:376| cfrac_ext (center of mass based external force) | unknown | unknown | unknown
 
+**shoulder_1** swings hand parallel to the direction in which the body is facing.
+
 ## Actions
 
 Type: Box(17) - Torque control
