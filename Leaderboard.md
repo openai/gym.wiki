@@ -108,7 +108,7 @@ Landing pad is always at coordinates (0,0). Coordinates are the first two number
 
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
-| [koltafrickenfer](https://github.com/koltafrickenfer) | 499474                | [writeup](https://gist.github.com/koltafrickenfer/7465e70d0f0f34581eda42d8342318d0#file-gistfile1-txt) |       | 
+| [koltafrickenfer](https://github.com/koltafrickenfer) | 499474                | [writeup](https://gist.github.com/koltafrickenfer/7465e70d0f0f34581eda42d8342318d0#file-gistfile1-txt) |  [youtube](https://www.youtube.com/watch?v=EZ5rxSCGUw4)     | 
 
 ### BipedalWalker-v2
 
@@ -121,7 +121,7 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
-| [koltafrickenfer](https://github.com/koltafrickenfer) | N/A                   | [writeup](https://gist.github.com/koltafrickenfer/7465e70d0f0f34581eda42d8342318d0#file-gistfile1-txt) |       | 
+| [koltafrickenfer](https://github.com/koltafrickenfer) | N/A                   | [writeup](https://gist.github.com/koltafrickenfer/7465e70d0f0f34581eda42d8342318d0#file-gistfile1-txt) | [youtube](https://www.youtube.com/watch?v=kq5GK4zndHw)      | 
 | [alirezamika](https://github.com/alirezamika)         | N/A                   | [writeup](https://gist.github.com/alirezamika/c7144e4961708ef3481e0b5c34c38600#file-bipedal-es-gist)   |       | 
 | [404akhan](https://github.com/404akhan)               | N/A                   | [writeup](https://gist.github.com/404akhan/44f39c9a13f28d59d0000ab8bdb22e21#file-bipedal-py)           |       | 
 
