@@ -197,7 +197,7 @@ Flappybird is a side-scrolling game where the agent must successfully navigate t
 |---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|-------| 
 | [andreimuntean](https://github.com/andreimuntean) | 261.12 ± 2.61                | [writeup](https://gist.github.com/andreimuntean/4357873dcbcb33657a667f3688cef5b2#file-readme-md) |       | 
 | [chuchro3](https://github.com/chuchro3)           | 62.26 ± 7.81                 | [writeup](https://gist.github.com/chuchro3/eb454a8e2a5e96e536938e2d6f050fa0#file-flappybird-dqn) |       | 
-| [warmar](https://github.com/warmar)           | 62.26 ± 7.81                 | [writeup](https://github.com/warmar/AIExam2018/blob/master/README.md) | [video1](https://youtu.be/NeGO07zwkHM) [video2](https://youtu.be/B6Rk3b-ZgBE)       | 
+| [warmar](https://github.com/warmar)           | 11.28 ± 14.25                 | [writeup](https://github.com/warmar/AIExam2018/blob/master/README.md) | [video1](https://youtu.be/NeGO07zwkHM) [video2](https://youtu.be/B6Rk3b-ZgBE)       | 
 
 
 ## Roboschool
