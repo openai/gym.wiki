@@ -200,6 +200,11 @@ Flappybird is a side-scrolling game where the agent must successfully navigate t
 | [warmar](https://github.com/warmar)           | 11.28 ± 14.25                 | [writeup](https://github.com/warmar/AIExam2018/blob/master/README.md) | [video1](https://youtu.be/NeGO07zwkHM) [video2](https://youtu.be/B6Rk3b-ZgBE)       | 
 
 ## Snake-v0
+
+Snake is a game where the agent must maneuver a line which grows in length each time food is touched by the head of the segment. The line follows the previous paths taken which eventually become obstacles for the agent to avoid.
+
+The food is randomly spawned inside of the valid window while checking it does not make contact with the snake body.
+
 | User                                              | Best 100-episode performance | Write-up                                                                                         | Video | 
 |---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|-------| 
 | [carsonprindle](https://github.com/carsonprindle) | .44 ± .04            | [writeup](https://github.com/carsonprindle/OpenAIExam2018) |       | 
