@@ -199,6 +199,10 @@ Flappybird is a side-scrolling game where the agent must successfully navigate t
 | [chuchro3](https://github.com/chuchro3)           | 62.26 ± 7.81                 | [writeup](https://gist.github.com/chuchro3/eb454a8e2a5e96e536938e2d6f050fa0#file-flappybird-dqn) |       | 
 | [warmar](https://github.com/warmar)           | 11.28 ± 14.25                 | [writeup](https://github.com/warmar/AIExam2018/blob/master/README.md) | [video1](https://youtu.be/NeGO07zwkHM) [video2](https://youtu.be/B6Rk3b-ZgBE)       | 
 
+## Snake-v0
+| User                                              | Best 100-episode performance | Write-up                                                                                         | Video | 
+|---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|-------| 
+| [carsonprindle](https://github.com/carsonprindle) | .44 ± .04            | [writeup](https://github.com/carsonprindle/OpenAIExam2018) |       | 
 
 ## Roboschool
 
