@@ -211,5 +211,9 @@ The food is randomly spawned inside of the valid window while checking it does n
 
 ## Roboschool
 
+Roboschool provides new OpenAI Gym environments for controlling robots in simulation. Eight of these environments serve as free alternatives to pre-existing MuJoCo implementations, re-tuned to produce more realistic motion. We also include several new, challenging environments.
+
+Roboschool also makes it easy to train multiple agents together in the same environment.
+
 ## Doom
 
