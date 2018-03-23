@@ -108,7 +108,8 @@ Landing pad is always at coordinates (0,0). Coordinates are the first two number
 
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
-| [koltafrickenfer](https://github.com/koltafrickenfer) | 499474                | [writeup](https://gist.github.com/koltafrickenfer/7465e70d0f0f34581eda42d8342318d0#file-gistfile1-txt) |  [youtube](https://www.youtube.com/watch?v=EZ5rxSCGUw4)     | 
+| [JamesUnicomb](https://github.com/JamesUnicomb)       | 2100                  | [writeup](https://github.com/JamesUnicomb/ReinforcementLearning/blob/master/PolicyGradients/LunarLander.py) | [video](https://www.youtube.com/watch?v=gdfSkWu2aio)   |
+| [koltafrickenfer](https://github.com/koltafrickenfer) | 499474                | [writeup](https://gist.github.com/koltafrickenfer/7465e70d0f0f34581eda42d8342318d0#file-gistfile1-txt) |  [youtube](https://www.youtube.com/watch?v=EZ5rxSCGUw4)     |
 
 ### BipedalWalker-v2
 
