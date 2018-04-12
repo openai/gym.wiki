@@ -23,6 +23,7 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 
 | User         | Episodes before solve | Write-up | Video | 
 |--------------|-----------------------|----------|-------| 
+| [MisterTea](https://github.com/MisterTea), [econti](https://github.com/econti)        | 24                    | [writeup](https://github.com/facebookresearch/BlueWhale)  |       | 
 | [n1try](https://github.com/n1try)        | 85                    | [writeup](https://gist.github.com/n1try/2a6722407117e4d668921fce53845432#file-dqn_cartpole-py)  |       | 
 | [JamesUnicomb](https://github.com/JamesUnicomb) | 145               | [writeup](https://github.com/JamesUnicomb/ReinforcementLearning/blob/master/DynaQLearning/CartPole.py)  | [video](https://www.youtube.com/watch?v=9-BVscTVvlw) |
 | [mbalunovic](https://github.com/mbalunovic)   | 306                   | [writeup](https://gist.github.com/mbalunovic/fb7392e2c09b2c3895a354c3ad36497e#file-cartpole_q_network-py)  |       | 
