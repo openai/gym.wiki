@@ -36,7 +36,7 @@ Num | Observation  | Min | Max
 
 Type: Box(1)
 
-Num | Observation  | Min | Max  
+Num | Action  | Min | Max  
 ----|--------------|-----|----   
 0   | Joint effort | -2.0| 2.0
 
