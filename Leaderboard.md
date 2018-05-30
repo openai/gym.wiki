@@ -23,6 +23,7 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 
 | User         | Episodes before solve | Write-up | Video | 
 |--------------|-----------------------|----------|-------| 
+| [TeaPearce](https://github.com/TeaPearce/RL_Cart_Pole_Speed_Run), [nanastassacos](https://github.com/nanastassacos)        | 16                    | [writeup](https://github.com/TeaPearce/RL_Cart_Pole_Speed_Run)  |       [video](https://www.youtube.com/watch?v=3yRsn5M5Q28) | 
 | [MisterTea](https://github.com/MisterTea), [econti](https://github.com/econti)        | 24                    | [writeup](https://github.com/facebookresearch/BlueWhale)  |       | 
 | [n1try](https://github.com/n1try)        | 85                    | [writeup](https://gist.github.com/n1try/2a6722407117e4d668921fce53845432#file-dqn_cartpole-py)  |       | 
 | [ceteke](https://github.com/ceteke)        | 99                    | [writeup](https://github.com/ceteke/RL/blob/master/Approximation/Linear%20Sarsa.ipynb)  |       | 
