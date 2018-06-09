@@ -25,7 +25,7 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 |--------------|-----------------------|----------|-------| 
 | [TeaPearce](https://github.com/TeaPearce/RL_Cart_Pole_Speed_Run), [nanastassacos](https://github.com/nanastassacos)        | 16                    | [writeup](https://github.com/TeaPearce/RL_Cart_Pole_Speed_Run)  |       [video](https://www.youtube.com/watch?v=3yRsn5M5Q28) | 
 | [MisterTea](https://github.com/MisterTea), [econti](https://github.com/econti)        | 24                    | [writeup](https://github.com/facebookresearch/BlueWhale)  |       | 
-| [SurenderHarsha](https://github.com/SurenderHarsha/OpenAIGym-Cartpole-Evolution-)        |1-40                  |[writeup](https://github.com/SurenderHarsha/OpenAIGym-Cartpole-Evolution-)|       |
+| [SurenderHarsha](https://github.com/SurenderHarsha/OpenAIGym-Cartpole-Evolution-)        |40                  |[writeup](https://github.com/SurenderHarsha/OpenAIGym-Cartpole-Evolution-)|       |
 | [n1try](https://github.com/n1try)        | 85                    | [writeup](https://gist.github.com/n1try/2a6722407117e4d668921fce53845432#file-dqn_cartpole-py)  |       | 
 | [ceteke](https://github.com/ceteke)        | 99                    | [writeup](https://github.com/ceteke/RL/blob/master/Approximation/Linear%20Sarsa.ipynb)  |       | 
 | [JamesUnicomb](https://github.com/JamesUnicomb) | 145               | [writeup](https://github.com/JamesUnicomb/ReinforcementLearning/blob/master/DynaQLearning/CartPole.py)  | [video](https://www.youtube.com/watch?v=9-BVscTVvlw) |
