@@ -207,6 +207,29 @@ Flappybird is a side-scrolling game where the agent must successfully navigate t
 | [chuchro3](https://github.com/chuchro3)           | 62.26 ± 7.81                 | [writeup](https://gist.github.com/chuchro3/eb454a8e2a5e96e536938e2d6f050fa0#file-flappybird-dqn) |       | 
 | [warmar](https://github.com/warmar)           | 11.28 ± 14.25                 | [writeup](https://github.com/warmar/AIExam2018/blob/master/README.md) | [video1](https://youtu.be/NeGO07zwkHM) [video2](https://youtu.be/B6Rk3b-ZgBE)       | 
 
+## Atari Games
+### Breakout-v0
+| User                                              | Best 100-episode performance | Write-up                                                                                         | 
+|---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|
+| ppwwyyxx | 760.07 ± 18.37                | [writeup](https://github.com/tensorpack/tensorpack/tree/master/examples/A3C-Gym) |
+
+### Pong-v0
+| User                                              | Best 100-episode performance | Write-up                                                                                         | 
+|---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|
+| ppwwyyxx | 20.81 ± 0.04                | [writeup](https://github.com/tensorpack/tensorpack/tree/master/examples/A3C-Gym) |
+
+### MsPacman-v0
+| User                                              | Best 100-episode performance | Write-up                                                                                         | 
+|---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|
+| ppwwyyxx | 5738.30 ± 171.99                | [writeup](https://github.com/tensorpack/tensorpack/tree/master/examples/A3C-Gym) |
+
+### Seaquest-v0
+| User                                              | Best 100-episode performance | Write-up                                                                                         | 
+|---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|
+| ppwwyyxx | 50209 ± 2440.07                | [writeup](https://github.com/tensorpack/tensorpack/tree/master/examples/A3C-Gym) |
+
+
+
 ## Snake-v0
 
 Snake is a game where the agent must maneuver a line which grows in length each time food is touched by the head of the segment. The line follows the previous paths taken which eventually become obstacles for the agent to avoid.
