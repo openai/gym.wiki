@@ -252,4 +252,5 @@ This task was introduced in [Dietterich2000] to illustrate some issues in hierar
 
 | User         | 100 Episodes Best Average Reward | Write-up | Video | 
 |--------------|----------------------------------|----------|-------|
+|[jo4x962k7JL](https://github.com/jo4x962k7JL)|9.600 | [writeup](https://github.com/jo4x962k7JL/OpenAI-Gym-Taxi-v2/blob/master/Taxi-v2.ipynb)| |
 |[Cihan Soylu](https://github.com/CihanSoylu)|9.423 | [writeup](https://github.com/CihanSoylu/OpenAIGym-Taxi-v2-env/blob/master/Taxi-v2.ipynb)| |
