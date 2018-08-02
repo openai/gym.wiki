@@ -35,7 +35,7 @@ Num | Observation  | Min  | Max
 
 Type: Discrete(3)
 
-Num | Observation |
+Num | Action|
 ----|-------------|
 0   | push left   |
 1   | no push     |
