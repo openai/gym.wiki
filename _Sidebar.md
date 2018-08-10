@@ -13,6 +13,7 @@
   * [Pong-v0](https://github.com/openai/gym/wiki/Leaderboard#pong-v0)
   * [MsPacman-v0](https://github.com/openai/gym/wiki/Leaderboard#mspacman-v0)
   * [Seaquest-v0](https://github.com/openai/gym/wiki/Leaderboard#seaquest-v0)
+  * [LunarLanderV2](https://github.com/openai/gym/wiki/Leaderboard#lunarlander-v2)
 * [FAQ](https://github.com/openai/gym/wiki/FAQ)
 * [Resources](https://github.com/openai/gym/wiki/Learning-resources)
 * Feature Requests
