@@ -31,7 +31,7 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 | [ceteke](https://github.com/ceteke)        | 99                    | [writeup](https://github.com/ceteke/RL/blob/master/Approximation/Linear%20Sarsa.ipynb)  |       |
 |[manikanta](https://github.com/manikantanallagatla)      | 100          |[writeup](https://github.com/manikantanallagatla/openai-cartpole-v0)    |[video](https://github.com/manikantanallagatla/openai-cartpole-v0/blob/master/openaicartpole.mp4)          |
 | [JamesUnicomb](https://github.com/JamesUnicomb) | 145               | [writeup](https://github.com/JamesUnicomb/ReinforcementLearning/blob/master/DynaQLearning/CartPole.py)  | [video](https://www.youtube.com/watch?v=9-BVscTVvlw) |
-| [Harshit Singh Lodha](https://github.com/harshitandro) | 265               | [writeup](https://github.com/harshitandro/Deep-Q-Network)  | [video](https://github.com/harshitandro/Deep-Q-Network/blob/master/results/agent_play/agentplay_CartPole-v0_1534607382.5808585.gif) |
+| [Harshit Singh Lodha](https://github.com/harshitandro) | 265               | [writeup](https://github.com/harshitandro/Deep-Q-Network)  | [gif](https://github.com/harshitandro/Deep-Q-Network/blob/master/results/agent_play/agentplay_CartPole-v0_1534607382.5808585.gif) |
 | [mbalunovic](https://github.com/mbalunovic)   | 306                   | [writeup](https://gist.github.com/mbalunovic/fb7392e2c09b2c3895a354c3ad36497e#file-cartpole_q_network-py)  |       | 
 | [ruippeixotog](https://github.com/ruippeixotog) | 933                   | [writeup](https://gist.github.com/ruippeixotog/cde7cae770e72916e209b915521bb18f#file-cartpole_v0-py)  |       | 
 ### MountainCar-v0
@@ -45,7 +45,7 @@ A car is on a one-dimensional track, positioned between two "mountains". The goa
 
 | User               | Episodes before solve | Write-up | Video | 
 |--------------------|-----------------------|----------|-------| 
-| [Harshit Singh Lodha](https://github.com/harshitandro) | 643               | [writeup](https://github.com/harshitandro/Deep-Q-Network)  | [video](https://github.com/harshitandro/Deep-Q-Network/blob/master/results/agent_play/agentplay_MountainCar-v0_1534667457.5695965.gif) |
+| [Harshit Singh Lodha](https://github.com/harshitandro) | 643               | [writeup](https://github.com/harshitandro/Deep-Q-Network)  | [gif](https://github.com/harshitandro/Deep-Q-Network/blob/master/results/agent_play/agentplay_MountainCar-v0_1534667457.5695965.gif) |
 | [jing582](https://github.com/jing582)            | 1119                  |          |       | 
 | [DaveLeongSingapore](https://github.com/DaveLeongSingapore) | 1967                  |          |       | 
 
