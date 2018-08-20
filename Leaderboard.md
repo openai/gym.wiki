@@ -116,6 +116,7 @@ Landing pad is always at coordinates (0,0). Coordinates are the first two number
 
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
+| [Daniel Barbosa](https://github.com/danielnbarbosa)    | 726                  | [writeup](https://github.com/danielnbarbosa/angela) | [gif](https://github.com/danielnbarbosa/angela/blob/master/results/lunarlander.gif) |
 | [Ruslan Miftakhov](https://github.com/RMiftakhov)    | 814                  | [writeup](https://github.com/RMiftakhov/LunarLander-v2-drlnd) | [gif](https://github.com/RMiftakhov/LunarLander-v2-drlnd/blob/master/LunarLander.gif) |
 | [Ollie Graham](https://github.com/Cozmo25)    | 987                  | [writeup](https://github.com/Cozmo25/openai-lunar-lander-v2) | [gif](https://media.giphy.com/media/cXRdX62pnY4gU0USxg/giphy.gif) |
 | [Udacity DRLND Team](https://www.udacity.com/course/deep-reinforcement-learning-nanodegree--nd893) | 1504 | [writeup](https://github.com/udacity/deep-reinforcement-learning/blob/master/dqn/solution/Deep_Q_Network_Solution.ipynb)| [gif](https://user-images.githubusercontent.com/10624937/42135612-cbff24aa-7d12-11e8-9b6c-2b41e64b3bb0.gif) |
