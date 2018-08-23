@@ -116,6 +116,7 @@ Landing pad is always at coordinates (0,0). Coordinates are the first two number
 
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
+| [Christoph Powazny](https://github.com/cpow-89)    | 658                  | [writeup](https://github.com/cpow-89/Extended-Deep-Q-Learning-For-Open-AI-Gym-Environments) | [gif](https://raw.githubusercontent.com/cpow-89/Extended-Deep-Q-Learning-For-Open-AI-Gym-Environments/master/images/Lunar_Lander_v2.gif) |
 | [Daniel Barbosa](https://github.com/danielnbarbosa)    | 726                  | [writeup](https://github.com/danielnbarbosa/angela) | [gif](https://github.com/danielnbarbosa/angela/blob/master/results/lunarlander.gif) |
 | [Ruslan Miftakhov](https://github.com/RMiftakhov)    | 814                  | [writeup](https://github.com/RMiftakhov/LunarLander-v2-drlnd) | [gif](https://github.com/RMiftakhov/LunarLander-v2-drlnd/blob/master/LunarLander.gif) |
 | [Ollie Graham](https://github.com/Cozmo25)    | 987                  | [writeup](https://github.com/Cozmo25/openai-lunar-lander-v2) | [gif](https://media.giphy.com/media/cXRdX62pnY4gU0USxg/giphy.gif) |
