@@ -94,6 +94,7 @@ The acrobot system includes two joints and two links, where the joint between th
 |--------------------|------------------------------|----------|-------| 
 | mallochio          | -42.37 ± 4.83                |          |       | 
 | MontrealAI         | -65.63 ± 0.58                |          |       | 
+| Daniel Barbosa     | -67.18                       | [writeup](https://github.com/danielnbarbosa/angela)         |       |
 | lirnli             | -72.09 ± 1.15                |          |       | 
 | tsdaemon           | -77.87 ± 1.54                |          |       | 
 | a7b23              | -80.68 ± 1.18                |          |       | 
