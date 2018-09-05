@@ -152,6 +152,7 @@ Hardcore version with ladders, stumps, pitfalls. Time limit is increased due to 
 
 | User                                            | Episodes before solve | Write-up                                                                                                                 | Video | 
 |-------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------------------------|-------| 
+| [chitianqilin] (https://github.com/chitianqilin)|47956                  | [writeup](https://github.com/InsectRobotics/DynamicSynapseSimplifiedPublic/tree/master/DynamicSynapseSimplified)         | [Youtube] (https://youtu.be/B7mLVY1NKgI)
 | [DollarAkshay](https://github.com/DollarAkshay) | N/A                   | [writeup](https://gist.github.com/DollarAkshay/0453d8ef144b2dd35056180229ec42f4#file-openai_bipedalwalkerhardcore_v2-py) |       | 
 | [ryogrid](https://github.com/ryogrid)           | N/A                   | [writeup](https://gist.github.com/ryogrid/f344aa0909c5eda5ecbf95d3ccbd99f7#file-ai_gym_dqn-py)                           |       | 
 
