@@ -137,6 +137,7 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
+| [chitianqilin] (https://github.com/chitianqilin)|47956                  | [writeup](https://github.com/InsectRobotics/DynamicSynapseSimplifiedPublic/tree/master/DynamicSynapseSimplified)         | [Youtube] (https://youtu.be/B7mLVY1NKgI)
 | [koltafrickenfer](https://github.com/koltafrickenfer) | N/A                   | [writeup](https://gist.github.com/koltafrickenfer/7465e70d0f0f34581eda42d8342318d0#file-gistfile1-txt) | [youtube](https://www.youtube.com/watch?v=kq5GK4zndHw)      | 
 | [alirezamika](https://github.com/alirezamika)         | N/A                   | [writeup](https://gist.github.com/alirezamika/c7144e4961708ef3481e0b5c34c38600#file-bipedal-es-gist)   |       | 
 | [404akhan](https://github.com/404akhan)               | N/A                   | [writeup](https://gist.github.com/404akhan/44f39c9a13f28d59d0000ab8bdb22e21#file-bipedal-py)           |       | 
@@ -152,7 +153,7 @@ Hardcore version with ladders, stumps, pitfalls. Time limit is increased due to 
 
 | User                                            | Episodes before solve | Write-up                                                                                                                 | Video | 
 |-------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------------------------|-------| 
-| [chitianqilin] (https://github.com/chitianqilin)|47956                  | [writeup](https://github.com/InsectRobotics/DynamicSynapseSimplifiedPublic/tree/master/DynamicSynapseSimplified)         | [Youtube] (https://youtu.be/B7mLVY1NKgI)
+
 | [DollarAkshay](https://github.com/DollarAkshay) | N/A                   | [writeup](https://gist.github.com/DollarAkshay/0453d8ef144b2dd35056180229ec42f4#file-openai_bipedalwalkerhardcore_v2-py) |       | 
 | [ryogrid](https://github.com/ryogrid)           | N/A                   | [writeup](https://gist.github.com/ryogrid/f344aa0909c5eda5ecbf95d3ccbd99f7#file-ai_gym_dqn-py)                           |       | 
 
