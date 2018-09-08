@@ -119,19 +119,12 @@ Landing pad is always at coordinates (0,0). Coordinates are the first two number
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
 | [Christoph Powazny](https://github.com/cpow-89)    | 658                  | [writeup](https://github.com/cpow-89/Extended-Deep-Q-Learning-For-Open-AI-Gym-Environments) | [gif](https://raw.githubusercontent.com/cpow-89/Extended-Deep-Q-Learning-For-Open-AI-Gym-Environments/master/images/Lunar_Lander_v2.gif) |
-
 | [Daniel Barbosa](https://github.com/danielnbarbosa)    | 674                  | [writeup](https://github.com/danielnbarbosa/angela) | [gif](https://github.com/danielnbarbosa/angela/blob/master/results/lunarlander.gif) |
-
 | [Ruslan Miftakhov](https://github.com/RMiftakhov)    | 814                  | [writeup](https://github.com/RMiftakhov/LunarLander-v2-drlnd) | [gif](https://github.com/RMiftakhov/LunarLander-v2-drlnd/blob/master/LunarLander.gif) |
-
 | [Ollie Graham](https://github.com/Cozmo25)    | 987                  | [writeup](https://github.com/Cozmo25/openai-lunar-lander-v2) | [gif](https://media.giphy.com/media/cXRdX62pnY4gU0USxg/giphy.gif) |
-
 | [Nikhil Barhate](https://github.com/nikhilbarhate99)    | 1500           | [writeup](https://github.com/nikhilbarhate99/Actor-Critic) | [gif](https://github.com/nikhilbarhate99/Actor-Critic/blob/master/gif/1.gif) |
-
 | [Udacity DRLND Team](https://www.udacity.com/course/deep-reinforcement-learning-nanodegree--nd893) | 1504 | [writeup](https://github.com/udacity/deep-reinforcement-learning/blob/master/dqn/solution/Deep_Q_Network_Solution.ipynb)| [gif](https://user-images.githubusercontent.com/10624937/42135612-cbff24aa-7d12-11e8-9b6c-2b41e64b3bb0.gif) |
-
 | [JamesUnicomb](https://github.com/JamesUnicomb)       | 2100                  | [writeup](https://github.com/JamesUnicomb/ReinforcementLearning/blob/master/PolicyGradients/LunarLander.py) | [video](https://www.youtube.com/watch?v=gdfSkWu2aio)   |
-
 | [koltafrickenfer](https://github.com/koltafrickenfer) | 499474                | [writeup](https://gist.github.com/koltafrickenfer/7465e70d0f0f34581eda42d8342318d0#file-gistfile1-txt) |  [youtube](https://www.youtube.com/watch?v=EZ5rxSCGUw4)     |
 
 ### BipedalWalker-v2
