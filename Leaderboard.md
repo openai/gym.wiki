@@ -266,6 +266,7 @@ This task was introduced in [Dietterich2000] to illustrate some issues in hierar
 |--------------|----------------------------------|----------|-------|
 |[giskmov](https://github.com/giskmov)|9.700 | [writeup](https://github.com/giskmov/OpenAI-Gym-Taxi-v2/blob/master/taxi_v2_97.ipynb)| |
 |[jo4x962k7JL](https://github.com/jo4x962k7JL)|9.600 | [writeup](https://github.com/jo4x962k7JL/OpenAI-Gym-Taxi-v2/blob/master/Taxi-v2.ipynb)| |
+|[ksankar](https://github.com/xsankar?tab=repositories) |9.530 | [writeup] (https://github.com/xsankar/OpenAI-Taxi-V2/blob/master/agent.py) ||
 |[Herimiaina ANDRIA-NTOANINA](https://github.com/kotogasy)|9.446|[writeup](https://github.com/kotogasy/OpenAI-Gym-Taxi-v2/blob/master/openai-gym-taxi-v2.ipynb)| |
 |[Cihan Soylu](https://github.com/CihanSoylu)|9.423 | [writeup](https://github.com/CihanSoylu/OpenAIGym-Taxi-v2-env/blob/master/Taxi-v2.ipynb)|
 |[mostoo45](https://github.com/mostoo45)|9.492 | [writeup](https://github.com/mostoo45/lab-taxi/blob/master/taxi_2.ipynb)| |
