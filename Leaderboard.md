@@ -67,7 +67,7 @@ Here, this is the continuous version.
 | [Ashioto](https://github.com/Ashioto)   | 1                     | [writeup](https://gist.github.com/Ashioto/10ec680395db48ddac1ad848f5f7382c#file-actorcritic-py) |       | 
 | [camigord](https://github.com/camigord) | 18                    | [writeup](https://gist.github.com/camigord/48d193a61c624a20071465bcf3504565#file-readme-md)     |       | 
 | [lirnli](https://github.com/lirnli)     | 33                    | [writeup](https://gist.github.com/lirnli/d46639c867e1a4620fa3002326bd2f1f#file-ddpg-md)         |       | 
-| [khev](https://github.com/Khev/RL-practice-keras)     | 130                    | [writeup](https://github.com/Khev/RL-practice-keras/tree/master/DDPG)         |   [video](https://github.com/Khev/RL-practice-keras/blob/master/DDPG/movies/mountain_trained.gif)| 
+| [khev](https://github.com/Khev/RL-practice-keras/blob/master/DDPG/writeup_for_openai.ipynb)     | 130                    | [writeup](https://github.com/Khev/RL-practice-keras/tree/master/DDPG)         |   [video](https://github.com/Khev/RL-practice-keras/blob/master/DDPG/movies/mountain_trained.gif)| 
 
 
 ### Pendulum-v0
