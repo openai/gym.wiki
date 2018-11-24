@@ -144,7 +144,7 @@ Landing pad is always at coordinates (0,0). Coordinates are the first two number
  
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
-| [BS Haney](https://github.com/Bhaney44/OpenAI_Lunar_Lander_B)    | 100                  | [writeup](https://github.com/Bhaney44/OpenAI_Lunar_Lander_B) | [YouTube](https://www.youtube.com/watch?v=NgsG9abpFrg) |
+| [BS Haney](https://github.com/Bhaney44)    | 100                  | [writeup](https://github.com/Bhaney44/OpenAI_Lunar_Lander_B) | [YouTube](https://www.youtube.com/watch?v=vb15JFOEtLg) |
 
 
 
