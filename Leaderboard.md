@@ -103,7 +103,7 @@ The acrobot system includes two joints and two links, where the joint between th
 | MontrealAI         | -60.82 ± 0.06                |          |       | 
 | Daniel Barbosa     | -67.18                       | [writeup](https://github.com/danielnbarbosa/angela)         |       |
 | lirnli             | -72.09 ± 1.15                |          |       | 
-| [BS Haney](https://github.com/Bhaney44)   | -72.2              | [writeup](https://github.com/Bhaney44/Acrobot/tree/master) |   [YouTube](https://www.youtube.com/watch?v=7x5KrtiOaCM&feature=youtu.be)   | 
+| [BS Haney](https://github.com/Bhaney44)   | -72.2              | [Write-up](https://github.com/Bhaney44/Acrobot/tree/master) |   [YouTube](https://www.youtube.com/watch?v=7x5KrtiOaCM&feature=youtu.be)   | 
 | tsdaemon           | -77.87 ± 1.54                |          |       | 
 | a7b23              | -80.68 ± 1.18                |          |       | 
 | DaveLeongSingapore | -84.02 ± 1.46                |          |       | 
@@ -126,7 +126,7 @@ Landing pad is always at coordinates (0,0). Coordinates are the first two number
 
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
-| [BS Haney](https://github.com/Bhaney44)    | 100                  | [writeup](https://github.com/Bhaney44/OpenAI_Lunar_Lander/tree/master/Solved) | [YouTube](https://www.youtube.com/watch?v=5_f66jrAWiM) |
+| [BS Haney](https://github.com/Bhaney44)    | 100                  | [Write-up](https://github.com/Bhaney44/OpenAI_Lunar_Lander/tree/master/Solved) | [YouTube](https://www.youtube.com/watch?v=5_f66jrAWiM) |
 | [Christoph Powazny](https://github.com/cpow-89)    | 658                  | [writeup](https://github.com/cpow-89/Extended-Deep-Q-Learning-For-Open-AI-Gym-Environments) | [gif](https://raw.githubusercontent.com/cpow-89/Extended-Deep-Q-Learning-For-Open-AI-Gym-Environments/master/images/Lunar_Lander_v2.gif) |
 | [Daniel Barbosa](https://github.com/danielnbarbosa)    | 674                  | [writeup](https://github.com/danielnbarbosa/angela) | [gif](https://github.com/danielnbarbosa/angela/blob/master/results/videos/lunarlander.gif) |
 | [Ruslan Miftakhov](https://github.com/RMiftakhov)    | 814                  | [writeup](https://github.com/RMiftakhov/LunarLander-v2-drlnd) | [gif](https://github.com/RMiftakhov/LunarLander-v2-drlnd/blob/master/LunarLander.gif) |
@@ -146,7 +146,7 @@ Landing pad is always at coordinates (0,0). Coordinates are the first two number
  
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
-| [BS Haney](https://github.com/Bhaney44)    | 100                  | [writeup](https://github.com/Bhaney44/OpenAI_Lunar_Lander_B) | [YouTube](https://www.youtube.com/watch?v=vb15JFOEtLg) |
+| [BS Haney](https://github.com/Bhaney44)    | 100                  | [Write-up](https://github.com/Bhaney44/OpenAI_Lunar_Lander_B) | [YouTube](https://www.youtube.com/watch?v=vb15JFOEtLg) |
 
 
 
