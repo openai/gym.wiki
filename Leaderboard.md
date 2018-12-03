@@ -82,8 +82,8 @@ The inverted pendulum swingup problem is a classic problem in the control litera
 
 | User                                        | Best 100-episode performance | Write-up                                                                                            | Video | 
 |---------------------------------------------|------------------------------|-----------------------------------------------------------------------------------------------------|-------| 
-| [msinto93](https://github.com/msinto93)         | -123.11 ± 6.86               | [writeup](https://github.com/msinto93/D4PG) |       | 
-| [msinto93](https://github.com/msinto93)         | -123.79 ± 6.90               | [writeup](https://github.com/msinto93/DDPG) |       | 
+| [msinto93](https://github.com/msinto93)         | -123.11 ± 6.86               | [D4PG](https://github.com/msinto93/D4PG) |       | 
+| [msinto93](https://github.com/msinto93)         | -123.79 ± 6.90               | [DDPG](https://github.com/msinto93/DDPG) |       | 
 | [heerad](https://github.com/heerad)         | -134.48 ± 9.07               | [writeup](https://gist.github.com/heerad/1983d50c6657a55298b67e69a2ceeb44#file-ddpg-pendulum-v0-py) |       | 
 | [ThyrixYang](https://github.com/ThyrixYang) | -136.16 ± 11.97              | [writeup](https://gist.github.com/ThyrixYang/0422de21ed1aa7de29f2c946eff78faf#file-cem_pendulum-py) |       | 
 | [lirnli](https://github.com/lirnli)         | -152.24 ± 10.87              | [writeup](https://gist.github.com/lirnli/de83ef1cdf57b9ac030cc30aa231102f#file-ddpg-pendulum-v0-md) |       | 
