@@ -14,3 +14,20 @@ gym.envs.register(
 env = gym.make('MountainCarMyEasyVersion-v0')
 ```
 Because these environment names are only known to your code, you won't be able to upload it to the [scoreboard](https://gym.openai.com/).
+
+# How do I export the run to a video file?
+
+In your agent, import:
+
+
+    from gym import wrappers
+    from time import time % just to have timestamps in the files
+
+Then, insert a `wrapper` call after you make the env.
+
+```
+env = gym.make(ENV_NAME)
+env = wrappers.Monitor(env, './videos/' + str(time()) + '/')
+```
+
+This will save `.mp4` files to `./videos/1234/something.mp4`
