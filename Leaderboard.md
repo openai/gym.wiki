@@ -201,7 +201,7 @@ Easiest continuous control task to learn from pixels, a top-down racing environm
 
 ## MuJoCo
 
-### Walker2d-v1
+### Walker2d-v1 and Walker 2d-v2
 
 <img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31702336-36cd4606-b38b-11e7-9b59-4d5018de8572.PNG">
 Make a two-dimensional bipedal robot walk forward as fast as possible.
@@ -214,7 +214,7 @@ Make a two-dimensional bipedal robot walk forward as fast as possible.
 | [pat-coady](https://github.com/pat-coady/) | 7167.24 | [link](https://gist.github.com/pat-coady/e9aab9b1de85c28f5eff4d55d63db5cf#file-walker2d-ipynb) | [video](https://gym.openai.com/evaluations/eval_ntItD029SsiNvxn0WGJdw/) |
 | [joschu](https://gist.github.com/joschu/) | 5594.75 | [link](https://gist.github.com/joschu/6de0710846dff7230543016fc7639f82#file-2-trpo-scripts-txt) | [video](https://gym.openai.com/evaluations/eval_3KevpXcVQnifFFwGX70xag/) |
 | [songrotek](https://github.com/songrotek) | 1222.12 | [link](https://gist.github.com/songrotek/72a901b4570006f84a98dfa295555e75#file-ddpg) | [video](https://gym.openai.com/evaluations/eval_JYZtl35TryxzjnhJJIWA/) |
-| [your name](https://github.com/your_github_name) | your score | [link](https://github.com/your_github_name/write_up) | [video](https://instagram.com/your_video/) |
+| [BS Haney](https://github.com/Bhaney44) | 1190 | [Write-up](https://github.com/Bhaney44/Walker2d-v2) | [YouTube](https://www.youtube.com/watch?v=3z7H-ivud-U) |
 
 ### Ant-v1
 
