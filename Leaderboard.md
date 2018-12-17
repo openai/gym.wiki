@@ -90,7 +90,7 @@ The inverted pendulum swingup problem is a classic problem in the control litera
 | [BS Haney](https://github.com/Bhaney44)   | -135              | [Write-up](https://github.com/Bhaney44/Pendulum) |   [YouTube](https://www.youtube.com/watch?v=v6IEpH4vYq0)   |
 | [ThyrixYang](https://github.com/ThyrixYang) | -136.16 ± 11.97              | [writeup](https://gist.github.com/ThyrixYang/0422de21ed1aa7de29f2c946eff78faf#file-cem_pendulum-py) |       | 
 | [lirnli](https://github.com/lirnli)         | -152.24 ± 10.87              | [writeup](https://gist.github.com/lirnli/de83ef1cdf57b9ac030cc30aa231102f#file-ddpg-pendulum-v0-md) |       | 
-| [BS Haney](https://github.com/Bhaney44)   | -135              | [Write-up](https://github.com/Bhaney44/Pendulum) |   [YouTube](https://www.youtube.com/watch?v=v6IEpH4vYq0)   | 
+
 
 ### Acrobot-v1
 <img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/32645660-4117b140-c59d-11e7-8290-43ed1b384dac.PNG">
