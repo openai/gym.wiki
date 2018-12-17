@@ -87,9 +87,10 @@ The inverted pendulum swingup problem is a classic problem in the control litera
 | [msinto93](https://github.com/msinto93)         | -123.11 ± 6.86               | [D4PG](https://github.com/msinto93/D4PG) |       | 
 | [msinto93](https://github.com/msinto93)         | -123.79 ± 6.90               | [DDPG](https://github.com/msinto93/DDPG) |       | 
 | [heerad](https://github.com/heerad)         | -134.48 ± 9.07               | [writeup](https://gist.github.com/heerad/1983d50c6657a55298b67e69a2ceeb44#file-ddpg-pendulum-v0-py) |       | 
+| [BS Haney](https://github.com/Bhaney44)   | -135              | [Write-up](https://github.com/Bhaney44/Pendulum) |   [YouTube](https://www.youtube.com/watch?v=v6IEpH4vYq0)   |
 | [ThyrixYang](https://github.com/ThyrixYang) | -136.16 ± 11.97              | [writeup](https://gist.github.com/ThyrixYang/0422de21ed1aa7de29f2c946eff78faf#file-cem_pendulum-py) |       | 
 | [lirnli](https://github.com/lirnli)         | -152.24 ± 10.87              | [writeup](https://gist.github.com/lirnli/de83ef1cdf57b9ac030cc30aa231102f#file-ddpg-pendulum-v0-md) |       | 
-| [BS Haney](https://github.com/Bhaney44)   | -155              | [Write-up](https://github.com/Bhaney44/Pendulum) |   [YouTube](https://www.youtube.com/watch?v=v6IEpH4vYq0)   | 
+| [BS Haney](https://github.com/Bhaney44)   | -135              | [Write-up](https://github.com/Bhaney44/Pendulum) |   [YouTube](https://www.youtube.com/watch?v=v6IEpH4vYq0)   | 
 
 ### Acrobot-v1
 <img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/32645660-4117b140-c59d-11e7-8290-43ed1b384dac.PNG">
