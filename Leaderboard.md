@@ -106,9 +106,9 @@ The acrobot system includes two joints and two links, where the joint between th
 | mallochio          | -42.37 ± 4.83      |         |  [taken down](https://gym.openai.com/evaluations/eval_AXtZeKiTzilcUHfpwjrwA/#reproducibility)     | 
 | marunowskia        | -59.31 ± 1.23                |          |       | 
 | MontrealAI         | -60.82 ± 0.06                |          |       | 
+| [BS Haney](https://github.com/Bhaney44)   | -65.9              | [Write-up](https://github.com/Bhaney44/Acrobot/tree/master) |   [YouTube](https://www.youtube.com/watch?v=7x5KrtiOaCM&feature=youtu.be)   | 
 | Daniel Barbosa     | -67.18                       | [writeup](https://github.com/danielnbarbosa/angela)         |       |
 | lirnli             | -72.09 ± 1.15                |          |       | 
-| [BS Haney](https://github.com/Bhaney44)   | -72.2              | [Write-up](https://github.com/Bhaney44/Acrobot/tree/master) |   [YouTube](https://www.youtube.com/watch?v=7x5KrtiOaCM&feature=youtu.be)   | 
 | tsdaemon           | -77.87 ± 1.54                |          |       | 
 | a7b23              | -80.68 ± 1.18                |          |       | 
 | DaveLeongSingapore | -84.02 ± 1.46                |          |       | 
