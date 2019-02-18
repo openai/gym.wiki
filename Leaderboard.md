@@ -52,6 +52,8 @@ A car is on a one-dimensional track, positioned between two "mountains". The goa
 
 | User               | Episodes before solve | Write-up | Video | 
 |--------------------|-----------------------|----------|-------| 
+|[Nam Le](https://github.com/selfemergence)|0|[writeup](https://github.com/selfemergence/Mountaincar-v0-neuroevolution)|[video](https://github.com/selfemergence/Mountaincar-v0-neuroevolution/blob/master/car-ga-epoch.mov)|
+
 |[Zhiqing Xiao](https://github.com/ZhiqingXiao)|75|[writeup](https://github.com/ZhiqingXiao/OpenAIGymSolution/tree/master/MountainCar-v0)|[video](https://github.com/ZhiqingXiao/OpenAIGymSolution/tree/master/MountainCar-v0/records)|
 |[Anas Mohamed](https://github.com/amohamed11)|341|[Link](https://github.com/amohamed11/OpenAIGym-Solutions#openaigym-solutions)|[Link](https://streamable.com/sro3q)| 
 | [Harshit Singh Lodha](https://github.com/harshitandro) | 643               | [writeup](https://github.com/harshitandro/Deep-Q-Network)  | [gif](https://github.com/harshitandro/Deep-Q-Network/blob/master/results/agent_play/agentplay_MountainCar-v0_1534667457.5695965.gif) |
