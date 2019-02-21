@@ -158,7 +158,7 @@ Landing pad is always at coordinates (0,0). Coordinates are the first two number
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
 | [BS Haney](https://github.com/Bhaney44)    | 100                  | [Write-up](https://github.com/Bhaney44/OpenAI_Lunar_Lander_B) | [YouTube](https://www.youtube.com/watch?v=vb15JFOEtLg) |
 | [Nikhil Barhate](https://github.com/nikhilbarhate99)    | 1500                  | [Write-up](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2) | [GIF](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2/blob/master/gif/GIF-TWO.gif) |
-
+| [Sigve Rokenes](https://github.com/evgiz)    | 5300                  | [Write-up](http://evgiz.net/article/2019/02/10/) | [GIF](http://evgiz.net/article/2019/02/10/img/lunarlander.gif) |
 
 ### BipedalWalker-v2
 
