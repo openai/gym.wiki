@@ -251,7 +251,8 @@ Flappybird is a side-scrolling game where the agent must successfully navigate t
 * *by @lusob*
 
 | User                                              | Best 100-episode performance | Write-up                                                                                         | Video | 
-|---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|-------| 
+|---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|-------|
+| [dguoy](https://github.com/dguoy)           | 264.0 ± 0.0                 | [writeup](https://github.com/dguoy/flappy_bird/blob/master/README.md) | [video](https://youtu.be/uO4asatedV4)| 
 | [andreimuntean](https://github.com/andreimuntean) | 261.12 ± 2.61                | [writeup](https://gist.github.com/andreimuntean/4357873dcbcb33657a667f3688cef5b2#file-readme-md) |       | 
 | [Kunal Arora](https://github.com/curiousguy13)           | 90.83                 | [writeup](https://github.com/curiousguy13/flappy-bird-agent/blob/master/README.md) |       | 
 | [chuchro3](https://github.com/chuchro3)           | 62.26 ± 7.81                 | [writeup](https://gist.github.com/chuchro3/eb454a8e2a5e96e536938e2d6f050fa0#file-flappybird-dqn) |       | 
