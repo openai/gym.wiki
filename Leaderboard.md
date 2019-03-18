@@ -301,7 +301,7 @@ This task was introduced in [Dietterich2000] to illustrate some issues in hierar
 
 [Dietterich2000]	T Erez, Y Tassa, E Todorov, "Hierarchical Reinforcement Learning with the MAXQ Value Function Decomposition", 2011.
 
-| User         | 100 Episodes Best Average Reward | Write-up | Video | 
+| User         | 100 Episodes Best Average Reward | Write-up | Video | Solved In Episode |
 |--------------|----------------------------------|----------|-------|
 |[giskmov](https://github.com/giskmov)|9.700 | [writeup](https://github.com/giskmov/OpenAI-Gym-Taxi-v2/blob/master/taxi_v2_97.ipynb)| |
 |[jo4x962k7JL](https://github.com/jo4x962k7JL)|9.600 | [writeup](https://github.com/jo4x962k7JL/OpenAI-Gym-Taxi-v2/blob/master/Taxi-v2.ipynb)| |
