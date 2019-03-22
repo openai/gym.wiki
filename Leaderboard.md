@@ -315,5 +315,5 @@ This task was introduced in [Dietterich2000] to illustrate some issues in hierar
 |[Cihan Soylu](https://github.com/CihanSoylu)|9.423 | [writeup](https://github.com/CihanSoylu/OpenAIGym-Taxi-v2-env/blob/master/Taxi-v2.ipynb) ||
 |[Tristan Frizza](https://github.com/tfrizza)|9.358 | [writeup](https://github.com/tfrizza/deep-reinforcement-learning/blob/master/lab-taxi/agent.py) ||
 |[Mahaveer Jain](https://github.com/mjain85)|9.296 | [writeup](https://github.com/mjain85/openAI-Taxi/blob/master/taxi.ipynb) ||
-|[Brungi Vishwa Sourab](https://github.com/vishwasourab)|9.23 | [writeup](https://github.com/vishwasourab/openai_Taxi_v2/blob/master/Taxi_V2.ipynb) ||
 |[Mostafa Elhoushi](https://github.com/mostafaelhoushi) |9.2926 | [writeup](https://github.com/mostafaelhoushi/OpenAI-Gym-Taxi-v2) ||
+|[Brungi Vishwa Sourab](https://github.com/vishwasourab)|9.23 | [writeup](https://github.com/vishwasourab/openai_Taxi_v2/blob/master/Taxi_V2.ipynb) ||
