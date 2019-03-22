@@ -311,6 +311,7 @@ This task was introduced in [Dietterich2000] to illustrate some issues in hierar
 |[Tom Roth](https://github.com/puzzler10)|9.500 | [writeup](http://www.puzzlr.org/sarsa-expected-sarsa-and-q-learning-on-the-openai-taxi-environment/) ||
 |[mostoo45](https://github.com/mostoo45)|9.492 | [writeup](https://github.com/mostoo45/lab-taxi/blob/master/taxi_2.ipynb) ||
 |[Akshay Sathe](https://github.com/AkshayS21) |9.471 | [writeup](https://github.com/AkshayS21/Deep-Reinforced-Learning/blob/master/Taxi-v2-OpenAI-9.47.ipynb ) ||
+|[aleckretch](https://github.com/aleckretch) |9.426| [writeup](https://github.com/aleckretch/OpenAI-Gym-Taxi-v2/blob/master/sarsa0-implementation-scoring-9.426.ipynb) ||
 |[Herimiaina ANDRIA-NTOANINA](https://github.com/kotogasy)|9.446|[writeup](https://github.com/kotogasy/OpenAI-Gym-Taxi-v2/blob/master/openai-gym-taxi-v2.ipynb) ||
 |[Cihan Soylu](https://github.com/CihanSoylu)|9.423 | [writeup](https://github.com/CihanSoylu/OpenAIGym-Taxi-v2-env/blob/master/Taxi-v2.ipynb) ||
 |[Tristan Frizza](https://github.com/tfrizza)|9.358 | [writeup](https://github.com/tfrizza/deep-reinforcement-learning/blob/master/lab-taxi/agent.py) ||
