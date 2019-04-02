@@ -37,7 +37,7 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 | [Harshit Singh Lodha](https://github.com/harshitandro) | 265               | [writeup](https://github.com/harshitandro/Deep-Q-Network)  | [gif](https://github.com/harshitandro/Deep-Q-Network/blob/master/results/agent_play/agentplay_CartPole-v0_1534607382.5808585.gif) |
 | [mbalunovic](https://github.com/mbalunovic)   | 306                   | [writeup](https://gist.github.com/mbalunovic/fb7392e2c09b2c3895a354c3ad36497e#file-cartpole_q_network-py)  |       | 
 | [onimaru](https://github.com/onimaru)   | 355          |[writeup](https://gist.github.com/onimaru/ea2f88c2156a77ce7262fb5e2f112fe0#CartPole_solving.py)   | [video](https://youtu.be/q48fVY0Vsso)      | 
-| [ruippeixotog](https://github.com/ruippeixotog) | 933                   | [writeup](https://gist.github.com/ruippeixotog/cde7cae770e72916e209b915521bb18f#file-cartpole_v0-py)  |       | 
+
 ### MountainCar-v0
 
 <img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31701297-3ebf291c-b384-11e7-8289-24f1d392fb48.PNG">
