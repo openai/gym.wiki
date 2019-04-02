@@ -24,7 +24,6 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 | User         | Episodes before solve | Write-up | Video | 
 |--------------|-----------------------|----------|-------| 
 | [BenSecret](https://github.com/BenSecret) | 8 | [writeup](https://github.com/BenSecret/CartPole)| | 
-| [Tom](https://github.com/TomeASilva) | 9 | [writeup](https://github.com/TomeASilva/CartpoleRL)| [video](https://www.youtube.com/watch?v=kb5BRyfDvuU&feature=youtu.be)| 
 | [Udacity DRLND Team](https://www.udacity.com/course/deep-reinforcement-learning-nanodegree--nd893) | 13 | [writeup](https://github.com/udacity/deep-reinforcement-learning/blob/master/hill-climbing/Hill_Climbing.ipynb)| [gif](https://user-images.githubusercontent.com/10624937/42135683-dde5c6f0-7d13-11e8-90b1-8770df3e40cf.gif) |
 | [TeaPearce](https://github.com/TeaPearce/RL_Cart_Pole_Speed_Run), [nanastassacos](https://github.com/nanastassacos)        | 16                    | [writeup](https://github.com/TeaPearce/RL_Cart_Pole_Speed_Run)  |       [video](https://www.youtube.com/watch?v=3yRsn5M5Q28) | 
 | [Ahmet Hamza Emra](https://github.com/AhmetHamzaEmra) | 20  |[writeup](https://github.com/AhmetHamzaEmra/Understanding_RL/blob/master/DQL/pole_train.py)| [video](https://www.youtube.com/watch?v=iEi9W-CS55Y)|
