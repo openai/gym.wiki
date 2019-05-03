@@ -9,7 +9,6 @@
 * [Leaderboard Page](https://github.com/openai/gym/wiki/Leaderboard#mountaincar-v0)
 * Old links:
   * [Environment Page](https://gym.openai.com/envs/MountainCar-v0)  
-  * [Algorithms Page](https://gym.openai.com/algorithms?groups=classic_control) 
 
 ### Description
 
