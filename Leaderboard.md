@@ -301,6 +301,7 @@ This task was introduced in [Dietterich2000] to illustrate some issues in hierar
 
 | User         | 100 Episodes Best Average Reward | Write-up | Video | Solved In Episode |
 |--------------|----------------------------------|----------|-------|-------------------|
+|[Michael Schock](https://github.com/mjschock)|9.716 | [writeup](https://github.com/mjschock/deep-reinforcement-learning/blob/a97df2bbb8735590d622befe14b0059efbeb2457/lab-taxi/OpenAI%20Gym%20Taxi-v2.ipynb)||
 |[giskmov](https://github.com/giskmov)|9.700 | [writeup](https://github.com/giskmov/OpenAI-Gym-Taxi-v2/blob/master/taxi_v2_97.ipynb)||
 |[jo4x962k7JL](https://github.com/jo4x962k7JL)|9.600 | [writeup](https://github.com/jo4x962k7JL/OpenAI-Gym-Taxi-v2/blob/master/Taxi-v2.ipynb)||
 |[Daniel T. Plop](https://github.com/plopd) |9.582 | [writeup](https://github.com/plopd/openai-gym-baselines/blob/master/Taxi-v2.ipynb) ||
