@@ -56,6 +56,7 @@ Random angle from -pi to pi, and random velocity between -1 and 1
 
 There is no specified termination.
 Adding a maximum number of steps might be a good idea.
+NOTE: Your environment object could be wrapped by the TimeLimit wrapper. In that case it will terminate after 200 steps.
 
 ## Solved Requirements
 
