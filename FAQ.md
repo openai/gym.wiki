@@ -21,7 +21,7 @@ In your agent, import:
 
 
     from gym import wrappers
-    from time import time % just to have timestamps in the files
+    from time import time # just to have timestamps in the files
 
 Then, insert a `wrapper` call after you make the env.
 
