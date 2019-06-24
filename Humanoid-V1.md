@@ -1,4 +1,4 @@
-### Overview
+## Overview
 Incomplete page. Please contribute if you can. Use [this file](https://github.com/openai/gym/blob/master/gym/envs/mujoco/assets/humanoid.xml) and [this file](http://www.mujoco.org/book/source/mjdata.h) to get hint
 
 Get your quaternion conversion straight. It is active Hamiltonian convention. See [this site](https://www.euclideanspace.com/maths/geometry/rotations/conversions/eulerToQuaternion/steps/index.htm) for clarification.
