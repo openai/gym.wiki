@@ -16,8 +16,9 @@ To be completed
 ## Environment
 
 ### Observation
-To be completed
+
 Type: Box(11,)
+
 Num | Observation | Min | Max
 ---|---|---|---
 0 | cos(theta) (first joint)  |  | 
