@@ -17,16 +17,20 @@ To be completed
 
 ### Observation
 To be completed
-<!---
-Type: Box(4)
-
+Type: Box(11,)
 Num | Observation | Min | Max
 ---|---|---|---
-0 | Cart Position | -2.4 | 2.4
-1 | Cart Velocity | -Inf | Inf
-2 | Pole Angle | ~ -41.8&deg; | ~ 41.8&deg;
-3 | Pole Velocity At Tip | -Inf | Inf
--->
+0 | cos(theta) (first joint)  |  | 
+1 | cos(theta) (second joint) |  | 
+2 | sin(theta) (first joint)  |  | 
+3 | sin(theta) (second joint) |  |
+4 | qpos (the x coordinate of the target ) |  |
+5 | qpos (the y coordinate of the target ) |  |
+6 | qvel (the velocity of the fingertip in the x direction ) |  |
+7 | qvel (the velocity of the fingertip in the y direction ) |  |
+8 | the x-axis component of the vector from the target to the fingertip |  |
+9 | the y-axis component of the vector from the target to the fingertip |  |
+10 | the z-axis component of the vector from the target to the fingertip |  |
 ### Actions
 <!---
 Type: Discrete(2)
