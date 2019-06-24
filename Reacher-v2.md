@@ -16,6 +16,7 @@ To be completed
 ## Environment
 
 ### Observation
+<!---
 Type: Box(4)
 
 Num | Observation | Min | Max
@@ -24,7 +25,7 @@ Num | Observation | Min | Max
 1 | Cart Velocity | -Inf | Inf
 2 | Pole Angle | ~ -41.8&deg; | ~ 41.8&deg;
 3 | Pole Velocity At Tip | -Inf | Inf
-
+-->
 ### Actions
 Type: Discrete(2)
 
