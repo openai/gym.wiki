@@ -197,7 +197,7 @@ Hardcore version with ladders, stumps, pitfalls. Time limit is increased due to 
 |-------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------------------------|-------| 
 | [DollarAkshay](https://github.com/DollarAkshay) | N/A                   | [writeup](https://gist.github.com/DollarAkshay/0453d8ef144b2dd35056180229ec42f4#file-openai_bipedalwalkerhardcore_v2-py) |       | 
 | [ryogrid](https://github.com/ryogrid)           | N/A                   | [writeup](https://gist.github.com/ryogrid/f344aa0909c5eda5ecbf95d3ccbd99f7#file-ai_gym_dqn-py)                           |       | 
-
+| [lerrytang](https://github.com/lerrytang/) and [hardmaru](https://github.com/hardmaru) | Approx 2M | [writeup](https://cloud.google.com/blog/products/ai-machine-learning/how-to-run-evolution-strategies-on-google-kubernetes-engine) | [videos](http://blog.otoro.net/2017/11/12/evolving-stable-strategies/) |
 
 ### CarRacing-v0
 
