@@ -193,11 +193,12 @@ Hardcore version with ladders, stumps, pitfalls. Time limit is increased due to 
 
 * *BipedalWalkerHardcore-v2 defines "solving" as getting average reward of 300 over 100 consecutive trials.*
 
-| User                                            | Episodes before solve | Write-up                                                                                                                 | Video | 
-|-------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------------------------|-------| 
-| [DollarAkshay](https://github.com/DollarAkshay) | N/A                   | [writeup](https://gist.github.com/DollarAkshay/0453d8ef144b2dd35056180229ec42f4#file-openai_bipedalwalkerhardcore_v2-py) |       | 
-| [ryogrid](https://github.com/ryogrid)           | N/A                   | [writeup](https://gist.github.com/ryogrid/f344aa0909c5eda5ecbf95d3ccbd99f7#file-ai_gym_dqn-py)                           |       | 
-| [lerrytang](https://github.com/lerrytang/) and [hardmaru](https://github.com/hardmaru) | Approx 2M | [writeup](https://cloud.google.com/blog/products/ai-machine-learning/how-to-run-evolution-strategies-on-google-kubernetes-engine) | [videos](http://blog.otoro.net/2017/11/12/evolving-stable-strategies/) |
+| User                                            | Episodes before solve | 100-Episode Average Score | Write-up                                                                                                                 | Video | 
+|-------------------------------------------------|-----------------------|---------------------------|--------------------------------------------------------------------------------------------------------------------------|-------| 
+| [DollarAkshay](https://github.com/DollarAkshay) | N/A                   | N/A                   | [writeup](https://gist.github.com/DollarAkshay/0453d8ef144b2dd35056180229ec42f4#file-openai_bipedalwalkerhardcore_v2-py) |       | 
+| [ryogrid](https://github.com/ryogrid)           | N/A                   | N/A                   | [writeup](https://gist.github.com/ryogrid/f344aa0909c5eda5ecbf95d3ccbd99f7#file-ai_gym_dqn-py)                           |       | 
+| [lerrytang](https://github.com/lerrytang/) and [hardmaru](https://github.com/hardmaru) | Approx 2M | 300 | [writeup](https://cloud.google.com/blog/products/ai-machine-learning/how-to-run-evolution-strategies-on-google-kubernetes-engine) | [videos](http://blog.otoro.net/2017/11/12/evolving-stable-strategies/) |
+| [hardmaru](https://github.com/hardmaru) | Approx 4M | 313 ± 53 | [writeup](https://github.com/hardmaru/estool) | [video](https://github.com/hardmaru/estool) |
 
 ### CarRacing-v0
 
@@ -210,8 +211,10 @@ Easiest continuous control task to learn from pixels, a top-down racing environm
 | User                                  | Episodes before solve | 100-Episode Average Score | Write-up                                                                                                                               | Video | 
 |---------------------------------------|-----------------------|---------------------------|----------------------------------------------------------------------------------------------------------------------------------------|-------| 
 | [lmclupr](https://github.com/lmclupr) | N/A                   | N/A| [writeup](https://gist.github.com/lmclupr/b35c89b2f8f81b443166e88b787b03ab#file-race-car-cv2-nn-network-td0-15-possible-actions-ipynb) |       | 
-| [IPAM-AMD](https://github.com/AMD-RIPS/RL-2018) | 900                   | N/A| [writeup](https://github.com/AMD-RIPS/RL-2018/blob/master/documents/leaderboard/IPAM-AMD-Car_Racing.ipynb) | [Video](https://drive.google.com/file/d/1DQU4yCsq6nbVJB6WKoXlED9YFGDselIu/view)     |
+| [IPAM-AMD](https://github.com/AMD-RIPS/RL-2018) | 900                   | 893 ± 42 (*) | [writeup](https://github.com/AMD-RIPS/RL-2018/blob/master/documents/leaderboard/IPAM-AMD-Car_Racing.ipynb) | [Video](https://drive.google.com/file/d/1DQU4yCsq6nbVJB6WKoXlED9YFGDselIu/view)     |
 | [hardmaru](https://github.com/hardmaru) | N/A | 906 ± 21 | https://worldmodels.github.io | [Video / Code](http://blog.otoro.net/2018/06/09/world-models-experiments/) |  
+
+(*) According to final [write up](https://github.com/AMD-RIPS/RL-2018/blob/master/documents/arxiv/AMDFinalReportRIPS2018.pdf), page 36, based on results using random tracks, not 3 chosen tracks (which is not consistent with evaluation protocol).
 
 ## MuJoCo
 
