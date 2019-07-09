@@ -286,6 +286,11 @@ Flappybird is a side-scrolling game where the agent must successfully navigate t
 |---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|
 | ppwwyyxx | 5738.30 ± 171.99                | [writeup](https://github.com/tensorpack/tensorpack/tree/master/examples/A3C-Gym) |
 
+### SpaceInvaders-v0
+| User                                              | Best 100-episode performance | Write-up                                                                                         | 
+|---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|
+| ppwwyyxx | 3454.00 ± 0                | [writeup](https://github.com/tensorpack/tensorpack/tree/master/examples/A3C-Gym) |
+
 ### Seaquest-v0
 | User                                              | Best 100-episode performance | Write-up                                                                                         | 
 |---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|
