@@ -13,6 +13,7 @@
   * [Breakout-v0](https://github.com/openai/gym/wiki/Leaderboard#breakout-v0)
   * [Pong-v0](https://github.com/openai/gym/wiki/Leaderboard#pong-v0)
   * [MsPacman-v0](https://github.com/openai/gym/wiki/Leaderboard#mspacman-v0)
+  * [SpaceInvaders-v0](https://github.com/openai/gym/wiki/Leaderboard#spaceinvaders-v0)
   * [Seaquest-v0](https://github.com/openai/gym/wiki/Leaderboard#seaquest-v0)
   * [LunarLanderV2](https://github.com/openai/gym/wiki/Leaderboard#lunarlander-v2)
   * [Reacher-v2](https://github.com/openai/gym/wiki/Reacher-v2)
