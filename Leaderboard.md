@@ -176,7 +176,6 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
 | [liu](https://github.com/createamind/DRL)    | 300           | [writeup](https://github.com/createamind/DRL/blob/master/spinup/algos/sac1/sac1_BipedalWalker-v2.py) |  |
-
 | [Nikhil Barhate](https://github.com/nikhilbarhate99)    | 800           | [writeup](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2) | [gif](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2/blob/master/gif/GIF-ONE.gif) |
 |[mayurmadnani](https://github.com/mayurmadnani)|1000|[Write-up](https://github.com/mayurmadnani/BipedalWalker/) | [Youtube](https://www.youtube.com/watch?v=jFnHAG23TDs)|
 | [Rafael1s](https://github.com/Rafael1s/Deep-Reinforcement-Learning-Udacity)|1795|[Write-up](https://github.com/Rafael1s/Deep-Reinforcement-Learning-Udacity/tree/master/BipedalWalker-TwinDelayed-DDPG%20(TD3))|[Youtube](https://youtu.be/g01mIFbxVns)
