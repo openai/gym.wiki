@@ -26,6 +26,7 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 | [MisterTea](https://github.com/MisterTea), [econti](https://github.com/econti)        | 24                    | [writeup](https://github.com/facebookresearch/BlueWhale)  |       | 
 | [yingzwang](https://github.com/yingzwang) | 32 | [writeup](https://gist.github.com/yingzwang/2c5b455907942c7bdf3c0fece640095b#file-deepq-cartpole-ipynb) |      |
 | [sharvar](https://github.com/sharvar/gym) | 33 | [writeup](https://github.com/sharvar/gym/blob/master/cartpole_train_ppo_v2.py) | | 
+| [nuggfr](https://github.com/nuggfr) | 38 | [writeup](https://github.com/nuggfr/cartpole-xcs-rc) | |
 | [SurenderHarsha](https://github.com/SurenderHarsha/OpenAIGym-Cartpole-Evolution-)        |40                  |[writeup](https://github.com/SurenderHarsha/OpenAIGym-Cartpole-Evolution-)|       |
 | [n1try](https://github.com/n1try)        | 85                    | [writeup](https://gist.github.com/n1try/2a6722407117e4d668921fce53845432#file-dqn_cartpole-py)  |       | 
 | [khev](https://github.com/Khev/RL-practice-keras)        | 96                    | [writeup](https://github.com/Khev/RL-practice-keras/blob/master/DDQN/write_up_for_openai.ipynb)  |  [video](https://github.com/Khev/RL-practice-keras/blob/master/DDQN/movies/cartpole_trained.gif)     |
