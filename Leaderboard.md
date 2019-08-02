@@ -197,7 +197,7 @@ Hardcore version with ladders, stumps, pitfalls. Time limit is increased due to 
 
 | User                                            | Episodes before solve | 100-Episode Average Score | Write-up                                                                                                                 | Video | 
 |-------------------------------------------------|-----------------------|---------------------------|--------------------------------------------------------------------------------------------------------------------------|-------| 
-| [liu](https://github.com/createamind/DRL) | N/A                   | 315 (average of 10000 trials)                   | [writeup](https://github.com/createamind/DRL/blob/master/spinup/envs/BipedalWalkerHardcore) |       | 
+| [liu](https://github.com/createamind/DRL) | N/A                   | 317 (average of 10000 trials)                   | [writeup](https://github.com/createamind/DRL/blob/master/spinup/envs/BipedalWalkerHardcore) |       | 
 | [DollarAkshay](https://github.com/DollarAkshay) | N/A                   | N/A                   | [writeup](https://gist.github.com/DollarAkshay/0453d8ef144b2dd35056180229ec42f4#file-openai_bipedalwalkerhardcore_v2-py) |       | 
 | [ryogrid](https://github.com/ryogrid)           | N/A                   | N/A                   | [writeup](https://gist.github.com/ryogrid/f344aa0909c5eda5ecbf95d3ccbd99f7#file-ai_gym_dqn-py)                           |       | 
 | [dgriff777](https://github.com/dgriff777) | N/A | 300 | [writeup](https://github.com/dgriff777/a3c_continuous/blob/master/README.md) | [video](https://github.com/dgriff777/a3c_continuous/blob/master/README.md) |
