@@ -24,6 +24,7 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 | User         | Episodes before solve | Write-up | Video | 
 |--------------|-----------------------|----------|-------| 
 | [Daniel Sallander](https://github.com/DanielSallander)        | 4                    | [writeup](https://github.com/DanielSallander/Cartpole-XGBoost/blob/master/Cartpole.ipynb)  |       | 
+| [Blake Richey](https://github.com/BlakeERichey)        | 20                    | [writeup](https://github.com/BlakeERichey/AI-Environment-Development/tree/master/Deep%20Q%20Learning/cartpole)  |       | 
 | [MisterTea](https://github.com/MisterTea), [econti](https://github.com/econti)        | 24                    | [writeup](https://github.com/facebookresearch/BlueWhale)  |       | 
 | [yingzwang](https://github.com/yingzwang) | 32 | [writeup](https://gist.github.com/yingzwang/2c5b455907942c7bdf3c0fece640095b#file-deepq-cartpole-ipynb) |      |
 | [sharvar](https://github.com/sharvar/gym) | 33 | [writeup](https://github.com/sharvar/gym/blob/master/cartpole_train_ppo_v2.py) | | 
@@ -35,7 +36,6 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 |[manikanta](https://github.com/manikantanallagatla)      | 100          |[writeup](https://github.com/manikantanallagatla/openai-cartpole-v0)    |[video](https://github.com/manikantanallagatla/openai-cartpole-v0/blob/master/openaicartpole.mp4)          |
 |[BS Haney](https://github.com/Bhaney44)      | 100          |[Write-up](https://github.com/Bhaney44/CartPole)    |[YouTube](https://www.youtube.com/watch?v=T4SejVqE0X4)          |
 | [JamesUnicomb](https://github.com/JamesUnicomb) | 145               | [writeup](https://github.com/JamesUnicomb/ReinforcementLearning/blob/master/DynaQLearning/CartPole.py)  | [video](https://www.youtube.com/watch?v=9-BVscTVvlw) |
-| [Blake Richey](https://github.com/BlakeERichey)        | <200                    | [writeup](https://github.com/BlakeERichey/AI-Environment-Development/tree/master/Deep%20Q%20Learning/NNEvo)  |       | 
 | [Harshit Singh Lodha](https://github.com/harshitandro) | 265               | [writeup](https://github.com/harshitandro/Deep-Q-Network)  | [gif](https://github.com/harshitandro/Deep-Q-Network/blob/master/results/agent_play/agentplay_CartPole-v0_1534607382.5808585.gif) |
 | [mbalunovic](https://github.com/mbalunovic)   | 306                   | [writeup](https://gist.github.com/mbalunovic/fb7392e2c09b2c3895a354c3ad36497e#file-cartpole_q_network-py)  |       | 
 | [onimaru](https://github.com/onimaru)   | 355          |[writeup](https://gist.github.com/onimaru/ea2f88c2156a77ce7262fb5e2f112fe0#CartPole_solving.py)   | [video](https://youtu.be/q48fVY0Vsso)      | 
