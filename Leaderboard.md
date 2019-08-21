@@ -138,7 +138,8 @@ Landing pad is always at coordinates (0,0). Coordinates are the first two number
 * *by @olegklimov*
 
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
-|-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
+|-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------|
+| [liu](https://github.com/createamind/DRL)    | 29 (Average:100)             | [Write-up](https://github.com/createamind/DRL/tree/master/spinup/algos/maxsqn) |       | 
 | [A. Myachin](https://github.com/furfa) and [R. Potemin](https://github.com/poteminr)    | 231                  | [Write-up](https://github.com/poteminr/LunarLander-v2.0-BestSolve/blob/master/Scripts/MAIN.py) | [GIF](https://github.com/furfa/LunarLander-v2-Solve/blob/master/img/preview.gif) |
 | [Daniel T. Plop](https://github.com/plopd)    | 295                  | [Write-up](https://github.com/plopd/deep-reinforcement-learning/blob/master/dqn/Deep_Q_Network.ipynb) | [GIF](https://github.com/plopd/deep-reinforcement-learning/blob/master/dqn/results/trained_agent.gif) |
 | [Christoph Powazny](https://github.com/cpow-89)    | 658                  | [writeup](https://github.com/cpow-89/Extended-Deep-Q-Learning-For-Open-AI-Gym-Environments) | [gif](https://raw.githubusercontent.com/cpow-89/Extended-Deep-Q-Learning-For-Open-AI-Gym-Environments/master/images/Lunar_Lander_v2.gif) |
