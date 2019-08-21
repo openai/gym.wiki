@@ -139,7 +139,7 @@ Landing pad is always at coordinates (0,0). Coordinates are the first two number
 
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------|
-| [liu](https://github.com/createamind/DRL)    | 29 (Average:100)             | [Write-up](https://github.com/createamind/DRL/tree/master/spinup/algos/maxsqn) |       | 
+| [liu](https://github.com/createamind/DRL)    | 29 (Average:100)             | [Write-up](https://github.com/createamind/DRL/tree/master/spinup/envs/LunarLander) |       | 
 | [A. Myachin](https://github.com/furfa) and [R. Potemin](https://github.com/poteminr)    | 231                  | [Write-up](https://github.com/poteminr/LunarLander-v2.0-BestSolve/blob/master/Scripts/MAIN.py) | [GIF](https://github.com/furfa/LunarLander-v2-Solve/blob/master/img/preview.gif) |
 | [Daniel T. Plop](https://github.com/plopd)    | 295                  | [Write-up](https://github.com/plopd/deep-reinforcement-learning/blob/master/dqn/Deep_Q_Network.ipynb) | [GIF](https://github.com/plopd/deep-reinforcement-learning/blob/master/dqn/results/trained_agent.gif) |
 | [Christoph Powazny](https://github.com/cpow-89)    | 658                  | [writeup](https://github.com/cpow-89/Extended-Deep-Q-Learning-For-Open-AI-Gym-Environments) | [gif](https://raw.githubusercontent.com/cpow-89/Extended-Deep-Q-Learning-For-Open-AI-Gym-Environments/master/images/Lunar_Lander_v2.gif) |
@@ -163,6 +163,7 @@ Landing pad is always at coordinates (0,0). Coordinates are the first two number
  
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
+| [liu](https://github.com/createamind/DRL)    | 57 (Average:100)                  | [Write-up](https://github.com/createamind/DRL/tree/master/spinup/envs/LunarLander) |           |
 | [BS Haney](https://github.com/Bhaney44)    | 100                  | [Write-up](https://github.com/Bhaney44/OpenAI_Lunar_Lander_B) | [YouTube](https://www.youtube.com/watch?v=vb15JFOEtLg) |
 | [Nikhil Barhate](https://github.com/nikhilbarhate99)    | 1500                  | [Write-up](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2) | [GIF](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2/blob/master/gif/GIF-TWO.gif) |
 | [Tom](https://github.com/TomeASilva)    | 5000               | [Write-up](https://github.com/TomeASilva/A3C-algorithm-implementation-for-continous-and-multidimensional-actions) | [YouTube](https://www.youtube.com/watch?v=YH27CMsuSN4&feature=youtu.be) |
