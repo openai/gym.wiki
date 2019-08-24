@@ -181,7 +181,7 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
-| [liu](https://github.com/createamind/DRL)    | 200 (AverageEpRet:335)           | [writeup](https://github.com/createamind/DRL/blob/master/spinup/envs/BipedalWalkerHardcore) |  |
+| [liu](https://github.com/createamind/DRL)    | 200 (AverageEpRet:338)           | [writeup](https://github.com/createamind/DRL/blob/master/spinup/envs/BipedalWalkerHardcore) |  |
 | [Nikhil Barhate](https://github.com/nikhilbarhate99)    | 800           | [writeup](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2) | [gif](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2/blob/master/gif/GIF-ONE.gif) |
 |[mayurmadnani](https://github.com/mayurmadnani)|1000|[Write-up](https://github.com/mayurmadnani/BipedalWalker/) | [Youtube](https://www.youtube.com/watch?v=jFnHAG23TDs)|
 | [Rafael1s](https://github.com/Rafael1s/Deep-Reinforcement-Learning-Udacity)|1795|[Write-up](https://github.com/Rafael1s/Deep-Reinforcement-Learning-Udacity/tree/master/BipedalWalker-TwinDelayed-DDPG%20(TD3))|[Youtube](https://youtu.be/g01mIFbxVns)
@@ -201,7 +201,7 @@ Hardcore version with ladders, stumps, pitfalls. Time limit is increased due to 
 
 | User                                            | Episodes before solve | 100-Episode Average Score | Write-up                                                                                                                 | Video | 
 |-------------------------------------------------|-----------------------|---------------------------|--------------------------------------------------------------------------------------------------------------------------|-------| 
-| [liu](https://github.com/createamind/DRL) | N/A                   | 317 (average of 10000 trials)                   | [writeup](https://github.com/createamind/DRL/blob/master/spinup/envs/BipedalWalkerHardcore) |       | 
+| [liu](https://github.com/createamind/DRL) | N/A                   | 319 (average of 10000 trials)                   | [writeup](https://github.com/createamind/DRL/blob/master/spinup/envs/BipedalWalkerHardcore) |       | 
 | [DollarAkshay](https://github.com/DollarAkshay) | N/A                   | N/A                   | [writeup](https://gist.github.com/DollarAkshay/0453d8ef144b2dd35056180229ec42f4#file-openai_bipedalwalkerhardcore_v2-py) |       | 
 | [ryogrid](https://github.com/ryogrid)           | N/A                   | N/A                   | [writeup](https://gist.github.com/ryogrid/f344aa0909c5eda5ecbf95d3ccbd99f7#file-ai_gym_dqn-py)                           |       | 
 | [dgriff777](https://github.com/dgriff777) | N/A | 300 | [writeup](https://github.com/dgriff777/a3c_continuous/blob/master/README.md) | [video](https://github.com/dgriff777/a3c_continuous/blob/master/README.md) |
