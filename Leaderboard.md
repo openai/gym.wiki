@@ -335,6 +335,7 @@ This task was introduced in [Dietterich2000] to illustrate some issues in hierar
 |[Daniel T. Plop](https://github.com/plopd) |9.582 | [writeup](https://github.com/plopd/openai-gym-baselines/blob/master/Taxi-v2.ipynb) ||
 |[ksankar](https://github.com/xsankar?tab=repositories) |9.530 | [writeup](https://github.com/xsankar/OpenAI-Taxi-V2/blob/master/agent.py) ||
 |[Tom Roth](https://github.com/puzzler10)|9.500 | [writeup](http://www.puzzlr.org/sarsa-expected-sarsa-and-q-learning-on-the-openai-taxi-environment/) ||
+|[Eka Kurniawan](https://github.com/ekaakurniawan)|9.500 | [writeup](https://github.com/ekaakurniawan/DRLND/blob/master/assignments/P1-Intro/L8-Lab-Taxi/lab-taxi.ipynb) ||
 |[mostoo45](https://github.com/mostoo45)|9.492 | [writeup](https://github.com/mostoo45/lab-taxi/blob/master/taxi_2.ipynb) ||
 |[Akshay Sathe](https://github.com/AkshayS21) |9.471 | [writeup](https://github.com/AkshayS21/Deep-Reinforced-Learning/blob/master/Taxi-v2-OpenAI-9.47.ipynb ) ||
 |[Herimiaina ANDRIA-NTOANINA](https://github.com/kotogasy)|9.446|[writeup](https://github.com/kotogasy/OpenAI-Gym-Taxi-v2/blob/master/openai-gym-taxi-v2.ipynb) ||
