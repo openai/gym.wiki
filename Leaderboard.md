@@ -221,6 +221,7 @@ Easiest continuous control task to learn from pixels, a top-down racing environm
 | [lmclupr](https://github.com/lmclupr) | N/A                   | N/A| [writeup](https://gist.github.com/lmclupr/b35c89b2f8f81b443166e88b787b03ab#file-race-car-cv2-nn-network-td0-15-possible-actions-ipynb) |       | 
 | [IPAM-AMD](https://github.com/AMD-RIPS/RL-2018) | 900                   | 893 ± 42 (*) | [writeup](https://github.com/AMD-RIPS/RL-2018/blob/master/documents/leaderboard/IPAM-AMD-Car_Racing.ipynb) | [Video](https://drive.google.com/file/d/1DQU4yCsq6nbVJB6WKoXlED9YFGDselIu/view)     |
 | [hardmaru](https://github.com/hardmaru) | N/A | 906 ± 21 | [writeup](https://worldmodels.github.io) | [Videos](http://blog.otoro.net/2018/06/09/world-models-experiments/) |  
+| [Rafael1s](https://github.com/Rafael1s) | 2760 | 901 | [writeup](https://github.com/Rafael1s/Deep-Reinforcement-Learning-Udacity/tree/master/CarRacing-From-Pixels-PPO) | [Video](https://www.youtube.com/watch?v=55buBR2pPdc) |
 | [sebastianrisi](https://github.com/sebastianrisi/) | N/A | 903 ± 72 | [writeup](http://sebastianrisi.com/wp-content/uploads/risi_gecco19.pdf) | [video](https://twitter.com/risi1979/status/1123240575858302976) |
 | [ctallec](https://github.com/ctallec) | N/A | 870 ± 120 | [writeup](https://ctallec.github.io/world-models/) | [video](https://ctallec.github.io/world-models/) |
 | [agaier](http://github.com/agaier/) and [hardmaru](https://github.com/hardmaru) | N/A | 893 ± 74 | [writeup](https://weightagnostic.github.io) | [video](https://weightagnostic.github.io) |
