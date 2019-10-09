@@ -258,7 +258,7 @@ Make a four-legged creature walk forward as fast as possible.
 |-------------------------------------------|-----------------------|-----------------------------------------------------------------------------------------------------|-------| 
 | [pat-coady](https://github.com/pat-coady) | 69154                 | [writeup](https://gist.github.com/pat-coady/bac60888f011199aad72d2f1e6f5a4fa#file-ant-ipynb)        |       | 
 | [joschu](https://github.com/joschu)       | N/A                   | [writeup](https://gist.github.com/joschu/f8c5e6ba94d8bbd8c13ee2fbd6c4a604#file-1-cem-v1-writeup-md) |       | 
-
+| [zlw21gxy]https://github.com/zlw21gxy| 1000|[writeup](https://arxiv.org/pdf/1908.11494.pdf)|      |
 ## PyGame Learning Environment
 
 ### FlappyBird-v0
