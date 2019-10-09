@@ -241,6 +241,7 @@ Make a two-dimensional bipedal robot walk forward as fast as possible.
 
 | User | 100-Episode Average Score | Write-up | Video |
 | --- | --- | --- | --- |
+| [zlw21gxy](https://github.com/zlw21gxy)| 7197.15|[writeup](https://arxiv.org/pdf/1908.11494.pdf)|      |
 | [pat-coady](https://github.com/pat-coady/) | 7167.24 | [link](https://gist.github.com/pat-coady/e9aab9b1de85c28f5eff4d55d63db5cf#file-walker2d-ipynb) | [video](https://gym.openai.com/evaluations/eval_ntItD029SsiNvxn0WGJdw/) |
 | [joschu](https://gist.github.com/joschu/) | 5594.75 | [link](https://gist.github.com/joschu/6de0710846dff7230543016fc7639f82#file-2-trpo-scripts-txt) | [video](https://gym.openai.com/evaluations/eval_3KevpXcVQnifFFwGX70xag/) |
 | [songrotek](https://github.com/songrotek) | 1222.12 | [link](https://gist.github.com/songrotek/72a901b4570006f84a98dfa295555e75#file-ddpg) | [video](https://gym.openai.com/evaluations/eval_JYZtl35TryxzjnhJJIWA/) |
@@ -256,9 +257,10 @@ Make a four-legged creature walk forward as fast as possible.
 
 | User                                      | Episodes before solve | Write-up                                                                                            | Video | 
 |-------------------------------------------|-----------------------|-----------------------------------------------------------------------------------------------------|-------| 
+| [zlw21gxy](https://github.com/zlw21gxy)| 1000|[writeup](https://arxiv.org/pdf/1908.11494.pdf)|      |
 | [pat-coady](https://github.com/pat-coady) | 69154                 | [writeup](https://gist.github.com/pat-coady/bac60888f011199aad72d2f1e6f5a4fa#file-ant-ipynb)        |       | 
 | [joschu](https://github.com/joschu)       | N/A                   | [writeup](https://gist.github.com/joschu/f8c5e6ba94d8bbd8c13ee2fbd6c4a604#file-1-cem-v1-writeup-md) |       | 
-| [zlw21gxy]https://github.com/zlw21gxy| 1000|[writeup](https://arxiv.org/pdf/1908.11494.pdf)|      |
+
 ## PyGame Learning Environment
 
 ### FlappyBird-v0
