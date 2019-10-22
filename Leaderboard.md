@@ -24,8 +24,8 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 | User         | Episodes before solve | Write-up | Video | 
 |--------------|-----------------------|----------|-------| 
 | [Daniel Sallander](https://github.com/DanielSallander)        | 4                    | [writeup](https://github.com/DanielSallander/Cartpole-XGBoost/blob/master/Cartpole.ipynb)  |       | 
+| [iRyanBell](https://github.com/iRyanBell)        | 8                    | [writeup](https://github.com/iRyanBell/dqn_cartpole/blob/master/cartpole.ipynb)  | [video](https://github.com/iRyanBell/dqn_cartpole/blob/master/cartpole.mp4?raw=true)      | 
 | [Blake Richey](https://github.com/BlakeERichey)        | 20                    | [writeup](https://github.com/BlakeERichey/AI-Environment-Development/tree/master/Deep%20Q%20Learning/cartpole)  |       | 
-| [iRyanBell](https://github.com/iRyanBell)        | 22                    | [writeup](https://github.com/iRyanBell/dqn_cartpole/blob/master/cartpole.ipynb)  | [video](https://github.com/iRyanBell/dqn_cartpole/blob/master/cartpole.mp4?raw=true)      | 
 | [MisterTea](https://github.com/MisterTea), [econti](https://github.com/econti)        | 24                    | [writeup](https://github.com/facebookresearch/BlueWhale)  |       | 
 | [yingzwang](https://github.com/yingzwang) | 32 | [writeup](https://gist.github.com/yingzwang/2c5b455907942c7bdf3c0fece640095b#file-deepq-cartpole-ipynb) |      |
 | [sharvar](https://github.com/sharvar/gym) | 33 | [writeup](https://github.com/sharvar/gym/blob/master/cartpole_train_ppo_v2.py) | | 
