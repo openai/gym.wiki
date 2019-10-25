@@ -356,7 +356,12 @@ This task was introduced in [Dietterich2000] to illustrate some issues in hierar
 |[Brungi Vishwa Sourab](https://github.com/vishwasourab)|9.23 | [writeup](https://github.com/vishwasourab/openai_Taxi_v2/blob/master/Taxi_V2.ipynb) ||
 
 ### GuessingGame-V0
+The goal of the game is to guess within 1% of the randomly chosen number within 200 time steps
+
+After each step the agent is provided with one of four possible observations which indicate where the guess is in relation to the randomly chosen number
+
+
 
 | User         | Episodes Before Solbe | Write-up | Video | Solved In Episode |
 |--------------|----------------------------------|----------|-------|-------------------|
-|[Anandha Krishnan H](https://github.com/AKing1998)|9.716 | [writeup](https://github.com/AKing1998/Gym-Toy-Text-Guessing-Game-V0)||
+|[Anandha Krishnan H](https://github.com/AKing1998)|51 | [writeup](https://github.com/AKing1998/Gym-Toy-Text-Guessing-Game-V0)||
