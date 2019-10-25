@@ -6,7 +6,7 @@
 * [Leaderboard Page](https://github.com/openai/gym/wiki/Leaderboard#FrozenLake-v0)
 * Old links:
   * [Environment Page](https://gym.openai.com/envs/FrozenLake-v0)  
-  * [Algorithms Page](https://gym.openai.com/algorithms?groups=classic_control)
+  
 
 ### Description
 The goal of the game is to guess within 1% of the randomly chosen number within 200 time steps
