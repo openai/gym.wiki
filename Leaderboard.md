@@ -25,6 +25,7 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 |--------------|-----------------------|----------|-------| 
 | [Daniel Sallander](https://github.com/DanielSallander)        | 4                    | [writeup](https://github.com/DanielSallander/Cartpole-XGBoost/blob/master/Cartpole.ipynb)  |       | 
 | [iRyanBell](https://github.com/iRyanBell)        | 8                    | [writeup](https://github.com/iRyanBell/dqn_cartpole/blob/master/cartpole.ipynb)  | [video](https://github.com/iRyanBell/dqn_cartpole/blob/master/cartpole.mp4?raw=true)      | 
+| [Keavnn](https://github.com/StepNeverStop)        | 12                    | [writeup](https://github.com/StepNeverStop/RLs/tree/master/gym_Leaderboard/CartPole-v0)  |       | 
 | [Blake Richey](https://github.com/BlakeERichey)        | 20                    | [writeup](https://github.com/BlakeERichey/AI-Environment-Development/tree/master/Deep%20Q%20Learning/cartpole)  |       | 
 | [LukaszFuszara](https://github.com/lfuszara1) | 22 | [writeup](https://github.com/lfuszara1/rl-fast/tree/master/CartPole-v0) | [video](https://www.youtube.com/watch?v=GIqH8GSRBc4) | |
 | [MisterTea](https://github.com/MisterTea), [econti](https://github.com/econti)        | 24                    | [writeup](https://github.com/facebookresearch/BlueWhale)  |       | 
