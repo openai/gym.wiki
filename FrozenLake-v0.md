@@ -14,8 +14,7 @@ The goal of the game is to guess within 1% of the randomly chosen number within 
 After each step the agent is provided with one of four possible observations which indicate where the guess is in relation to the randomly chosen number
 
 ### Source
-Came from this Colab and blog
-[Blog](https://colab.research.google.com/drive/1oqon14Iq8jzx6PhMJvja-mktFTru5GPl#scrollTo=5aQKQMJTJBPH)
+
 
 
 ## Environment
