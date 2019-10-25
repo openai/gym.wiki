@@ -2,7 +2,7 @@
 
 ### Details
 * Name: FrozenLake-v0  
-* Category: Classic Control
+* Category: Guessing
 * [Leaderboard Page](https://github.com/openai/gym/wiki/Leaderboard#FrozenLake-v0)
 * Old links:
   * [Environment Page](https://gym.openai.com/envs/FrozenLake-v0)  
