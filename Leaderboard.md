@@ -145,6 +145,7 @@ Landing pad is always at coordinates (0,0). Coordinates are the first two number
 
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------|
+| [Keavnn](https://github.com/StepNeverStop)        | 16                    | [writeup](https://github.com/StepNeverStop/RLs/tree/master/gym_Leaderboard/LunarLander-v2)  |       | 
 | [liu](https://github.com/createamind/DRL)    | 29 (Average:100)             | [Write-up](https://github.com/createamind/DRL/tree/master/spinup/envs/LunarLander) |       | 
 | [Ash Bellett](https://github.com/ashbellett) | 101 | [Write-up](https://github.com/ashbellett/reinforcement-learning/tree/master/dqn) | [Video](https://github.com/ashbellett/reinforcement-learning/tree/master/dqn/output/video) |
 | [A. Myachin](https://github.com/furfa) and [R. Potemin](https://github.com/poteminr)    | 231                  | [Write-up](https://github.com/poteminr/LunarLander-v2.0-BestSolve/blob/master/Scripts/MAIN.py) | [GIF](https://github.com/furfa/LunarLander-v2-Solve/blob/master/img/preview.gif) |
