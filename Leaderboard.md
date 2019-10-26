@@ -367,3 +367,4 @@ After each step the agent is provided with one of four possible observations whi
 | User         | Episodes Before Solbe | Write-up | Video | Solved In Episode |
 |--------------|----------------------------------|----------|-------|-------------------|
 |[Anandha Krishnan H](https://github.com/AKing1998)|51 | [writeup](https://github.com/AKing1998/Gym-Toy-Text-Guessing-Game-V0)||
+|[Britto Sabu](https://github.com/brittosabu)|53 | [writeup](https://github.com/brittosabu/Guessing-game)||
