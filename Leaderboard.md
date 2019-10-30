@@ -375,4 +375,4 @@ After each step the agent is provided with one of four possible observations whi
 
 | User         | Episodes Before Solbe | Write-up | Video | Solved In Episode |
 |--------------|----------------------------------|----------|-------|-------------------|
-|[Knitemblazor](https://github.com/knitemblazor)||[writeup](https://github.com/knitemblazor/frozen_lake_openaigym)
+|[Knitemblazor](https://github.com/knitemblazor)|100|[writeup](https://github.com/knitemblazor/frozen_lake_openaigym)
