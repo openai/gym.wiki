@@ -376,4 +376,4 @@ The agent controls the movement of a character in a grid world. Some tiles of th
 
 | User         | Episodes Before Solbe | Write-up | Video | Solved In Episode |
 |--------------|----------------------------------|----------|-------|-------------------|
-|[Knitemblazor](https://github.com/knitemblazor)|100|[writeup](https://github.com/knitemblazor/frozen_lake_openaigym)
+|[Nitish tom michael](https://github.com/knitemblazor)|100|[writeup](https://github.com/knitemblazor/frozen_lake_openaigym)
