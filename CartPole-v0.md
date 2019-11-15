@@ -38,15 +38,16 @@ Num | Action
 Note: The amount the velocity is reduced or increased is not fixed as it depends on the angle the pole is pointing. This is because the center of gravity of the pole increases the amount of energy needed to move the cart underneath it
 
 ### Reward
-Reward is 1 for every step taken, including the termination step
+Reward is 1 for every step taken, including the termination step.
+The threshold is 475 for v1.
 
 ### Starting State
-All observations are assigned a uniform random value between ±0.05
+All observations are assigned a uniform random value between ±0.05.
 
 ### Episode Termination
 1. Pole Angle is more than ±12°
 2. Cart Position is more than ±2.4 (center of the cart reaches the edge of the display)
-3. Episode length is greater than 200
+3. Episode length is greater than 200 (500 for v1).
 
 ### Solved Requirements
 Considered solved when the average reward is greater than or equal to 195.0 over 100 consecutive trials.
