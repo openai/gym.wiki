@@ -377,3 +377,10 @@ The agent controls the movement of a character in a grid world. Some tiles of th
 | User         | Episodes Before Solbe | Write-up | Video | Solved In Episode |
 |--------------|----------------------------------|----------|-------|-------------------|
 |[Nitish tom michael](https://github.com/knitemblazor)|100|[writeup](https://github.com/knitemblazor/frozen_lake_openaigym)
+
+### FrozenLake8x8-v0
+The agent controls the movement of a character in a grid world. Some tiles of the grid are walkable, and others lead to the agent falling into the water. Additionally, the movement direction of the agent is uncertain and only partially depends on the chosen direction. The agent is rewarded for finding a walkable path to a goal tile.
+
+| User         | Episodes Before Solve | Write-up | Video | Solved In Episode |
+|--------------|----------------------------------|----------|-------|-------------------|
+|[Sukesh Shenoy](https://github.com/sukesh167)||[writeup](https://github.com/sukesh167/OpenAI_GYM_TOY_TEXT_FrozenLake8x8-v0/tree/master)
