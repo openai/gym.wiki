@@ -27,7 +27,7 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 | [iRyanBell](https://github.com/iRyanBell)        | 2                    | [writeup](https://github.com/iRyanBell/dqn_cartpole/blob/master/cartpole.ipynb)  |       | 
 | [Daniel Sallander](https://github.com/DanielSallander)        | 4                    | [writeup](https://github.com/DanielSallander/Cartpole-XGBoost/blob/master/Cartpole.ipynb)  |       |
 | [Kapil Chauhan](https://github.com/kapilnchauhan77)        | 4                    | [writeup](https://github.com/kapilnchauhan77/CartPole_DQN/blob/master/CartPole_v0.ipynb)  |       | 
-| [Ben Harris](https://github.com/Ben-C-Harris) | 12 | [writeup] (https://github.com/Ben-C-Harris/reinforcement-learning-pole-balance) | [video](https://github.com/Ben-C-Harris/reinforcement-learning-pole-balance/blob/master/GIFs/RunningModelExample.gif) | 
+| [Ben Harris](https://github.com/Ben-C-Harris) | 12 | [writeup](https://github.com/Ben-C-Harris/reinforcement-learning-pole-balance) | [video](https://github.com/Ben-C-Harris/reinforcement-learning-pole-balance/blob/master/GIFs/RunningModelExample.gif) | 
 | [Blake Richey](https://github.com/BlakeERichey)        | 20                    | [writeup](https://github.com/BlakeERichey/AI-Environment-Development/tree/master/Deep%20Q%20Learning/cartpole)  |       | 
 | [LukaszFuszara](https://github.com/lfuszara1) | 22 | [writeup](https://github.com/lfuszara1/rl-fast/tree/master/CartPole-v0) | [video](https://www.youtube.com/watch?v=GIqH8GSRBc4) | |
 | [MisterTea](https://github.com/MisterTea), [econti](https://github.com/econti)        | 24                    | [writeup](https://github.com/facebookresearch/BlueWhale)  |       | 
