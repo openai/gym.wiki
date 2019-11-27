@@ -4,7 +4,7 @@ This wiki page is a community driven page. Anyone can edit this page and add to 
 
 Links to videos are optional, but encouraged. Videos can be youtube, instagram, a tweet, or other public links. Write-ups should explain how to reproduce the result, and can be in the form of a simple gist link, blog post, or github repo.
 
-We have begun to copy over the previous performance scores and write-up links over from the the [previous page](https://gym.openai.com/envs/). This is an ongoing effort, and we can use some help.
+We have begun to copy over the previous performance scores and write-up links over from the [previous page](https://gym.openai.com/envs/). This is an ongoing effort, and we can use some help.
 
 # Environments
 
