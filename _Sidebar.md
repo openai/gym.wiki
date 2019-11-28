@@ -1,6 +1,6 @@
 # OpenAI Wiki
-
-* [Home](https://github.com/openai/gym/wiki/)
+* [Gym Repository](https://github.com/openai/gym/)
+* [Wiki Home](https://github.com/openai/gym/wiki/)
 * [Leaderboard](https://github.com/openai/gym/wiki/Leaderboard)
 * [Environments](https://github.com/openai/gym/wiki/Environments)
   * [CartPole-v0](https://github.com/openai/gym/wiki/CartPole-v0)
