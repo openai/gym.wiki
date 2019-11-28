@@ -1,7 +1,7 @@
 ## Overview
 Incomplete page. Please contribute if you can. Use [this file](https://github.com/openai/gym/blob/master/gym/envs/mujoco/assets/humanoid.xml) and [this file](http://www.mujoco.org/book/source/mjdata.h) to get hint
 
-Get your quaternion conversion straight. It is active Hamiltonian convention. See [this site](https://www.euclideanspace.com/maths/geometry/rotations/conversions/eulerToQuaternion/steps/index.htm) for clarification.
+Get your quaternion conversion straight. It is an active Hamiltonian convention. See [this site](https://www.euclideanspace.com/maths/geometry/rotations/conversions/eulerToQuaternion/steps/index.htm) for clarification.
 
 
 ### Details
@@ -17,7 +17,7 @@ Make a three-dimensional bipedal robot walk forward as fast as possible, without
 ### Environment
 
 ## Observation
-The openai gym environment hides first **2 dimensions** of `qpos` returned by MoJoCo. The correspond to `x` and `y` co-ordinate of the robot root (abdomen). The reason is these quantity can grow boundlessly and their absolute value do not carry any significance. If you want to obtain the full state just use `env.env.state_vector()` and you will get a 47 dimensional vector containing `qpos` and `qvel`. reffer to `mujoco_env.py`. All the joint angles are in radians.
+The OpenAI gym environment hides first **2 dimensions** of `qpos` returned by MoJoCo. They correspond to `x` and `y` coordinate of the robot root (abdomen). The reason is this quantity can grow boundlessly and their absolute value does not carry any significance. If you want to obtain the full state just use `env.env.state_vector()` and you will get a 47-dimensional vector containing `qpos` and `qvel`. refer to `mujoco_env.py`. All the joint angles are in radians.
 
 Type: Box(376)
 
@@ -79,14 +79,14 @@ Num | Name                 | [Gear](http://www.mujoco.org/book/modeling.html) |
 
 ## Reward
 
-Reward is given for ... To be completed
+The reward is given for ... To be completed
 
 ## Starting State
 `qpos = [0, 0, 1.4, 1, 0, 0 ... 0]` and `qvel = np.zeros((23,))`
 
 ## Episode Termination
 
-The episode ends when the the researcher decided to.
+The episode ends when the researcher decided to.
 
 ## Solved Requirements
 
