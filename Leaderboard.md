@@ -1,1 +1,387 @@
-.
+This page tracks the performance of user algorithms for various tasks in gym. Previously, users could submit their scores directly to [gym.openai.com/envs](https://gym.openai.com/envs/), but it has been decided that a simpler wiki might do this task more efficiently.
+
+This wiki page is a community driven page. Anyone can edit this page and add to it. We encourage you to contribute and modify this page and add your scores and links to your write-ups and code to reproduce your results. We also encourage you to add new tasks with the gym interface, but not in the core gym library (such as roboschool) to this page as well.
+
+Links to videos are optional, but encouraged. Videos can be youtube, instagram, a tweet, or other public links. Write-ups should explain how to reproduce the result, and can be in the form of a simple gist link, blog post, or github repo.
+
+We have begun to copy over the previous performance scores and write-up links over from the [previous page](https://gym.openai.com/envs/). This is an ongoing effort, and we can use some help.
+
+# Environments
+
+## Classic control
+
+### CartPole-v0
+
+<img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31701291-3b9f3d94-b384-11e7-8ee1-70fb1e7deb63.PNG">
+A pole is attached by an un-actuated joint to a cart, which moves along a frictionless track. The system is controlled by applying a force of +1 or -1 to the cart. The pendulum starts upright, and the goal is to prevent it from falling over. A reward of +1 is provided for every timestep that the pole remains upright. The episode ends when the pole is more than 15 degrees from vertical, or the cart moves more than 2.4 units from the center.
+
+* [Environment Details](https://github.com/openai/gym/wiki/CartPole-v0)
+
+* *CartPole-v0 defines "solving" as getting average reward of 195.0 over 100 consecutive trials.*
+
+* *This environment corresponds to the version of the cart-pole problem described by Barto, Sutton, and Anderson [Barto83].*
+
+| User         | Episodes before solve | Write-up | Video | 
+|--------------|-----------------------|----------|-------| 
+| [Keavnn](https://github.com/StepNeverStop)        | 0                    | [writeup](https://github.com/StepNeverStop/RLs/tree/master/gym_Leaderboard/CartPole-v0)  |       |
+| [iRyanBell](https://github.com/iRyanBell)        | 2                    | [writeup](https://github.com/iRyanBell/dqn_cartpole/blob/master/cartpole.ipynb)  |       | 
+| [Daniel Sallander](https://github.com/DanielSallander)        | 4                    | [writeup](https://github.com/DanielSallander/Cartpole-XGBoost/blob/master/Cartpole.ipynb)  |       |
+| [Kapil Chauhan](https://github.com/kapilnchauhan77)        | 4                    | [writeup](https://github.com/kapilnchauhan77/CartPole_DQN/blob/master/CartPole_v0.ipynb)  |       | 
+| [Ben Harris](https://github.com/Ben-C-Harris) | 12 | [writeup](https://github.com/Ben-C-Harris/reinforcement-learning-pole-balance) | [video](https://github.com/Ben-C-Harris/reinforcement-learning-pole-balance/blob/master/GIFs/RunningModelExample.gif) | 
+| [Blake Richey](https://github.com/BlakeERichey)        | 20                    | [writeup](https://github.com/BlakeERichey/AI-Environment-Development/tree/master/Deep%20Q%20Learning/cartpole)  |       | 
+| [LukaszFuszara](https://github.com/lfuszara1) | 22 | [writeup](https://github.com/lfuszara1/rl-fast/tree/master/CartPole-v0) | [video](https://www.youtube.com/watch?v=GIqH8GSRBc4) | |
+| [MisterTea](https://github.com/MisterTea), [econti](https://github.com/econti)        | 24                    | [writeup](https://github.com/facebookresearch/BlueWhale)  |       | 
+| [yingzwang](https://github.com/yingzwang) | 32 | [writeup](https://gist.github.com/yingzwang/2c5b455907942c7bdf3c0fece640095b#file-deepq-cartpole-ipynb) |      |
+| [sharvar](https://github.com/sharvar/gym) | 33 | [writeup](https://github.com/sharvar/gym/blob/master/cartpole_train_ppo_v2.py) | | 
+| [nuggfr](https://github.com/nuggfr) | 38 | [writeup](https://github.com/nuggfr/cartpole-xcs-rc) | |
+| [SurenderHarsha](https://github.com/SurenderHarsha/OpenAIGym-Cartpole-Evolution-)        |40                  |[writeup](https://github.com/SurenderHarsha/OpenAIGym-Cartpole-Evolution-)|       |
+| [n1try](https://github.com/n1try)        | 85                    | [writeup](https://gist.github.com/n1try/2a6722407117e4d668921fce53845432#file-dqn_cartpole-py)  |       | 
+| [khev](https://github.com/Khev/RL-practice-keras)        | 96                    | [writeup](https://github.com/Khev/RL-practice-keras/blob/master/DDQN/write_up_for_openai.ipynb)  |  [video](https://github.com/Khev/RL-practice-keras/blob/master/DDQN/movies/cartpole_trained.gif)     |
+| [ceteke](https://github.com/ceteke)        | 99                    | [writeup](https://github.com/ceteke/RL/blob/master/Approximation/Linear%20Sarsa.ipynb)  |       |
+|[manikanta](https://github.com/manikantanallagatla)      | 100          |[writeup](https://github.com/manikantanallagatla/openai-cartpole-v0)    |[video](https://github.com/manikantanallagatla/openai-cartpole-v0/blob/master/openaicartpole.mp4)          |
+|[BS Haney](https://github.com/Bhaney44)      | 100          |[Write-up](https://github.com/Bhaney44/CartPole)    |[YouTube](https://www.youtube.com/watch?v=T4SejVqE0X4)          |
+| [JamesUnicomb](https://github.com/JamesUnicomb) | 145               | [writeup](https://github.com/JamesUnicomb/ReinforcementLearning/blob/master/DynaQLearning/CartPole.py)  | [video](https://www.youtube.com/watch?v=9-BVscTVvlw) |
+| [Harshit Singh Lodha](https://github.com/harshitandro) | 265               | [writeup](https://github.com/harshitandro/Deep-Q-Network)  | [gif](https://github.com/harshitandro/Deep-Q-Network/blob/master/results/agent_play/agentplay_CartPole-v0_1534607382.5808585.gif) |
+| [mbalunovic](https://github.com/mbalunovic)   | 306                   | [writeup](https://gist.github.com/mbalunovic/fb7392e2c09b2c3895a354c3ad36497e#file-cartpole_q_network-py)  |       | 
+| [onimaru](https://github.com/onimaru)   | 355          |[writeup](https://gist.github.com/onimaru/ea2f88c2156a77ce7262fb5e2f112fe0#CartPole_solving.py)   | [video](https://youtu.be/q48fVY0Vsso)      | 
+| [Google Search "M Kunthe"](https://github.com/SanthoshMKunthe)        | 382                    | [writeup](https://github.com/SanthoshMKunthe/CartPole/blob/master/main.py)  |       | 
+
+
+### MountainCar-v0
+
+<img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31701297-3ebf291c-b384-11e7-8289-24f1d392fb48.PNG">
+A car is on a one-dimensional track, positioned between two "mountains". The goal is to drive up the mountain on the right; however, the car's engine is not strong enough to scale the mountain in a single pass. Therefore, the only way to succeed is to drive back and forth to build up momentum.
+
+* [Environment details](https://github.com/openai/gym/wiki/MountainCar-v0)
+* *MountainCar-v0 defines "solving" as getting average reward of -110.0 over 100 consecutive trials.*
+* *This problem was first described by Andrew Moore in his PhD thesis [Moore90].*
+
+| User               | Episodes before solve | Write-up | Video | 
+|--------------------|-----------------------|----------|-------| 
+|[Zhiqing Xiao](https://github.com/ZhiqingXiao)|0 (use close-form preset policy) |[writeup](https://github.com/ZhiqingXiao/OpenAIGymSolution/blob/master/MountainCar-v0_close_form/mountaincar_v0_close_form.ipynb)||
+| [Keavnn](https://github.com/StepNeverStop)        | 47                    | [writeup](https://github.com/StepNeverStop/RLs/tree/master/gym_Leaderboard/MountainCar-v0)  |       |
+|[Zhiqing Xiao](https://github.com/ZhiqingXiao)|75|[writeup](https://github.com/ZhiqingXiao/OpenAIGymSolution/tree/master/MountainCar-v0)|[video](https://github.com/ZhiqingXiao/OpenAIGymSolution/tree/master/MountainCar-v0/records)|
+|[Anas Mohamed](https://github.com/amohamed11)|341|[Link](https://github.com/amohamed11/OpenAIGym-Solutions#openaigym-solutions)|[Link](https://streamable.com/sro3q)| 
+| [Harshit Singh Lodha](https://github.com/harshitandro) | 643               | [writeup](https://github.com/harshitandro/Deep-Q-Network)  | [gif](https://github.com/harshitandro/Deep-Q-Network/blob/master/results/agent_play/agentplay_MountainCar-v0_1534667457.5695965.gif) |
+| [jing582](https://github.com/jing582)            | 1119                  |          |       | 
+| [DaveLeongSingapore](https://github.com/DaveLeongSingapore) | 1967                  |          |       | 
+| [Pechckin](https://github.com/Pechckin) | 30 | [writeup](https://github.com/Pechckin/MountainCar/blob/master/MountainCar-v0.py) |      |
+| [Amit](https://github.com/amitkvikram) | 1000-1200 | [writeup](https://github.com/amitkvikram/rl-agent/blob/master/mountainCar-v0-sarsa.ipynb) | [video](https://github.com/amitkvikram/rl-agent/blob/master/mountainCar.mov) |
+
+### MountainCarContinuous-v0
+
+<img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31701297-3ebf291c-b384-11e7-8289-24f1d392fb48.PNG">
+A car is on a one-dimensional track, positioned between two "mountains". The goal is to drive up the mountain on the right; however, the car's engine is not strong enough to scale the mountain in a single pass. Therefore, the only way to succeed is to drive back and forth to build up momentum. Here, the reward is greater if you spend less energy to reach the goal
+
+Here, this is the continuous version.
+
+* [Environment details](https://github.com/openai/gym/wiki/MountainCarContinuous-v0)
+* *MountainCarContinuous-v0 defines "solving" as getting average reward of 90.0 over 100 consecutive trials.*
+* *This problem was first described by Andrew Moore in his PhD thesis [Moore90].*
+
+| User                                    | Episodes before solve | Write-up                                                                                        | Video | 
+|-----------------------------------------|-----------------------|-------------------------------------------------------------------------------------------------|-------| 
+| [Ashioto](https://github.com/Ashioto)   | 1                     | [writeup](https://gist.github.com/Ashioto/10ec680395db48ddac1ad848f5f7382c#file-actorcritic-py) |       | 
+| [Keavnn](https://github.com/StepNeverStop)   | 11                     | [writeup](https://github.com/StepNeverStop/RLs/tree/master/gym_Leaderboard/MountainCarContinuous-v0) |       | 
+| [camigord](https://github.com/camigord) | 18                    | [writeup](https://gist.github.com/camigord/48d193a61c624a20071465bcf3504565#file-readme-md)     |       | 
+| [Tobias Steidle](https://github.com/tobiassteidle) | 32                    | [writeup](https://github.com/tobiassteidle/Reinforcement-Learning/tree/master/OpenAI/MountainCarContinuous-v0) | [video](https://www.youtube.com/watch?v=RGKRfxfEFEA)|
+| [lirnli](https://github.com/lirnli)     | 33                    | [writeup](https://gist.github.com/lirnli/d46639c867e1a4620fa3002326bd2f1f#file-ddpg-md)         |       | 
+| [khev](https://github.com/Khev/RL-practice-keras/blob/master/DDPG/writeup_for_openai.ipynb)     | 130                    | [writeup](https://github.com/Khev/RL-practice-keras/tree/master/DDPG)         |   [video](https://github.com/Khev/RL-practice-keras/blob/master/DDPG/movies/mountain_trained.gif)|
+| [Pechckin](https://github.com/Pechckin) | 20 | [writeup](https://github.com/Pechckin/MountainCar/blob/master/MountainCarContinuous-v0.py) |      | 
+| [Nikhil Barhate](https://github.com/nikhilbarhate99) | 200 (HAC) | [writeup](https://github.com/nikhilbarhate99/Hierarchical-Actor-Critic-HAC-PyTorch) |  [gif](https://github.com/nikhilbarhate99/Hierarchical-Actor-Critic-HAC-PyTorch/blob/master/gif/MountainCarContinuous-v0.gif)     | 
+
+
+### Pendulum-v0
+<img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31701471-726f54c0-b385-11e7-9f05-5c50f2affbb4.PNG">
+The inverted pendulum swingup problem is a classic problem in the control literature. In this version of the problem, the pendulum starts in a random position, and the goal is to swing it up so it stays upright.
+
+* [Environment details](https://github.com/openai/gym/wiki/Pendulum-v0)
+* *Pendulum-v0 is an unsolved environment, which means it does not have a specified reward threshold at which it's considered solved.*
+
+| User                                        | Best 100-episode performance | Write-up                                                                                            | Video | 
+|---------------------------------------------|------------------------------|-----------------------------------------------------------------------------------------------------|-------| 
+| [msinto93](https://github.com/msinto93)         | -123.11 ± 6.86               | [D4PG](https://github.com/msinto93/D4PG) |       | 
+| [msinto93](https://github.com/msinto93)         | -123.79 ± 6.90               | [DDPG](https://github.com/msinto93/DDPG) |       | 
+| [heerad](https://github.com/heerad)         | -134.48 ± 9.07               | [writeup](https://gist.github.com/heerad/1983d50c6657a55298b67e69a2ceeb44#file-ddpg-pendulum-v0-py) |       | 
+| [BS Haney](https://github.com/Bhaney44)   | -135              | [Write-up](https://github.com/Bhaney44/Pendulum) |   [YouTube](https://www.youtube.com/watch?v=v6IEpH4vYq0)   |
+| [ThyrixYang](https://github.com/ThyrixYang) | -136.16 ± 11.97              | [writeup](https://gist.github.com/ThyrixYang/0422de21ed1aa7de29f2c946eff78faf#file-cem_pendulum-py) |       | 
+| [lirnli](https://github.com/lirnli)         | -152.24 ± 10.87              | [writeup](https://gist.github.com/lirnli/de83ef1cdf57b9ac030cc30aa231102f#file-ddpg-pendulum-v0-md) |       | 
+
+
+### Acrobot-v1
+<img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/32645660-4117b140-c59d-11e7-8290-43ed1b384dac.PNG">
+
+The acrobot system includes two joints and two links, where the joint between the two links is actuated. Initially, the links are hanging downwards, and the goal is to swing the end of the lower link up to a given height.
+
+* *Acrobot-v1* is an unsolved environment, which means it does not have a specified reward threshold at which it's considered solved.*
+* *Control of Acrobot around equilibrium was described by J. Hauser and R. Murray in ACC 1990. Swing-up control of Acrobot is in M. W. Spong, IEEE Control Systems Magazine, 1995.*
+* *Learning control on Acrobot was first described by Sutton [Sutton96]. We are using the version from RLPy [Geramiford15], which uses Runge-Kutta integration for better accuracy.*
+
+
+| User               | Best 100-episode performance | Write-up | Video | 
+|--------------------|------------------------------|----------|-------| 
+| mallochio          | -42.37 ± 4.83      |         |  [taken down](https://gym.openai.com/evaluations/eval_AXtZeKiTzilcUHfpwjrwA/#reproducibility)     | 
+| marunowskia        | -59.31 ± 1.23                |          |       | 
+| MontrealAI         | -60.82 ± 0.06                |          |       | 
+| [BS Haney](https://github.com/Bhaney44)   | -61.8              | [Write-up](https://github.com/Bhaney44/Acrobot/tree/master) |   [YouTube](https://www.youtube.com/watch?v=7x5KrtiOaCM&feature=youtu.be)   | 
+| Daniel Barbosa     | -67.18                       | [writeup](https://github.com/danielnbarbosa/angela)         |       |
+| lirnli             | -72.09 ± 1.15                |          |       | 
+| tsdaemon           | -77.87 ± 1.54                |          |       | 
+| a7b23              | -80.68 ± 1.18                |          |       | 
+| DaveLeongSingapore | -84.02 ± 1.46                |          |       | 
+| loicmarie          | -99.18 ± 2.60                |          |       | 
+| simonoso           | -113.66 ± 5.15               |          |       | 
+| alebac             | -427.26 ± 15.02              |          |       | 
+| mehdimerai         | -500.00 ± 0.00               |          |       | 
+
+
+
+## Box2D
+
+### LunarLander-v2
+
+<img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31702728-c2b8db88-b38d-11e7-8d1e-d15450303bdd.PNG">
+Landing pad is always at coordinates (0,0). Coordinates are the first two numbers in state vector. Reward for moving from the top of the screen to landing pad and zero speed is about 100..140 points. If lander moves away from landing pad it loses reward back. Episode finishes if the lander crashes or comes to rest, receiving additional -100 or +100 points. Each leg ground contact is +10. Firing main engine is -0.3 points each frame. Solved is 200 points. Landing outside landing pad is possible. Fuel is infinite, so an agent can learn to fly and then land on its first attempt. Four discrete actions available: do nothing, fire left orientation engine, fire main engine, fire right orientation engine.
+
+* *LunarLander-v2 defines "solving" as getting average reward of 200 over 100 consecutive trials.*=
+* *by @olegklimov*
+
+| User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
+|-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------|
+| [Keavnn](https://github.com/StepNeverStop)        | 16                    | [writeup](https://github.com/StepNeverStop/RLs/tree/master/gym_Leaderboard/LunarLander-v2)  |       | 
+| [liu](https://github.com/createamind/DRL)    | 29 (Average:100)             | [Write-up](https://github.com/createamind/DRL/tree/master/spinup/envs/LunarLander) |       | 
+| [Ash Bellett](https://github.com/ashbellett) | 101 | [Write-up](https://github.com/ashbellett/reinforcement-learning/tree/master/dqn) | [Video](https://github.com/ashbellett/reinforcement-learning/tree/master/dqn/output/video) |
+| [A. Myachin](https://github.com/furfa) and [R. Potemin](https://github.com/poteminr)    | 231                  | [Write-up](https://github.com/poteminr/LunarLander-v2.0-BestSolve/blob/master/Scripts/MAIN.py) | [GIF](https://github.com/furfa/LunarLander-v2-Solve/blob/master/img/preview.gif) |
+| [Daniel T. Plop](https://github.com/plopd)    | 295                  | [Write-up](https://github.com/plopd/deep-reinforcement-learning/blob/master/dqn/Deep_Q_Network.ipynb) | [GIF](https://github.com/plopd/deep-reinforcement-learning/blob/master/dqn/results/trained_agent.gif) |
+| [Christoph Powazny](https://github.com/cpow-89)    | 658                  | [writeup](https://github.com/cpow-89/Extended-Deep-Q-Learning-For-Open-AI-Gym-Environments) | [gif](https://raw.githubusercontent.com/cpow-89/Extended-Deep-Q-Learning-For-Open-AI-Gym-Environments/master/images/Lunar_Lander_v2.gif) |
+| [Daniel Barbosa](https://github.com/danielnbarbosa)    | 674                  | [writeup](https://github.com/danielnbarbosa/angela) | [gif](https://github.com/danielnbarbosa/angela/blob/master/results/videos/lunarlander.gif) |
+| [Xinli Yu](https://github.com/XinliYu)    | 805                  | [writeup](https://github.com/XinliYu/RL-Projects/tree/master/LunarLander) | [gif](https://github.com/XinliYu/RL-Projects/blob/master/LunarLander/demo.gif) |
+| [Ruslan Miftakhov](https://github.com/RMiftakhov)    | 814                  | [writeup](https://github.com/RMiftakhov/LunarLander-v2-drlnd) | [gif](https://github.com/RMiftakhov/LunarLander-v2-drlnd/blob/master/LunarLander.gif) |
+| [Ollie Graham](https://github.com/Cozmo25)    | 987                  | [writeup](https://github.com/Cozmo25/openai-lunar-lander-v2) | [gif](https://media.giphy.com/media/cXRdX62pnY4gU0USxg/giphy.gif) |
+| [Nikhil Barhate](https://github.com/nikhilbarhate99)    | 1500           | [writeup](https://github.com/nikhilbarhate99/Actor-Critic) | [gif](https://github.com/nikhilbarhate99/Actor-Critic/blob/master/gif/1.gif) |
+| [Udacity DRLND Team](https://www.udacity.com/course/deep-reinforcement-learning-nanodegree--nd893) | 1504 | [writeup](https://github.com/udacity/deep-reinforcement-learning/blob/master/dqn/solution/Deep_Q_Network_Solution.ipynb)| [gif](https://user-images.githubusercontent.com/10624937/42135612-cbff24aa-7d12-11e8-9b6c-2b41e64b3bb0.gif) |
+| [Sigve Rokenes](https://github.com/evgiz)    | 1590           | [writeup](http://evgiz.net/article/2019/02/02/) | [gif](https://github.com/evgiz/learning-rl/blob/master/gym/lunarlander-v2/lunarlander.gif) |
+| [JamesUnicomb](https://github.com/JamesUnicomb)       | 2100                  | [writeup](https://github.com/JamesUnicomb/ReinforcementLearning/blob/master/PolicyGradients/LunarLander.py) | [video](https://www.youtube.com/watch?v=gdfSkWu2aio)   |
+|[ksankar](https://github.com/xsankar?tab=repositories) |2148 | Working on it ||
+| [koltafrickenfer](https://github.com/koltafrickenfer) | 499474                | [writeup](https://gist.github.com/koltafrickenfer/7465e70d0f0f34581eda42d8342318d0#file-gistfile1-txt) |  [youtube](https://www.youtube.com/watch?v=EZ5rxSCGUw4)     |
+
+### LunarLanderContinuous-v2
+
+<img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31702728-c2b8db88-b38d-11e7-8d1e-d15450303bdd.PNG">
+Landing pad is always at coordinates (0,0). Coordinates are the first two numbers in state vector. Reward for moving from the top of the screen to landing pad and zero speed is about 100..140 points. If lander moves away from landing pad it loses reward back. Episode finishes if the lander crashes or comes to rest, receiving additional -100 or +100 points. Each leg ground contact is +10. Firing main engine is -0.3 points each frame. Solved is 200 points. Landing outside landing pad is possible. Fuel is infinite, so an agent can learn to fly and then land on its first attempt. Action is two real values vector from -1 to +1. First controls main engine, -1..0 off, 0..+1 throttle from 50% to 100% power. Engine can't work with less than 50% power. Second value -1.0..-0.5 fire left engine, +0.5..+1.0 fire right engine, -0.5..0.5 off.
+
+* *LunarLanderContinuous-v2 defines "solving" as getting average reward of 200 over 100 consecutive trials.*
+ 
+| User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
+|-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
+| [Keavnn](https://github.com/StepNeverStop)        | 30                    | [writeup](https://github.com/StepNeverStop/RLs/tree/master/gym_Leaderboard/LunarLanderContinuous-v2)  |       | 
+| [liu](https://github.com/createamind/DRL)    | 57 (Average:100)                  | [Write-up](https://github.com/createamind/DRL/tree/master/spinup/envs/LunarLander) |           |
+| [BS Haney](https://github.com/Bhaney44)    | 100                  | [Write-up](https://github.com/Bhaney44/OpenAI_Lunar_Lander_B) | [YouTube](https://www.youtube.com/watch?v=vb15JFOEtLg) |
+| [Nikhil Barhate](https://github.com/nikhilbarhate99)    | 1500                  | [Write-up](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2) | [GIF](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2/blob/master/gif/GIF-TWO.gif) |
+| [Tom](https://github.com/TomeASilva)    | 5000               | [Write-up](https://github.com/TomeASilva/A3C-algorithm-implementation-for-continous-and-multidimensional-actions) | [YouTube](https://www.youtube.com/watch?v=YH27CMsuSN4&feature=youtu.be) |
+| [Sigve Rokenes](https://github.com/evgiz)    | 5300                  | [Write-up](http://evgiz.net/article/2019/02/10/) | [GIF](http://evgiz.net/article/2019/02/10/img/lunarlander.gif) |
+
+### BipedalWalker-v2
+
+<img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31702845-786ae5a2-b38e-11e7-8a8c-0952bf6490c0.PNG">
+Reward is given for moving forward, total 300+ points up to the far end. If the robot falls, it gets -100. Applying motor torque costs a small amount of points, more optimal agent will get better score. State consists of hull angle speed, angular velocity, horizontal speed, vertical speed, position of joints and joints angular speed, legs contact with ground, and 10 lidar rangefinder measurements. There's no coordinates in the state vector.
+
+* [Environment Details](https://github.com/openai/gym/wiki/BipedalWalker-v2)
+* *BipedalWalker-v2 defines "solving" as getting average reward of 300 over 100 consecutive trials.*
+* *by @olegklimov*
+
+| User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
+|-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
+| [liu](https://github.com/createamind/DRL)    | 200 (AverageEpRet:338)           | [writeup](https://github.com/createamind/DRL/blob/master/spinup/envs/BipedalWalkerHardcore) |  |
+| [Nikhil Barhate](https://github.com/nikhilbarhate99)    | 800           | [writeup](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2) | [gif](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2/blob/master/gif/GIF-ONE.gif) |
+|[mayurmadnani](https://github.com/mayurmadnani)|1000|[Write-up](https://github.com/mayurmadnani/BipedalWalker/) | [Youtube](https://www.youtube.com/watch?v=jFnHAG23TDs)|
+| [Rafael1s](https://github.com/Rafael1s/Deep-Reinforcement-Learning-Udacity)|1795|[Write-up](https://github.com/Rafael1s/Deep-Reinforcement-Learning-Udacity/tree/master/BipedalWalker-TwinDelayed-DDPG%20(TD3))|[Youtube](https://youtu.be/g01mIFbxVns)
+| [chitianqilin](https://github.com/chitianqilin)|47956                  | [writeup](https://github.com/InsectRobotics/DynamicSynapseSimplifiedPublic/tree/master)         | [Youtube](https://youtu.be/B7mLVY1NKgI)|
+| [koltafrickenfer](https://github.com/koltafrickenfer) | N/A                   | [writeup](https://gist.github.com/koltafrickenfer/7465e70d0f0f34581eda42d8342318d0#file-gistfile1-txt) | [youtube](https://www.youtube.com/watch?v=kq5GK4zndHw)      | 
+| [alirezamika](https://github.com/alirezamika)         | N/A                   | [writeup](https://gist.github.com/alirezamika/c7144e4961708ef3481e0b5c34c38600#file-bipedal-es-gist)   |       | 
+| [404akhan](https://github.com/404akhan)               | N/A                   | [writeup](https://gist.github.com/404akhan/44f39c9a13f28d59d0000ab8bdb22e21#file-bipedal-py)           |       | 
+| [Udacity DRLND Team](https://www.udacity.com/course/deep-reinforcement-learning-nanodegree--nd893) | N/A | [writeup](https://github.com/udacity/deep-reinforcement-learning/blob/master/ddpg-bipedal/DDPG.ipynb)| [gif](https://user-images.githubusercontent.com/10624937/42135608-be87357e-7d12-11e8-8eca-e6d5fabdba6b.gif) |
+
+### BipedalWalkerHardcore-v2
+
+
+<img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31704513-996d6a56-b396-11e7-8a05-5bd45b35d352.PNG">
+Hardcore version with ladders, stumps, pitfalls. Time limit is increased due to obstacles. Reward is given for moving forward, total 300+ points up to the far end. If the robot falls, it gets -100. Applying motor torque costs a small amount of points, more optimal agent will get better score. State consists of hull angle speed, angular velocity, horizontal speed, vertical speed, position of joints and joints angular speed, legs contact with ground, and 10 lidar rangefinder measurements. There's no coordinates in the state vector.
+
+* *BipedalWalkerHardcore-v2 defines "solving" as getting average reward of 300 over 100 consecutive trials.*
+
+| User                                            | Episodes before solve | 100-Episode Average Score | Write-up                                                                                                                 | Video | 
+|-------------------------------------------------|-----------------------|---------------------------|--------------------------------------------------------------------------------------------------------------------------|-------| 
+| [liu](https://github.com/createamind/DRL) | N/A                   | 319 (average of 10000 trials)                   | [writeup](https://github.com/createamind/DRL/blob/master/spinup/envs/BipedalWalkerHardcore) |       | 
+| [DollarAkshay](https://github.com/DollarAkshay) | N/A                   | N/A                   | [writeup](https://gist.github.com/DollarAkshay/0453d8ef144b2dd35056180229ec42f4#file-openai_bipedalwalkerhardcore_v2-py) |       | 
+| [ryogrid](https://github.com/ryogrid)           | N/A                   | N/A                   | [writeup](https://gist.github.com/ryogrid/f344aa0909c5eda5ecbf95d3ccbd99f7#file-ai_gym_dqn-py)                           |       | 
+| [dgriff777](https://github.com/dgriff777) | N/A | 300 | [writeup](https://github.com/dgriff777/a3c_continuous/blob/master/README.md) | [video](https://github.com/dgriff777/a3c_continuous/blob/master/README.md) |
+| [lerrytang](https://github.com/lerrytang/) and [hardmaru](https://github.com/hardmaru) | N/A | 300 | [writeup](https://cloud.google.com/blog/products/ai-machine-learning/how-to-run-evolution-strategies-on-google-kubernetes-engine) | [video](http://blog.otoro.net/2017/11/12/evolving-stable-strategies/) |
+| [hardmaru](https://github.com/hardmaru) | N/A | 313 ± 53 | [writeup](https://github.com/hardmaru/estool) | [video](https://github.com/hardmaru/estool) |
+
+### CarRacing-v0
+
+<img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31704419-298c707e-b396-11e7-8858-b9041db8198e.PNG">
+Easiest continuous control task to learn from pixels, a top-down racing environment. Discreet control is reasonable in this environment as well, on/off discretisation is fine. State consists of 96x96 pixels. Reward is -0.1 every frame and +1000/N for every track tile visited, where N is the total number of tiles in track. For example, if you have finished in 732 frames, your reward is 1000 - 0.1*732 = 926.8 points. Episode finishes when all tiles are visited. Some indicators shown at the bottom of the window and the state RGB buffer. From left to right: true speed, four ABS sensors, steering wheel position, gyroscope.
+
+* by @olegklimov
+* *CarRacing-v0 defines "solving" as getting average reward of 900 over 100 consecutive trials.*
+
+| User                                  | Episodes before solve | 100-Episode Average Score | Write-up                                                                                                                               | Video | 
+|---------------------------------------|-----------------------|---------------------------|----------------------------------------------------------------------------------------------------------------------------------------|-------| 
+| [lmclupr](https://github.com/lmclupr) | N/A                   | N/A| [writeup](https://gist.github.com/lmclupr/b35c89b2f8f81b443166e88b787b03ab#file-race-car-cv2-nn-network-td0-15-possible-actions-ipynb) |       | 
+| [IPAM-AMD](https://github.com/AMD-RIPS/RL-2018) | 900                   | 893 ± 42 (*) | [writeup](https://github.com/AMD-RIPS/RL-2018/blob/master/documents/leaderboard/IPAM-AMD-Car_Racing.ipynb) | [Video](https://drive.google.com/file/d/1DQU4yCsq6nbVJB6WKoXlED9YFGDselIu/view)     |
+| [hardmaru](https://github.com/hardmaru) | N/A | 906 ± 21 | [writeup](https://worldmodels.github.io) | [Videos](http://blog.otoro.net/2018/06/09/world-models-experiments/) |  
+| [Rafael1s](https://github.com/Rafael1s) | 2760 | 901 | [writeup](https://github.com/Rafael1s/Deep-Reinforcement-Learning-Udacity/tree/master/CarRacing-From-Pixels-PPO) | [Video](https://www.youtube.com/watch?v=55buBR2pPdc) |
+| [sebastianrisi](https://github.com/sebastianrisi/) | N/A | 903 ± 72 | [writeup](http://sebastianrisi.com/wp-content/uploads/risi_gecco19.pdf) | [video](https://twitter.com/risi1979/status/1123240575858302976) |
+| [ctallec](https://github.com/ctallec) | N/A | 870 ± 120 | [writeup](https://ctallec.github.io/world-models/) | [video](https://ctallec.github.io/world-models/) |
+| [agaier](http://github.com/agaier/) and [hardmaru](https://github.com/hardmaru) | N/A | 893 ± 74 | [writeup](https://weightagnostic.github.io) | [video](https://weightagnostic.github.io) |
+
+(*) According to final [write up](https://github.com/AMD-RIPS/RL-2018/blob/master/documents/arxiv/AMDFinalReportRIPS2018.pdf), page 36, based on results using random tracks, not 3 chosen tracks, which is not consistent with evaluation protocol.
+
+## MuJoCo
+
+### Walker2d-v1 and Walker 2d-v2
+
+<img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31702336-36cd4606-b38b-11e7-9b59-4d5018de8572.PNG">
+Make a two-dimensional bipedal robot walk forward as fast as possible.
+
+* *Walker2d-v1 is an unsolved environment, which means it does not have a specified reward threshold at which it's considered solved.*
+* *The robot model is based on work by Erez, Tassa, and Todorov [Erez11].*
+
+| User | 100-Episode Average Score | Write-up | Video |
+| --- | --- | --- | --- |
+| [zlw21gxy](https://github.com/zlw21gxy)| 7197.15|[writeup](https://arxiv.org/pdf/1908.11494.pdf)|      |
+| [pat-coady](https://github.com/pat-coady/) | 7167.24 | [link](https://gist.github.com/pat-coady/e9aab9b1de85c28f5eff4d55d63db5cf#file-walker2d-ipynb) | [video](https://gym.openai.com/evaluations/eval_ntItD029SsiNvxn0WGJdw/) |
+| [joschu](https://gist.github.com/joschu/) | 5594.75 | [link](https://gist.github.com/joschu/6de0710846dff7230543016fc7639f82#file-2-trpo-scripts-txt) | [video](https://gym.openai.com/evaluations/eval_3KevpXcVQnifFFwGX70xag/) |
+| [songrotek](https://github.com/songrotek) | 1222.12 | [link](https://gist.github.com/songrotek/72a901b4570006f84a98dfa295555e75#file-ddpg) | [video](https://gym.openai.com/evaluations/eval_JYZtl35TryxzjnhJJIWA/) |
+| [BS Haney](https://github.com/Bhaney44) | 1190 | [Write-up](https://github.com/Bhaney44/Walker2d-v2) | [YouTube](https://www.youtube.com/watch?v=3z7H-ivud-U) |
+
+### Ant-v1
+
+<img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31752126-30384f76-b43e-11e7-94b9-2b32b52abe85.PNG">
+Make a four-legged creature walk forward as fast as possible.
+
+* *Ant-v1 defines "solving" as getting average reward of 6000.0 over 100 consecutive trials.*
+* *This task originally appeared in [Schulman15].*
+
+| User                                      | Episodes before solve | Write-up                                                                                            | Video | 
+|-------------------------------------------|-----------------------|-----------------------------------------------------------------------------------------------------|-------| 
+| [zlw21gxy](https://github.com/zlw21gxy)| 1000|[writeup](https://arxiv.org/pdf/1908.11494.pdf)|      |
+| [pat-coady](https://github.com/pat-coady) | 69154                 | [writeup](https://gist.github.com/pat-coady/bac60888f011199aad72d2f1e6f5a4fa#file-ant-ipynb)        |       | 
+| [joschu](https://github.com/joschu)       | N/A                   | [writeup](https://gist.github.com/joschu/f8c5e6ba94d8bbd8c13ee2fbd6c4a604#file-1-cem-v1-writeup-md) |       | 
+
+## PyGame Learning Environment
+
+### FlappyBird-v0
+
+<img align="right" height="200" src="https://user-images.githubusercontent.com/8510097/31752540-4e2cf6f6-b440-11e7-9186-852fa5b93ccf.PNG">
+
+This environment adapts a game from the [PyGame Learning Environment](https://pygame-learning-environment.readthedocs.io/en/latest/) (PLE). To run it, you will need to install gym-ple from https://github.com/lusob/gym-ple.
+
+Flappybird is a side-scrolling game where the agent must successfully navigate through gaps between pipes. The up arrow causes the bird to accelerate upwards. If the bird makes contact with the ground or pipes, or goes above the top of the screen, the game is over. For each pipe it passes through it gains a positive reward of +1. Each time a terminal state is reached it receives a negative reward of -1.
+
+* *FlappyBird-v0 is an unsolved environment, which means it does not have a specified reward threshold at which it's considered solved.*
+* *by @lusob*
+
+| User                                              | Best 100-episode performance | Write-up                                                                                         | Video | 
+|---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|-------|
+| [dguoy](https://github.com/dguoy)           | 264.0 ± 0.0                 | [writeup](https://github.com/dguoy/flappy_bird/blob/master/README.md) | [video](https://youtu.be/uO4asatedV4)| 
+| [andreimuntean](https://github.com/andreimuntean) | 261.12 ± 2.61                | [writeup](https://gist.github.com/andreimuntean/4357873dcbcb33657a667f3688cef5b2#file-readme-md) |       | 
+| [Kunal Arora](https://github.com/curiousguy13)           | 90.83                 | [writeup](https://github.com/curiousguy13/flappy-bird-agent/blob/master/README.md) |       | 
+| [chuchro3](https://github.com/chuchro3)           | 62.26 ± 7.81                 | [writeup](https://gist.github.com/chuchro3/eb454a8e2a5e96e536938e2d6f050fa0#file-flappybird-dqn) |       | 
+| [warmar](https://github.com/warmar)           | 11.28 ± 14.25                 | [writeup](https://github.com/warmar/AIExam2018/blob/master/README.md) | [video1](https://youtu.be/NeGO07zwkHM) [video2](https://youtu.be/B6Rk3b-ZgBE)       | 
+
+## Atari Games
+### Breakout-v0
+| User                                              | Best 100-episode performance | Write-up                                                                                         | 
+|---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|
+| ppwwyyxx | 760.07 ± 18.37                | [writeup](https://github.com/tensorpack/tensorpack/tree/master/examples/A3C-Gym) |
+
+### Pong-v0
+| User                                              | Best 100-episode performance | Write-up                                                                                         | 
+|---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|
+| ppwwyyxx | 20.81 ± 0.04                | [writeup](https://github.com/tensorpack/tensorpack/tree/master/examples/A3C-Gym) |
+
+### MsPacman-v0
+| User                                              | Best 100-episode performance | Write-up                                                                                         | 
+|---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|
+| ppwwyyxx | 5738.30 ± 171.99                | [writeup](https://github.com/tensorpack/tensorpack/tree/master/examples/A3C-Gym) |
+
+### SpaceInvaders-v0
+| User                                              | Best 100-episode performance | Write-up                                                                                         | 
+|---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|
+| ppwwyyxx | 3454.00 ± 0                | [writeup](https://github.com/tensorpack/tensorpack/tree/master/examples/A3C-Gym) |
+
+### Seaquest-v0
+| User                                              | Best 100-episode performance | Write-up                                                                                         | 
+|---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|
+| ppwwyyxx | 50209 ± 2440.07                | [writeup](https://github.com/tensorpack/tensorpack/tree/master/examples/A3C-Gym) |
+
+
+
+## Snake-v0
+
+Snake is a game where the agent must maneuver a line which grows in length each time food is touched by the head of the segment. The line follows the previous paths taken which eventually become obstacles for the agent to avoid.
+
+The food is randomly spawned inside of the valid window while checking it does not make contact with the snake body.
+
+| User                                              | Best 100-episode performance | Write-up                                                                                         | Video | 
+|---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|-------| 
+| [carsonprindle](https://github.com/carsonprindle) | .44 ± .04            | [writeup](https://github.com/carsonprindle/OpenAIExam2018) |       | 
+
+## Doom
+
+## Toy text
+Simple text environments to get you started.
+
+### Taxi-v2
+This task was introduced in [Dietterich2000] to illustrate some issues in hierarchical reinforcement learning. There are 4 locations (labeled by different letters) and your job is to pick up the passenger at one location and drop him off in another. You receive +20 points for a successful dropoff, and lose 1 point for every timestep it takes. There is also a 10 point penalty for illegal pick-up and drop-off actions.
+
+[Dietterich2000]	T Erez, Y Tassa, E Todorov, "Hierarchical Reinforcement Learning with the MAXQ Value Function Decomposition", 2011.
+
+| User         | 100 Episodes Best Average Reward | Write-up | Video | Solved In Episode |
+|--------------|----------------------------------|----------|-------|-------------------|
+|[Michael Schock](https://github.com/mjschock)|9.716 | [writeup](https://github.com/mjschock/deep-reinforcement-learning/blob/a97df2bbb8735590d622befe14b0059efbeb2457/lab-taxi/OpenAI%20Gym%20Taxi-v2.ipynb)||
+|[giskmov](https://github.com/giskmov)|9.700 | [writeup](https://github.com/giskmov/OpenAI-Gym-Taxi-v2/blob/master/taxi_v2_97.ipynb)||
+|[jo4x962k7JL](https://github.com/jo4x962k7JL)|9.600 | [writeup](https://github.com/jo4x962k7JL/OpenAI-Gym-Taxi-v2/blob/master/Taxi-v2.ipynb)||
+|[Delton Oliver](https://github.com/the-john)|9.59 | [writeup](https://github.com/the-john/OpenAI_Gym_Taxi-v2/blob/master/OpenAI_Gym_Taxi-v2.ipynb)||
+|[Eka Kurniawan](https://github.com/ekaakurniawan)|9.59 | [writeup](https://github.com/ekaakurniawan/DRLND/blob/master/assignments/P1-Intro/L8-Lab-Taxi/lab-taxi.ipynb) ||
+|[Daniel T. Plop](https://github.com/plopd) |9.582 | [writeup](https://github.com/plopd/openai-gym-baselines/blob/master/Taxi-v2.ipynb) ||
+|[ksankar](https://github.com/xsankar?tab=repositories) |9.530 | [writeup](https://github.com/xsankar/OpenAI-Taxi-V2/blob/master/agent.py) ||
+|[Tom Roth](https://github.com/puzzler10)|9.500 | [writeup](http://www.puzzlr.org/sarsa-expected-sarsa-and-q-learning-on-the-openai-taxi-environment/) ||
+|[mostoo45](https://github.com/mostoo45)|9.492 | [writeup](https://github.com/mostoo45/lab-taxi/blob/master/taxi_2.ipynb) ||
+|[Akshay Sathe](https://github.com/AkshayS21) |9.471 | [writeup](https://github.com/AkshayS21/Deep-Reinforced-Learning/blob/master/Taxi-v2-OpenAI-9.47.ipynb ) ||
+|[Herimiaina ANDRIA-NTOANINA](https://github.com/kotogasy)|9.446|[writeup](https://github.com/kotogasy/OpenAI-Gym-Taxi-v2/blob/master/openai-gym-taxi-v2.ipynb) ||
+|[aleckretch](https://github.com/aleckretch) |9.426| [writeup](https://github.com/aleckretch/OpenAI-Gym-Taxi-v2/blob/master/sarsa0-implementation-scoring-9.426.ipynb) ||
+|[Cihan Soylu](https://github.com/CihanSoylu)|9.423 | [writeup](https://github.com/CihanSoylu/OpenAIGym-Taxi-v2-env/blob/master/Taxi-v2.ipynb) ||
+|[Tristan Frizza](https://github.com/tfrizza)|9.358 | [writeup](https://github.com/tfrizza/deep-reinforcement-learning/blob/master/lab-taxi/agent.py) ||
+|[Mahaveer Jain](https://github.com/mjain85)|9.296 | [writeup](https://github.com/mjain85/openAI-Taxi/blob/master/taxi.ipynb) ||
+|[Mostafa Elhoushi](https://github.com/mostafaelhoushi) |9.2926 | [writeup](https://github.com/mostafaelhoushi/OpenAI-Gym-Taxi-v2) ||
+|[Brungi Vishwa Sourab](https://github.com/vishwasourab)|9.23 | [writeup](https://github.com/vishwasourab/openai_Taxi_v2/blob/master/Taxi_V2.ipynb) ||
+
+### GuessingGame-V0
+The goal of the game is to guess within 1% of the randomly chosen number within 200 time steps
+
+After each step the agent is provided with one of four possible observations which indicate where the guess is in relation to the randomly chosen number
+
+
+
+| User         | Episodes Before Solbe | Write-up | Video | Solved In Episode |
+|--------------|----------------------------------|----------|-------|-------------------|
+|[Anandha Krishnan H](https://github.com/AKing1998)|51 | [writeup](https://github.com/AKing1998/Gym-Toy-Text-Guessing-Game-V0)||
+|[Britto Sabu](https://github.com/brittosabu)|53 | [writeup](https://github.com/brittosabu/Guessing-game)||
+
+### FrozenLake-v0
+The agent controls the movement of a character in a grid world. Some tiles of the grid are walkable, and others lead to the agent falling into the water. Additionally, the movement direction of the agent is uncertain and only partially depends on the chosen direction. The agent is rewarded for finding a walkable path to a goal tile.
+
+| User         | Episodes Before Solbe | Write-up | Video | Solved In Episode |
+|--------------|----------------------------------|----------|-------|-------------------|
+|[Nitish tom michael](https://github.com/knitemblazor)|100|[writeup](https://github.com/knitemblazor/frozen_lake_openaigym)
+
+### FrozenLake8x8-v0
+The agent controls the movement of a character in a grid world. Some tiles of the grid are walkable, and others lead to the agent falling into the water. Additionally, the movement direction of the agent is uncertain and only partially depends on the chosen direction. The agent is rewarded for finding a walkable path to a goal tile.
+
+| User         | 100 episodes best average reward | Write-up | Video | Solved In Episode |
+|--------------|----------------------------------|----------|-------|-------------------|
+|[Sukesh Shenoy](https://github.com/sukesh167)|85|[writeup](https://github.com/sukesh167/OpenAI_GYM_TOY_TEXT_FrozenLake8x8-v0/tree/master)
