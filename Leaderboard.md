@@ -194,6 +194,7 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
 | [liu](https://github.com/createamind/DRL)    | 200 (AverageEpRet:338)           | [writeup](https://github.com/createamind/DRL/blob/master/spinup/envs/BipedalWalkerHardcore) |  |
 | [Nikhil Barhate](https://github.com/nikhilbarhate99)    | 800           | [writeup](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2) | [gif](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2/blob/master/gif/GIF-ONE.gif) |
+| [Vinit & Abhimanyu](https://github.com/vinits5/augmented-random-search.git)    | 910           | [writeup](https://github.com/vinits5/augmented-random-search) |  |
 |[mayurmadnani](https://github.com/mayurmadnani)|1000|[Write-up](https://github.com/mayurmadnani/BipedalWalker/) | [Youtube](https://www.youtube.com/watch?v=jFnHAG23TDs)|
 | [Rafael1s](https://github.com/Rafael1s/Deep-Reinforcement-Learning-Udacity)|1795|[Write-up](https://github.com/Rafael1s/Deep-Reinforcement-Learning-Udacity/tree/master/BipedalWalker-TwinDelayed-DDPG%20(TD3))|[Youtube](https://youtu.be/g01mIFbxVns)
 | [chitianqilin](https://github.com/chitianqilin)|47956                  | [writeup](https://github.com/InsectRobotics/DynamicSynapseSimplifiedPublic/tree/master)         | [Youtube](https://youtu.be/B7mLVY1NKgI)|
