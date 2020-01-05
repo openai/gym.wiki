@@ -129,6 +129,7 @@ The acrobot system includes two joints and two links, where the joint between th
 | [BS Haney](https://github.com/Bhaney44)   | -61.8              | [Write-up](https://github.com/Bhaney44/Acrobot/tree/master) |   [YouTube](https://www.youtube.com/watch?v=7x5KrtiOaCM&feature=youtu.be)   | 
 | Daniel Barbosa     | -67.18                       | [writeup](https://github.com/danielnbarbosa/angela)         |       |
 | lirnli             | -72.09 ± 1.15                |          |       | 
+|[Tiger37](https://github.com/Tiger767) | -74.49 ± 10.87 | [writeup](https://github.com/Tiger767/OpenAIGymResults/tree/master/Acrobot-v1)
 | tsdaemon           | -77.87 ± 1.54                |          |       | 
 | a7b23              | -80.68 ± 1.18                |          |       | 
 | DaveLeongSingapore | -84.02 ± 1.46                |          |       | 
