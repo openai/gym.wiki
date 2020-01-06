@@ -2,37 +2,47 @@
 
 ### Details
 * Name: FrozenLake-v0  
-* Category: Guessing
+* Category: Classic Control
 * [Leaderboard Page](https://github.com/openai/gym/wiki/Leaderboard#FrozenLake-v0)
 * Old links:
   * [Environment Page](https://gym.openai.com/envs/FrozenLake-v0)  
-  
+  * [Algorithms Page](https://gym.openai.com/algorithms?groups=classic_control)
 
 ### Description
-The goal of the game is to guess within 1% of the randomly chosen number within 200 time steps
-
-After each step the agent is provided with one of four possible observations which indicate where the guess is in relation to the randomly chosen number
+The goal of this game is to go from the starting state (S) to the goal state (G) by walking only on frozen tiles (F) and avoid holes (H). However, the ice is slippery, so you won't always move in the direction you intend (stochastic environment)
 
 ### Source
-
+Came from this Colab and blog
+[Blog](https://colab.research.google.com/drive/1oqon14Iq8jzx6PhMJvja-mktFTru5GPl#scrollTo=5aQKQMJTJBPH)
 
 
 ## Environment
 
+### Observation
+Type: Discrete (16)
+
+Num | Observation (State)
+---|---
+0 - 15 | For 4x4 square, counting each position from left to right, top to bottom
 
 ### Actions
-0 - No guess yet submitted (only after reset)
-1 - Guess is lower than the target 
-2 - Guess is equal to the target 
-3 - Guess is higher than the target
+Type: Discrete(4)
+
+Num | Action
+--- | ---
+0 | Move Left
+1 | Move Down
+2 | Move Right
+3 | Move Up
 
 ### Reward
-0 if the agent's guess is outside of 1% of the target 1 if the agent's guess is inside 1% of the target
+Reward is 0 for every step taken, 0 for falling in the hole, 1 for reaching the final goal
 
-
+### Starting State
+Starting state is at the top left corner
 
 ### Episode Termination
-The episode terminates after the agent guesses within 1% of the target or 200 steps have been taken
+1. Reaching the goal or fall into one of the holes
 
 ### Solved Requirements
-Find the number within 200 timesteps
+Reaching the goal without falling into hole over 100 consecutive trials.
