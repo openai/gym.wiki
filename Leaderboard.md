@@ -367,6 +367,15 @@ This task was introduced in [Dietterich2000] to illustrate some issues in hierar
 |[Mostafa Elhoushi](https://github.com/mostafaelhoushi) |9.2926 | [writeup](https://github.com/mostafaelhoushi/OpenAI-Gym-Taxi-v2) ||
 |[Brungi Vishwa Sourab](https://github.com/vishwasourab)|9.23 | [writeup](https://github.com/vishwasourab/openai_Taxi_v2/blob/master/Taxi_V2.ipynb) ||
 
+### Taxi-v3
+This task was introduced in [Dietterich2000] to illustrate some issues in hierarchical reinforcement learning. There are 4 locations (labeled by different letters) and your job is to pick up the passenger at one location and drop him off in another. You receive +20 points for a successful dropoff, and lose 1 point for every timestep it takes. There is also a 10 point penalty for illegal pick-up and drop-off actions.
+
+[Dietterich2000]	T Erez, Y Tassa, E Todorov, "Hierarchical Reinforcement Learning with the MAXQ Value Function Decomposition", 2011.
+
+| User         | 100 Episodes Best Average Reward | Write-up | Video | Solved In Episode |
+|--------------|----------------------------------|----------|-------|-------------------|
+|[Tiger37](https://github.com/Tiger767) | 8.8 (outlier) | [writeup](https://github.com/Tiger767/OpenAIGymResults/tree/master/Taxi-v3) | | 20000 |
+
 ### GuessingGame-V0
 The goal of the game is to guess within 1% of the randomly chosen number within 200 time steps
 
