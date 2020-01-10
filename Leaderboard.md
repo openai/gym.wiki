@@ -338,6 +338,18 @@ The food is randomly spawned inside of the valid window while checking it does n
 | [carsonprindle](https://github.com/carsonprindle) | .44 ± .04            | [writeup](https://github.com/carsonprindle/OpenAIExam2018) |       | 
 
 ## Doom
+[Vizdoom](http://vizdoom.cs.put.edu.pl/)
+
+### Basic Scenario
+
+<img align="right" height="200" src="https://github.com/Tiger767/OpenAIGymResults/blob/master/Doom_Basic/doom_basic.png?raw=true">
+
+The goal of this game is to move the character to face the enemy directly and then shoot the enemy. The best score that one can get in an episode is 95, but that only occurs when the enemy is directly in front of the character at the start of the game.
+* *There is no explicit score for considering the environment solved, but getting an average reward above 70 over 100 consecutive episodes can be considered nearly solved.*
+
+| User         | Best 100-episode performance | Write-up | Video | Solved In Episode |
+|--------------|----------------------------------|----------|-------|-------------------|
+|[Tiger37](https://github.com/Tiger767) | 81.22 | [writeup](https://github.com/Tiger767/OpenAIGymResults/tree/master/Doom_Basic) | | 520 |
 
 ## Toy text
 Simple text environments to get you started.
