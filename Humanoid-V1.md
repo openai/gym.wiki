@@ -7,7 +7,7 @@ Get your quaternion conversion straight. It is an active Hamiltonian convention.
 ### Details
 
 * Name: Humanoid-V1
-* Category: MoJoCo 
+* Category: MuJoCo 
 * [Leaderboard Page](https://gym.openai.com/envs/Humanoid-v1/)
 
 ### Description
