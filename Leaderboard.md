@@ -375,6 +375,7 @@ This task was introduced in [Dietterich2000] to illustrate some issues in hierar
 |--------------|----------------------------------|----------|-------|-------------------|
 |[Michael Schock](https://github.com/mjschock)|9.716 | [writeup](https://github.com/mjschock/deep-reinforcement-learning/blob/a97df2bbb8735590d622befe14b0059efbeb2457/lab-taxi/OpenAI%20Gym%20Taxi-v2.ipynb)||
 |[giskmov](https://github.com/giskmov)|9.700 | [writeup](https://github.com/giskmov/OpenAI-Gym-Taxi-v2/blob/master/taxi_v2_97.ipynb)||
+|[Hari Iyer](https://github.com/iyerhari5)|9.634 | [writeup](https://github.com/iyerhari5/reinforcement-learning/blob/master/Taxi-v2/agent.py)||
 |[jo4x962k7JL](https://github.com/jo4x962k7JL)|9.600 | [writeup](https://github.com/jo4x962k7JL/OpenAI-Gym-Taxi-v2/blob/master/Taxi-v2.ipynb)||
 |[Delton Oliver](https://github.com/the-john)|9.59 | [writeup](https://github.com/the-john/OpenAI_Gym_Taxi-v2/blob/master/OpenAI_Gym_Taxi-v2.ipynb)||
 |[Eka Kurniawan](https://github.com/ekaakurniawan)|9.59 | [writeup](https://github.com/ekaakurniawan/DRLND/blob/master/assignments/P1-Intro/L8-Lab-Taxi/lab-taxi.ipynb) ||
