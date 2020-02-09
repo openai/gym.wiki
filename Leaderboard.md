@@ -91,7 +91,7 @@ Here, this is the continuous version.
 | [Tobias Steidle](https://github.com/tobiassteidle) | 32                    | [writeup](https://github.com/tobiassteidle/Reinforcement-Learning/tree/master/OpenAI/MountainCarContinuous-v0) | [video](https://www.youtube.com/watch?v=RGKRfxfEFEA)|
 | [lirnli](https://github.com/lirnli)     | 33                    | [writeup](https://gist.github.com/lirnli/d46639c867e1a4620fa3002326bd2f1f#file-ddpg-md)         |       | 
 | [khev](https://github.com/Khev/RL-practice-keras/blob/master/DDPG/writeup_for_openai.ipynb)     | 130                    | [writeup](https://github.com/Khev/RL-practice-keras/tree/master/DDPG)         |   [video](https://github.com/Khev/RL-practice-keras/blob/master/DDPG/movies/mountain_trained.gif)|
-| [Pechckin](https://github.com/Pechckin) | 20 | [writeup](https://github.com/Pechckin/MountainCar/blob/master/MountainCarContinuous-v0.py) |      | 
+| [Pechckin](https://github.com/Pechckin) | 1 | [writeup](https://github.com/Pechckin/MountainCar) |      | 
 | [Nikhil Barhate](https://github.com/nikhilbarhate99) | 200 (HAC) | [writeup](https://github.com/nikhilbarhate99/Hierarchical-Actor-Critic-HAC-PyTorch) |  [gif](https://github.com/nikhilbarhate99/Hierarchical-Actor-Critic-HAC-PyTorch/blob/master/gif/MountainCarContinuous-v0.gif)     | 
 
 
