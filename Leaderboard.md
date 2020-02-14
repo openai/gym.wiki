@@ -384,6 +384,7 @@ This task was introduced in [Dietterich2000] to illustrate some issues in hierar
 |[ksankar](https://github.com/xsankar?tab=repositories) |9.530 | [writeup](https://github.com/xsankar/OpenAI-Taxi-V2/blob/master/agent.py) ||
 |[Tom Roth](https://github.com/puzzler10)|9.500 | [writeup](http://www.puzzlr.org/sarsa-expected-sarsa-and-q-learning-on-the-openai-taxi-environment/) ||
 |[mostoo45](https://github.com/mostoo45)|9.492 | [writeup](https://github.com/mostoo45/lab-taxi/blob/master/taxi_2.ipynb) ||
+|[crazyleg](https://github.com/crazyleg)|9.49 | [writeup](https://github.com/crazyleg/gym-taxi-v2-v3-solution) ||
 |[Akshay Sathe](https://github.com/AkshayS21) |9.471 | [writeup](https://github.com/AkshayS21/Deep-Reinforced-Learning/blob/master/Taxi-v2-OpenAI-9.47.ipynb ) ||
 |[Herimiaina ANDRIA-NTOANINA](https://github.com/kotogasy)|9.446|[writeup](https://github.com/kotogasy/OpenAI-Gym-Taxi-v2/blob/master/openai-gym-taxi-v2.ipynb) ||
 |[aleckretch](https://github.com/aleckretch) |9.426| [writeup](https://github.com/aleckretch/OpenAI-Gym-Taxi-v2/blob/master/sarsa0-implementation-scoring-9.426.ipynb) ||
@@ -400,7 +401,9 @@ This task was introduced in [Dietterich2000] to illustrate some issues in hierar
 
 | User         | 100 Episodes Best Average Reward | Write-up | Video | Solved In Episode |
 |--------------|----------------------------------|----------|-------|-------------------|
+|[crazyleg](https://github.com/crazyleg)|9.07 (outlier)| [writeup](https://github.com/crazyleg/gym-taxi-v2-v3-solution) ||
 |[Tiger37](https://github.com/Tiger767) | 8.8 (outlier) | [writeup](https://github.com/Tiger767/OpenAIGymResults/tree/master/Taxi-v3) | | 20000 |
+
 
 ### GuessingGame-V0
 The goal of the game is to guess within 1% of the randomly chosen number within 200 time steps
