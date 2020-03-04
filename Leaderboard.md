@@ -37,6 +37,7 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 | [nuggfr](https://github.com/nuggfr) | 38 | [writeup](https://github.com/nuggfr/cartpole-xcs-rc) | |
 | [SurenderHarsha](https://github.com/SurenderHarsha/OpenAIGym-Cartpole-Evolution-)        |40                  |[writeup](https://github.com/SurenderHarsha/OpenAIGym-Cartpole-Evolution-)|       |
 |[Tiger37](https://github.com/Tiger767) | 41 (0) | [writeup](https://github.com/Tiger767/OpenAIGymResults/tree/master/CartPole-v0)
+|[Chrispresso](https://github.com/chrispresso) | 45 | [writeup](https://nbviewer.jupyter.org/github/Chrispresso/reinforcement_learning/blob/master/gym_solutions/CartPole-v0/dqn_notebook.ipynb) | |
 | [n1try](https://github.com/n1try)        | 85                    | [writeup](https://gist.github.com/n1try/2a6722407117e4d668921fce53845432#file-dqn_cartpole-py)  |       | 
 | [khev](https://github.com/Khev/RL-practice-keras)        | 96                    | [writeup](https://github.com/Khev/RL-practice-keras/blob/master/DDQN/write_up_for_openai.ipynb)  |  [video](https://github.com/Khev/RL-practice-keras/blob/master/DDQN/movies/cartpole_trained.gif)     |
 | [ceteke](https://github.com/ceteke)        | 99                    | [writeup](https://github.com/ceteke/RL/blob/master/Approximation/Linear%20Sarsa.ipynb)  |       |
