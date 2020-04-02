@@ -24,13 +24,3 @@ add_task(
 		contributor='mygithubhandle',
 )
 ```
-
-
-## Third Party Add-Ons
-
-### Gym_Pull
-[gym_pull](https://github.com/ppaquette/gym_pull) allows you to install and share custom environments directly from a GitHub repository, as well as providing a simple way to run modified versions of existing gym environments
-
-Current custom environment repos include:
- - [Doom](https://github.com/ppaquette/gym-doom)
- - [Super Mario Brothers](https://github.com/ppaquette/gym-super-mario)
