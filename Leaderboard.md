@@ -409,7 +409,7 @@ This task was introduced in [Dietterich2000] to illustrate some issues in hierar
 |--------------|----------------------------------|----------|-------|-------------------|
 |[crazyleg](https://github.com/crazyleg)|9.07 (outlier)| [writeup](https://github.com/crazyleg/gym-taxi-v2-v3-solution) ||
 |[Tiger37](https://github.com/Tiger767) | 8.8 (outlier) | [writeup](https://github.com/Tiger767/OpenAIGymResults/tree/master/Taxi-v3) | | 20000 |
-|[take2rohit](https://github.com/tak2rohit) | 8.57 (outlier) | [writeup+Notebook](https://github.com/take2rohit/taxi_v3_openai) | | 5000 |
+|[take2rohit](https://github.com/tak2rohit) | 8.57 (outlier) | [writeup+Notebook](https://github.com/take2rohit/taxi_v3_openai) | [video](https://github.com/take2rohit/taxi_v3_openai/blob/master/result.gif) | 5000 |
 
 ### GuessingGame-V0
 The goal of the game is to guess within 1% of the randomly chosen number within 200 time steps
