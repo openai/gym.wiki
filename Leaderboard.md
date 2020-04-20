@@ -43,6 +43,7 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 | [ceteke](https://github.com/ceteke)        | 99                    | [writeup](https://github.com/ceteke/RL/blob/master/Approximation/Linear%20Sarsa.ipynb)  |       |
 |[manikanta](https://github.com/manikantanallagatla)      | 100          |[writeup](https://github.com/manikantanallagatla/openai-cartpole-v0)    |[video](https://github.com/manikantanallagatla/openai-cartpole-v0/blob/master/openaicartpole.mp4)          |
 |[BS Haney](https://github.com/Bhaney44)      | 100          |[Write-up](https://github.com/Bhaney44/CartPole)    |[YouTube](https://www.youtube.com/watch?v=T4SejVqE0X4)          |
+|[Trevor McInroe](https://github.com/trevormcinroe/) | 130 | [writeup](https://github.com/trevormcinroe/gym_leaderboard/blob/master/cart_pole/cart_pole_v0.ipynb)| |
 | [JamesUnicomb](https://github.com/JamesUnicomb) | 145               | [writeup](https://github.com/JamesUnicomb/ReinforcementLearning/blob/master/DynaQLearning/CartPole.py)  | [video](https://www.youtube.com/watch?v=9-BVscTVvlw) |
 | [Nihal T Rao](https://github.com/nihal-rao) | 184               | [writeup](https://github.com/nihal-rao/RL-Double-DQN)  | [video](https://github.com/nihal-rao/RL-Double-DQN/blob/master/cartpole.gif) |
 | [Harshit Singh Lodha](https://github.com/harshitandro) | 265               | [writeup](https://github.com/harshitandro/Deep-Q-Network)  | [gif](https://github.com/harshitandro/Deep-Q-Network/blob/master/results/agent_play/agentplay_CartPole-v0_1534607382.5808585.gif) |
