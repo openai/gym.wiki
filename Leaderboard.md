@@ -137,7 +137,8 @@ The acrobot system includes two joints and two links, where the joint between th
 |[Tiger37](https://github.com/Tiger767) | -74.49 ± 10.87 | [writeup](https://github.com/Tiger767/OpenAIGymResults/tree/master/Acrobot-v1)
 | tsdaemon           | -77.87 ± 1.54                |          |       | 
 | a7b23              | -80.68 ± 1.18                |          |       | 
-| DaveLeongSingapore | -84.02 ± 1.46                |          |       | 
+| DaveLeongSingapore | -84.02 ± 1.46                |          |       |
+| Sanket Thakur     | -89.29                       | [writeup](https://github.com/sanketsans/openAIenv/blob/master/REINFORCE/Acrobot/readme.md)         | [video](https://github.com/sanketsans/openAIenv/blob/master/REINFORCE/Acrobot/acrobot/openaigym.video.0.11466.video000000.mp4)      |
 | loicmarie          | -99.18 ± 2.60                |          |       | 
 | simonoso           | -113.66 ± 5.15               |          |       | 
 | alebac             | -427.26 ± 15.02              |          |       | 
