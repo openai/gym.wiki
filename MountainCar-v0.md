@@ -54,4 +54,4 @@ The episode ends when you reach 0.5 position, or if 200 iterations are reached.
 
 ## Solved Requirements
 
-None yet specified
+MountainCar-v0 defines "solving" as getting average reward of -110.0 over 100 consecutive trials.
