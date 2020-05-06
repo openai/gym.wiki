@@ -397,6 +397,7 @@ This task was introduced in [Dietterich2000] to illustrate some issues in hierar
 |[mostoo45](https://github.com/mostoo45)|9.492 | [writeup](https://github.com/mostoo45/lab-taxi/blob/master/taxi_2.ipynb) ||
 |[crazyleg](https://github.com/crazyleg)|9.49 | [writeup](https://github.com/crazyleg/gym-taxi-v2-v3-solution) ||
 |[Akshay Sathe](https://github.com/AkshayS21) |9.471 | [writeup](https://github.com/AkshayS21/Deep-Reinforced-Learning/blob/master/Taxi-v2-OpenAI-9.47.ipynb ) ||
+|[Ridhwan Luthra](https://github.com/ridhwanluthra) |9.461 | [writeup](https://github.com/Ridhwanluthra/deep-reinforcement-learning/tree/master/lab-taxi)||15000|
 |[newwaylw](https://github.com/newwaylw)|9.459 |[writeup](https://github.com/newwaylw/deep_reinforcement_learning/blob/master/OpenAI-Gym-Taxi-v2/Taxi_v2.ipynb)||20000|
 |[romOlivo](https://github.com/romOlivo)|9.449|[writeup](https://github.com/romOlivo/NanodegreeExercises/tree/master/lab-taxi) ||
 |[Herimiaina ANDRIA-NTOANINA](https://github.com/kotogasy)|9.446|[writeup](https://github.com/kotogasy/OpenAI-Gym-Taxi-v2/blob/master/openai-gym-taxi-v2.ipynb) ||
