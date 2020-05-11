@@ -23,6 +23,7 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 
 | User         | Episodes before solve | Write-up | Video | 
 |--------------|-----------------------|----------|-------| 
+| [Zhiqing Xiao](https://github.com/zhiqingxiao) | 0 (use close-form preset policy) | [writeup](https://github.com/ZhiqingXiao/OpenAIGymSolution/tree/master/CartPole-v0) |
 | [Keavnn](https://github.com/StepNeverStop)        | 0                    | [writeup](https://github.com/StepNeverStop/RLs/tree/master/gym_Leaderboard/CartPole-v0)  |       |
 | [Shakti Kumar](https://github.com/shaktikshri)        | 0                    | [writeup](https://github.com/shaktikshri/adaptiveSystems/blob/master/RL_Benchmarks/README.md)  | [Video](https://github.com/shaktikshri/adaptiveSystems/blob/master/RL_Benchmarks/episode.gif)  |
 | [iRyanBell](https://github.com/iRyanBell)        | 2                    | [writeup](https://github.com/iRyanBell/dqn_cartpole/blob/master/cartpole.ipynb)  |       | 
