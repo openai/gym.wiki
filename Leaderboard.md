@@ -136,6 +136,7 @@ The acrobot system includes two joints and two links, where the joint between th
 | [BS Haney](https://github.com/Bhaney44)   | -61.8              | [Write-up](https://github.com/Bhaney44/Acrobot/tree/master) |   [YouTube](https://www.youtube.com/watch?v=7x5KrtiOaCM&feature=youtu.be)   | 
 | [Felix Nica](https://github.com/FelixNica)  | -63.13 ± 2.65     | [Write-up](https://github.com/FelixNica/OpenAI_Acrobot_D3QN)         | [YouTube](https://www.youtube.com/watch?v=JQP8gL-WAwE) |   
 | Daniel Barbosa     | -67.18                       | [writeup](https://github.com/danielnbarbosa/angela)         |       |
+| [Mahmood Khordoo](https://gihub.com/khordoo)| -68.63 | [writeup](https://github.com/khordoo/Deep-Reinforcement-Learning-with-PyTorch/blob/example/examples/DQN/acrobat_v1_rainbow.ipynb) | [gif](https://github.com/khordoo/Deep-Reinforcement-Learning-with-PyTorch/tree/example/examples)|
 | lirnli             | -72.09 ± 1.15                |          |       | 
 |[Tiger37](https://github.com/Tiger767) | -74.49 ± 10.87 | [writeup](https://github.com/Tiger767/OpenAIGymResults/tree/master/Acrobot-v1)
 | tsdaemon           | -77.87 ± 1.54                |          |       | 
