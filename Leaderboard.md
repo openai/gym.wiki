@@ -264,8 +264,6 @@ Easiest continuous control task to learn from pixels, a top-down racing environm
 
 (*b) They used reward shaping (added some score back when the agent dies) during training to make training work better, but unfortunately kept the artificial shaped score for evaluation. When testing their agent using their model (and also trying to train it from scratch, which performed worse), we got a score of 820. We have filed an [issue](https://github.com/Rafael1s/Deep-Reinforcement-Learning-Udacity/issues/3). We found a similar problem with another PPO repo [here](https://github.com/xtma/pytorch_car_caring/issues/2).
 
-(*c) We were unable to replicate the results using the code, and filed an [issue](https://github.com/jperod/AI-self-driving-race-car-Deep-Reinforcement-Learning/issues/1).
-
 ## MuJoCo
 
 ### Walker2d-v1 and Walker 2d-v2
