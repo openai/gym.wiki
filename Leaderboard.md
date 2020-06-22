@@ -263,7 +263,7 @@ Easiest continuous control task to learn from pixels, a top-down racing environm
 (*a) According to final [write up](https://github.com/AMD-RIPS/RL-2018/blob/master/documents/arxiv/AMDFinalReportRIPS2018.pdf), page 36, based on results using random tracks, not 3 chosen tracks, which is not consistent with evaluation protocol.
 
 (*b) They used reward shaping (added some score back when the agent dies) during training to make training work better, but unfortunately kept the artificial shaped score for evaluation. When testing their agent using their model (and also trying to train it from scratch, which performed worse), we got a score of 820. We have filed an [issue](https://github.com/Rafael1s/Deep-Reinforcement-Learning-Udacity/issues/3). We found a similar problem with another PPO repo [here](https://github.com/xtma/pytorch_car_caring/issues/2).
-
+ 
 ## MuJoCo
 
 ### Walker2d-v1 and Walker 2d-v2
