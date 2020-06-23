@@ -28,7 +28,7 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 | [Keavnn](https://github.com/StepNeverStop)        | 0                    | [writeup](https://github.com/StepNeverStop/RLs/tree/master/gym_Leaderboard/CartPole-v0)  |       |
 | [Shakti Kumar](https://github.com/shaktikshri)        | 0                    | [writeup](https://github.com/shaktikshri/adaptiveSystems/blob/master/RL_Benchmarks/README.md)  | [Video](https://github.com/shaktikshri/adaptiveSystems/blob/master/RL_Benchmarks/episode.gif)  |
 | [iRyanBell](https://github.com/iRyanBell)        | 2                    | [writeup](https://github.com/iRyanBell/dqn_cartpole/blob/master/cartpole.ipynb)  |       | 
-| [Adam](https://github.com/adamprice97)        | 3(36 - Population Used)                    | [writeup](https://github.com/adamprice97/Control/blob/master/PSOCartpole.ipynb)  |       |
+| [Adam](https://github.com/adamprice97)        | 3 (36)                    | [writeup](https://github.com/adamprice97/Control/blob/master/PSOCartpole.ipynb)  |       |
 | [Daniel Sallander](https://github.com/DanielSallander)        | 4                    | [writeup](https://github.com/DanielSallander/Cartpole-XGBoost/blob/master/Cartpole.ipynb)  |       |
 | [Kapil Chauhan](https://github.com/kapilnchauhan77)        | 4                    | [writeup](https://github.com/kapilnchauhan77/CartPole_DQN/blob/master/CartPole_v0.ipynb)  |       | 
 | [Ritika Kapoor](https://github.com/ratikapoor) | 7 (use genetic algorithm) | [writeup](https://github.com/ratikapoor/evolutionary.git) |
