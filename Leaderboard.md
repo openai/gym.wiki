@@ -421,6 +421,7 @@ This task was introduced in [Dietterich2000] to illustrate some issues in hierar
 
 | User         | 100 Episodes Best Average Reward | Write-up | Video | Solved In Episode |
 |--------------|----------------------------------|----------|-------|-------------------|
+|[chillage](https://github.com/chillage)|9.249 (outlier)| [writeup](https://github.com/chillage/deep-reinforcement-learning/blob/master/lab-taxi/ParameterExplore.ipynb) ||
 |[crazyleg](https://github.com/crazyleg)|9.07 (outlier)| [writeup](https://github.com/crazyleg/gym-taxi-v2-v3-solution) ||
 |[Tiger37](https://github.com/Tiger767) | 8.8 (outlier) | [writeup](https://github.com/Tiger767/OpenAIGymResults/tree/master/Taxi-v3) | | 20000 |
 |[take2rohit](https://github.com/tak2rohit) | 8.57 (outlier) | [writeup+Notebook](https://github.com/take2rohit/taxi_v3_openai) | [video](https://github.com/take2rohit/taxi_v3_openai/blob/master/result.gif) | 5000 |
