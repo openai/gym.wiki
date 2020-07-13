@@ -78,6 +78,7 @@ A car is on a one-dimensional track, positioned between two "mountains". The goa
 | [DaveLeongSingapore](https://github.com/DaveLeongSingapore) | 1967                  |          |       | 
 | [Pechckin](https://github.com/Pechckin) | 30 | [writeup](https://github.com/Pechckin/MountainCar/blob/master/MountainCar-v0.py) |      |
 | [Amit](https://github.com/amitkvikram) | 1000-1200 | [writeup](https://github.com/amitkvikram/rl-agent/blob/master/mountainCar-v0-sarsa.ipynb) | [video](https://github.com/amitkvikram/rl-agent/blob/master/mountainCar.mov) |
+| [Gleb I](https://github.com/elcrion/mountain_car) | 100 | [writeup](https://github.com/elcrion/mountain_car/blob/master/Mountain_Car_nn_2.ipynb) |      |
 
 ### MountainCarContinuous-v0
 
