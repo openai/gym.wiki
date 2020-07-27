@@ -259,7 +259,7 @@ Easiest continuous control task to learn from pixels, a top-down racing environm
 | [sebastianrisi](https://github.com/sebastianrisi/) | N/A | 903 ± 72 | [writeup](http://sebastianrisi.com/wp-content/uploads/risi_gecco19.pdf) | [video](https://twitter.com/risi1979/status/1123240575858302976) |
 | [ctallec](https://github.com/ctallec) | N/A | 870 ± 120 | [writeup](https://ctallec.github.io/world-models/) | [video](https://ctallec.github.io/world-models/) |
 | [agaier](http://github.com/agaier/) and [hardmaru](https://github.com/hardmaru) | N/A | 893 ± 74 | [writeup](https://weightagnostic.github.io) | [video](https://weightagnostic.github.io) |
-| [jperod](https://github.com/jperod/) |      N/A             | 905 ± 24 (*c)  | [writeup](https://github.com/jperod/AI-self-driving-race-car-Deep-Reinforcement-Learning/blob/master/SI_Final_Project.pdf) | [Video](https://youtu.be/C9CZpbuOz04)     |
+| [jperod](https://github.com/jperod/) |      N/A             | 905 ± 24  | [writeup](https://github.com/jperod/AI-self-driving-race-car-Deep-Reinforcement-Learning/blob/master/SI_Final_Project.pdf) | [Video](https://youtu.be/C9CZpbuOz04)     |
 
 
 (*a) According to final [write up](https://github.com/AMD-RIPS/RL-2018/blob/master/documents/arxiv/AMDFinalReportRIPS2018.pdf), page 36, based on results using random tracks, not 3 chosen tracks, which is not consistent with evaluation protocol.
