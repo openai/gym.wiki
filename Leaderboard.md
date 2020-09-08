@@ -424,6 +424,7 @@ This task was introduced in [Dietterich2000] to illustrate some issues in hierar
 |--------------|----------------------------------|----------|-------|-------------------|
 |[chillage](https://github.com/chillage)|9.249| [writeup](https://github.com/chillage/deep-reinforcement-learning/blob/master/lab-taxi/ParameterExplore.ipynb) ||
 |[yurkovak](https://github.com/yurkovak) |9.19| [writeup](https://github.com/yurkovak/deep-reinforcement-learning/blob/master/lab-taxi/Hyper_search.ipynb) | | 20000 |
+|[andyharless](https://github.com/andyharless) |9.12| [writeup](https://github.com/andyharless/openai-gym-taxi-v3-udacity) | |  |
 |[crazyleg](https://github.com/crazyleg)|9.07| [writeup](https://github.com/crazyleg/gym-taxi-v2-v3-solution) ||
 |[rahulkaplesh](https://github.com/rahulkaplesh) | 8.97 | [writeup+Notebook](https://github.com/rahulkaplesh/ReinforcementLearning/tree/master/Taxi-v3) | | 20000 |
 |[Tiger37](https://github.com/Tiger767) | 8.8| [writeup](https://github.com/Tiger767/OpenAIGymResults/tree/master/Taxi-v3) | | 20000 |
