@@ -118,6 +118,7 @@ The inverted pendulum swingup problem is a classic problem in the control litera
 | [heerad](https://github.com/heerad)         | -134.48 ± 9.07               | [writeup](https://gist.github.com/heerad/1983d50c6657a55298b67e69a2ceeb44#file-ddpg-pendulum-v0-py) |       | 
 | [BS Haney](https://github.com/Bhaney44)   | -135              | [Write-up](https://github.com/Bhaney44/Pendulum) |   [YouTube](https://www.youtube.com/watch?v=v6IEpH4vYq0)   |
 | [ThyrixYang](https://github.com/ThyrixYang) | -136.16 ± 11.97              | [writeup](https://gist.github.com/ThyrixYang/0422de21ed1aa7de29f2c946eff78faf#file-cem_pendulum-py) |       | 
+| [Maël](https://github.com/DevMaelFranceschetti) | -146.4              | [writeup](https://github.com/DevMaelFranceschetti/TD3_Pendulum-v0) |       | 
 | [lirnli](https://github.com/lirnli)         | -152.24 ± 10.87              | [writeup](https://gist.github.com/lirnli/de83ef1cdf57b9ac030cc30aa231102f#file-ddpg-pendulum-v0-md) |       | 
 
 
