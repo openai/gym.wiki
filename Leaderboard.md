@@ -93,6 +93,7 @@ Here, this is the continuous version.
 
 | User                                    | Episodes before solve | Write-up                                                                                        | Video | 
 |-----------------------------------------|-----------------------|-------------------------------------------------------------------------------------------------|-------| 
+| [Zhiqing Xiao](https://github.com/zhiqingxiao) | 0 (use close-form preset policy) | [writeup](https://github.com/ZhiqingXiao/OpenAIGymSolution/tree/master/MountainCarContinuous-v0) |
 | [Ashioto](https://github.com/Ashioto)   | 1                     | [writeup](https://gist.github.com/Ashioto/10ec680395db48ddac1ad848f5f7382c#file-actorcritic-py) |       | 
 | [Keavnn](https://github.com/StepNeverStop)   | 11                     | [writeup](https://github.com/StepNeverStop/RLs/tree/master/gym_Leaderboard/MountainCarContinuous-v0) |       | 
 | [camigord](https://github.com/camigord) | 18                    | [writeup](https://gist.github.com/camigord/48d193a61c624a20071465bcf3504565#file-readme-md)     |       | 
