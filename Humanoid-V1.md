@@ -53,6 +53,41 @@ Num    | Observation                                     |  Min    |   Max   | M
 
 **shoulder_1** swings hand parallel to the direction in which the body is facing.
 
+qpos: np.array((24,))
+
+Num    | Observation                                     |  Min    |   Max   | Mean
+-------|-------------------------------------------------|---------|---------|-------
+  0    | root_x (Position)                               | -inf    | +inf    | 0
+  1    | root_y (Position)                               | -inf    | +inf    | 0
+  2    | root_z (Position-high)                          | -inf    | +inf    | 1.4
+  3    | root_w (global orientation quaternion)          | -1      | +1      | 1
+  4    | root_x (global orientation quaternion)          | -1      | +1      | 0
+  5    | root_y (global orientation quaternion)          | -1      | +1      | 0
+  6    | root_z (global orientation quaternion)          | -1      | +1      | 0
+  7    | abdomen_z (rotation)                            | -45     | +45     | 0
+  8    | abdomen_y (rotation)                            | -75     | +30     | 0
+  9    | abdomen_x (rotation)                            | -35     | +35     | 0
+  10   | right_hip_x (rotation)                          | -25     | +5      | 0
+  11   | right_hip_z (rotation)                          | -60     | +35     | 0
+  12   | right_hip_y (rotation)                          | -110    | +20     | 0
+  13   | right_knee (rotation)                           | -160    | -2      | 0
+  14   | left_hip_x (rotation)                           | -25     | +5      | 0
+  15   | left_hip_z (rotation)                           | -60     | +35     | 0
+  16   | left_hip_y (rotation)                           | -110    | +20     | 0
+  17   | left_knee (rotation)                            | -160    | -2      | 0
+  18   | right_shoulder_1 (rotation)                     | -85     | +60     | 0
+  19   | right_shoulder_2 (rotation)                     | -85     | +60     | 0
+  20   | right_elbow (rotation)                          | -90     | +50     | 0
+  21   | left_shoulder_1 (rotation)                      | -85     | +60     | 0
+  22   | left_shoulder_2 (rotation)                      | -85     | +60     | 0
+  23   | left_elbow (rotation)                           | -90     | +50     | 0
+
+qvel: np.array((23,))
+
+Num    | Observation                                     |  Min    |   Max   | Mean
+-------|-------------------------------------------------|---------|---------|-------
+22:45  | qvel (velocity of joints)                       | unknown | unknown | unknown
+
 ## Actions
 
 Type: Box(17) - Torque control
