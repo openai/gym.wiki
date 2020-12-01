@@ -3,7 +3,7 @@
 
 ### Details
 
-* Name: BipedalWalker-v2  
+* Name: BipedalWalker-v3  
 * Category: Box2D  
 * [Leaderboard Page](https://github.com/openai/gym/wiki/Leaderboard#bipedalwalker-v2)
 
