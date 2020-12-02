@@ -217,7 +217,8 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 * *by @olegklimov*
 
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
-|-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
+|-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------|
+| [Nextgrid.ai 😎](https://github.com/nextgrid/deep-learning-labs-openAI)    | 191           | [writeup](https://github.com/nextgrid/deep-learning-labs-openAI/tree/main/BipedalWalker-v3) |  | 
 | [liu](https://github.com/createamind/DRL)    | 200 (AverageEpRet:338)           | [writeup](https://github.com/createamind/DRL/blob/master/spinup/envs/BipedalWalkerHardcore) |  |
 | [Nikhil Barhate](https://github.com/nikhilbarhate99)    | 800           | [writeup](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2) | [gif](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2/blob/master/gif/GIF-ONE.gif) |
 | [Vinit & Abhimanyu](https://github.com/vinits5/augmented-random-search.git)    | 910           | [writeup](https://github.com/vinits5/augmented-random-search) | [Video](https://www.youtube.com/watch?v=oZ55u_Vveao&feature=youtu.be) |
