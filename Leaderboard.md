@@ -217,8 +217,7 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 * *by @olegklimov*
 
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
-|-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------|
-
+|-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
 | [liu](https://github.com/createamind/DRL)    | 200 (AverageEpRet:338)           | [writeup](https://github.com/createamind/DRL/blob/master/spinup/envs/BipedalWalkerHardcore) |  |
 | [Nikhil Barhate](https://github.com/nikhilbarhate99)    | 800           | [writeup](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2) | [gif](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2/blob/master/gif/GIF-ONE.gif) |
 | [Vinit & Abhimanyu](https://github.com/vinits5/augmented-random-search.git)    | 910           | [writeup](https://github.com/vinits5/augmented-random-search) | [Video](https://www.youtube.com/watch?v=oZ55u_Vveao&feature=youtu.be) |
@@ -230,6 +229,7 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 | [alirezamika](https://github.com/alirezamika)         | N/A                   | [writeup](https://gist.github.com/alirezamika/c7144e4961708ef3481e0b5c34c38600#file-bipedal-es-gist)   |       | 
 | [404akhan](https://github.com/404akhan)               | N/A                   | [writeup](https://gist.github.com/404akhan/44f39c9a13f28d59d0000ab8bdb22e21#file-bipedal-py)           |       | 
 | [Udacity DRLND Team](https://www.udacity.com/course/deep-reinforcement-learning-nanodegree--nd893) | N/A | [writeup](https://github.com/udacity/deep-reinforcement-learning/blob/master/ddpg-bipedal/DDPG.ipynb)| [gif](https://user-images.githubusercontent.com/10624937/42135608-be87357e-7d12-11e8-8eca-e6d5fabdba6b.gif) |
+
 
 ### BipedalWalkerHardcore-v2
 
