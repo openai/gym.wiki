@@ -53,6 +53,7 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 |[Trevor McInroe](https://github.com/trevormcinroe/) | 130 | [writeup](https://github.com/trevormcinroe/gym_leaderboard/blob/master/cart_pole/cart_pole_v0.ipynb)| |
 | [JamesUnicomb](https://github.com/JamesUnicomb) | 145               | [writeup](https://github.com/JamesUnicomb/ReinforcementLearning/blob/master/DynaQLearning/CartPole.py)  | [video](https://www.youtube.com/watch?v=9-BVscTVvlw) |
 | [Nihal T Rao](https://github.com/nihal-rao) | 184               | [writeup](https://github.com/nihal-rao/RL-Double-DQN)  | [video](https://github.com/nihal-rao/RL-Double-DQN/blob/master/cartpole.gif) |
+|[Roald Brønstad](https://github.com/Roaldb86/) | 210 | [writeup](https://github.com/Roaldb86/Reinforcement_learning/blob/master/cartpole.py)| |
 | [Harshit Singh Lodha](https://github.com/harshitandro) | 265               | [writeup](https://github.com/harshitandro/Deep-Q-Network)  | [gif](https://github.com/harshitandro/Deep-Q-Network/blob/master/results/agent_play/agentplay_CartPole-v0_1534607382.5808585.gif) |
 | [mbalunovic](https://github.com/mbalunovic)   | 306                   | [writeup](https://gist.github.com/mbalunovic/fb7392e2c09b2c3895a354c3ad36497e#file-cartpole_q_network-py)  |       | 
 | [onimaru](https://github.com/onimaru)   | 355          |[writeup](https://gist.github.com/onimaru/ea2f88c2156a77ce7262fb5e2f112fe0#CartPole_solving.py)   | [video](https://youtu.be/q48fVY0Vsso)      | 
