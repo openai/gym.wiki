@@ -39,6 +39,7 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 | [Blake Richey](https://github.com/BlakeERichey)        | 20                    | [writeup](https://github.com/BlakeERichey/AI-Environment-Development/tree/master/Deep%20Q%20Learning/cartpole)  |       | 
 | [LukaszFuszara](https://github.com/lfuszara1) | 22 | [writeup](https://github.com/lfuszara1/rl-fast/tree/master/CartPole-v0) | [video](https://www.youtube.com/watch?v=GIqH8GSRBc4) | |
 | [MisterTea](https://github.com/MisterTea), [econti](https://github.com/econti)        | 24                    | [writeup](https://github.com/facebookresearch/BlueWhale)  |       | 
+|[Roald Brønstad](https://github.com/Roaldb86/) | 24| [writeup](https://github.com/Roaldb86/Reinforcement_learning/blob/master/cartpole.py)| |
 | [yingzwang](https://github.com/yingzwang) | 32 | [writeup](https://gist.github.com/yingzwang/2c5b455907942c7bdf3c0fece640095b#file-deepq-cartpole-ipynb) |      |
 | [sharvar](https://github.com/sharvar/gym) | 33 | [writeup](https://github.com/sharvar/gym/blob/master/cartpole_train_ppo_v2.py) | | 
 | [nuggfr](https://github.com/nuggfr) | 38 | [writeup](https://github.com/nuggfr/cartpole-xcs-rc) | |
@@ -50,7 +51,7 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 | [ceteke](https://github.com/ceteke)        | 99                    | [writeup](https://github.com/ceteke/RL/blob/master/Approximation/Linear%20Sarsa.ipynb)  |       |
 |[manikanta](https://github.com/manikantanallagatla)      | 100          |[writeup](https://github.com/manikantanallagatla/openai-cartpole-v0)    |[video](https://github.com/manikantanallagatla/openai-cartpole-v0/blob/master/openaicartpole.mp4)          |
 |[BS Haney](https://github.com/Bhaney44)      | 100          |[Write-up](https://github.com/Bhaney44/CartPole)    |[YouTube](https://www.youtube.com/watch?v=T4SejVqE0X4)          |
-|[Roald Brønstad](https://github.com/Roaldb86/) | 116 | [writeup](https://github.com/Roaldb86/Reinforcement_learning/blob/master/cartpole.py)| |
+
 |[Trevor McInroe](https://github.com/trevormcinroe/) | 130 | [writeup](https://github.com/trevormcinroe/gym_leaderboard/blob/master/cart_pole/cart_pole_v0.ipynb)| |
 | [JamesUnicomb](https://github.com/JamesUnicomb) | 145               | [writeup](https://github.com/JamesUnicomb/ReinforcementLearning/blob/master/DynaQLearning/CartPole.py)  | [video](https://www.youtube.com/watch?v=9-BVscTVvlw) |
 | [Nihal T Rao](https://github.com/nihal-rao) | 184               | [writeup](https://github.com/nihal-rao/RL-Double-DQN)  | [video](https://github.com/nihal-rao/RL-Double-DQN/blob/master/cartpole.gif) |
