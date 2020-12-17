@@ -99,6 +99,7 @@ Here, this is the continuous version.
 |-----------------------------------------|-----------------------|-------------------------------------------------------------------------------------------------|-------| 
 | [Zhiqing Xiao](https://github.com/zhiqingxiao) | 0 (use close-form preset policy) | [writeup](https://github.com/ZhiqingXiao/OpenAIGymSolution/tree/master/MountainCarContinuous-v0) |
 | [Ashioto](https://github.com/Ashioto)   | 1                     | [writeup](https://gist.github.com/Ashioto/10ec680395db48ddac1ad848f5f7382c#file-actorcritic-py) |       | 
+| [Nextgrid.ai 🤖](https://github.com/nextgrid/deep-learning-labs-openAI)   | 9                     | [writeup](https://github.com/nextgrid/deep-learning-labs-openAI/tree/main/MountainCarContinuous-v0) | [Video](https://github.com/nextgrid/deep-learning-labs-openAI/tree/main/MountainCarContinuous-v0)      | 
 | [Keavnn](https://github.com/StepNeverStop)   | 11                     | [writeup](https://github.com/StepNeverStop/RLs/tree/master/gym_Leaderboard/MountainCarContinuous-v0) |       | 
 | [camigord](https://github.com/camigord) | 18                    | [writeup](https://gist.github.com/camigord/48d193a61c624a20071465bcf3504565#file-readme-md)     |       | 
 | [Tobias Steidle](https://github.com/tobiassteidle) | 32                    | [writeup](https://github.com/tobiassteidle/Reinforcement-Learning/tree/master/OpenAI/MountainCarContinuous-v0) | [video](https://www.youtube.com/watch?v=RGKRfxfEFEA)|
