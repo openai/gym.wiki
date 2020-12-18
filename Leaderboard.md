@@ -72,6 +72,7 @@ A car is on a one-dimensional track, positioned between two "mountains". The goa
 | User               | Episodes before solve | Write-up | Video | 
 |--------------------|-----------------------|----------|-------| 
 |[Zhiqing Xiao](https://github.com/ZhiqingXiao)|0 (use close-form preset policy) |[writeup](https://github.com/ZhiqingXiao/OpenAIGymSolution/blob/master/MountainCar-v0_close_form/mountaincar_v0_close_form.ipynb)||
+|[Leocus](https://github.com/leocus)| 10 (1150) |[writeup](https://arxiv.org/abs/2012.07723)||
 | [Keavnn](https://github.com/StepNeverStop)        | 47                    | [writeup](https://github.com/StepNeverStop/RLs/tree/master/gym_Leaderboard/MountainCar-v0)  |       |
 |[Zhiqing Xiao](https://github.com/ZhiqingXiao)|75|[writeup](https://github.com/ZhiqingXiao/OpenAIGymSolution/tree/master/MountainCar-v0)|[video](https://github.com/ZhiqingXiao/OpenAIGymSolution/tree/master/MountainCar-v0/records)|
 |[Mohith Sakthivel](https://github.com/roboticist-by-day)| 90 | [writeup](https://github.com/roboticist-by-day/learn_rl_notebook/tree/master/scripts/openai_leaderboard) |
