@@ -36,6 +36,7 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 | [Kapil Chauhan](https://github.com/kapilnchauhan77)        | 4                    | [writeup](https://github.com/kapilnchauhan77/CartPole_DQN/blob/master/CartPole_v0.ipynb)  |       | 
 | [Ritika Kapoor](https://github.com/ratikapoor) | 7 (use genetic algorithm) | [writeup](https://github.com/ratikapoor/evolutionary.git) |
 | [Ben Harris](https://github.com/Ben-C-Harris) | 12 | [writeup](https://github.com/Ben-C-Harris/reinforcement-learning-pole-balance) | [video](https://github.com/Ben-C-Harris/reinforcement-learning-pole-balance/blob/master/GIFs/RunningModelExample.gif) | 
+| [Tiger37](https://github.com/Tiger767) | 14 (0) | [writeup](https://github.com/Tiger767/OpenAIGymResults/tree/master/CartPole-v0) | [video](https://www.youtube.com/watch?v=0d3U2tkhEkM)
 | [Blake Richey](https://github.com/BlakeERichey)        | 20                    | [writeup](https://github.com/BlakeERichey/AI-Environment-Development/tree/master/Deep%20Q%20Learning/cartpole)  |       | 
 | [LukaszFuszara](https://github.com/lfuszara1) | 22 | [writeup](https://github.com/lfuszara1/rl-fast/tree/master/CartPole-v0) | [video](https://www.youtube.com/watch?v=GIqH8GSRBc4) | |
 | [MisterTea](https://github.com/MisterTea), [econti](https://github.com/econti)        | 24                    | [writeup](https://github.com/facebookresearch/BlueWhale)  |       | 
@@ -44,7 +45,6 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 | [sharvar](https://github.com/sharvar/gym) | 33 | [writeup](https://github.com/sharvar/gym/blob/master/cartpole_train_ppo_v2.py) | | 
 | [nuggfr](https://github.com/nuggfr) | 38 | [writeup](https://github.com/nuggfr/cartpole-xcs-rc) | |
 | [SurenderHarsha](https://github.com/SurenderHarsha/OpenAIGym-Cartpole-Evolution-)        |40                  |[writeup](https://github.com/SurenderHarsha/OpenAIGym-Cartpole-Evolution-)|       |
-|[Tiger37](https://github.com/Tiger767) | 41 (0) | [writeup](https://github.com/Tiger767/OpenAIGymResults/tree/master/CartPole-v0)
 |[Chrispresso](https://github.com/chrispresso) | 45 | [writeup](https://nbviewer.jupyter.org/github/Chrispresso/reinforcement_learning/blob/master/gym_solutions/CartPole-v0/dqn_notebook.ipynb) | |
 | [n1try](https://github.com/n1try)        | 85                    | [writeup](https://gist.github.com/n1try/2a6722407117e4d668921fce53845432#file-dqn_cartpole-py)  |       | 
 | [khev](https://github.com/Khev/RL-practice-keras)        | 96                    | [writeup](https://github.com/Khev/RL-practice-keras/blob/master/DDQN/write_up_for_openai.ipynb)  |  [video](https://github.com/Khev/RL-practice-keras/blob/master/DDQN/movies/cartpole_trained.gif)     |
@@ -76,6 +76,7 @@ A car is on a one-dimensional track, positioned between two "mountains". The goa
 | [Keavnn](https://github.com/StepNeverStop)        | 47                    | [writeup](https://github.com/StepNeverStop/RLs/tree/master/gym_Leaderboard/MountainCar-v0)  |       |
 |[Zhiqing Xiao](https://github.com/ZhiqingXiao)|75|[writeup](https://github.com/ZhiqingXiao/OpenAIGymSolution/tree/master/MountainCar-v0)|[video](https://github.com/ZhiqingXiao/OpenAIGymSolution/tree/master/MountainCar-v0/records)|
 |[Mohith Sakthivel](https://github.com/roboticist-by-day)| 90 | [writeup](https://github.com/roboticist-by-day/learn_rl_notebook/tree/master/scripts/openai_leaderboard) |
+| [Tiger37](https://github.com/Tiger767) | 224 | [writeup](https://github.com/Tiger767/OpenAIGymResults/tree/master/MountainCar-v0) | [video](https://www.youtube.com/watch?v=V2eJdqS8T9Q)
 |[Anas Mohamed](https://github.com/amohamed11)|341|[Link](https://github.com/amohamed11/OpenAIGym-Solutions#openaigym-solutions)|[Link](https://streamable.com/sro3q)| 
 | [Harshit Singh Lodha](https://github.com/harshitandro) | 643               | [writeup](https://github.com/harshitandro/Deep-Q-Network)  | [gif](https://github.com/harshitandro/Deep-Q-Network/blob/master/results/agent_play/agentplay_MountainCar-v0_1534667457.5695965.gif) |
 | [Colin M](https://github.com/CM-Data) | 944 | [writeup](https://github.com/CM-Data/Noisy-Dueling-Double-DQN-MountainCar/) | [gif](https://raw.githubusercontent.com/CM-Data/Noisy-Dueling-Double-DQN-MountainCar/master/trained.gif)|
