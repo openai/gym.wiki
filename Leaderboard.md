@@ -333,6 +333,16 @@ Flappybird is a side-scrolling game where the agent must successfully navigate t
 | [chuchro3](https://github.com/chuchro3)           | 62.26 ± 7.81                 | [writeup](https://gist.github.com/chuchro3/eb454a8e2a5e96e536938e2d6f050fa0#file-flappybird-dqn) |       | 
 | [warmar](https://github.com/warmar)           | 11.28 ± 14.25                 | [writeup](https://github.com/warmar/AIExam2018/blob/master/README.md) | [video1](https://youtu.be/NeGO07zwkHM) [video2](https://youtu.be/B6Rk3b-ZgBE)       | 
 
+### Snake-v0
+
+Snake is a game where the agent must maneuver a line which grows in length each time food is touched by the head of the segment. The line follows the previous paths taken which eventually become obstacles for the agent to avoid.
+
+The food is randomly spawned inside of the valid window while checking it does not make contact with the snake body.
+
+| User                                              | Best 100-episode performance | Write-up                                                                                         | Video | 
+|---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|-------| 
+| [carsonprindle](https://github.com/carsonprindle) | .44 ± .04            | [writeup](https://github.com/carsonprindle/OpenAIExam2018) |       | 
+
 ## Atari Games
 ### Breakout-v0
 | User                                              | Best 100-episode performance | Write-up                                                                                         | 
@@ -358,18 +368,6 @@ Flappybird is a side-scrolling game where the agent must successfully navigate t
 | User                                              | Best 100-episode performance | Write-up                                                                                         | 
 |---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|
 | ppwwyyxx | 50209 ± 2440.07                | [writeup](https://github.com/tensorpack/tensorpack/tree/master/examples/A3C-Gym) |
-
-
-
-## Snake-v0
-
-Snake is a game where the agent must maneuver a line which grows in length each time food is touched by the head of the segment. The line follows the previous paths taken which eventually become obstacles for the agent to avoid.
-
-The food is randomly spawned inside of the valid window while checking it does not make contact with the snake body.
-
-| User                                              | Best 100-episode performance | Write-up                                                                                         | Video | 
-|---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|-------| 
-| [carsonprindle](https://github.com/carsonprindle) | .44 ± .04            | [writeup](https://github.com/carsonprindle/OpenAIExam2018) |       | 
 
 ## Doom
 [Vizdoom](http://vizdoom.cs.put.edu.pl/)
