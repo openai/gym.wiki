@@ -429,6 +429,7 @@ This task was introduced in [Dietterich2000] to illustrate some issues in hierar
 |[Mahaveer Jain](https://github.com/mjain85)|9.296 | [writeup](https://github.com/mjain85/openAI-Taxi/blob/master/taxi.ipynb) ||
 |[Mostafa Elhoushi](https://github.com/mostafaelhoushi) |9.2926 | [writeup](https://github.com/mostafaelhoushi/OpenAI-Gym-Taxi-v2) ||
 |[Brungi Vishwa Sourab](https://github.com/vishwasourab)|9.23 | [writeup](https://github.com/vishwasourab/openai_Taxi_v2/blob/master/Taxi_V2.ipynb) ||
+|[Jin.P](https://github.com/parkjin-nim)|9.617 | [writeup](https://github.com/parkjin-nim/Deep_reinforcement_learning/tree/master/lab-taxi) ||
 
 <a name="TaxiV3"></a>
 ### Taxi-v3
