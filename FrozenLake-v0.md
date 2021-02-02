@@ -43,6 +43,7 @@ Starting state is at the top left corner
 
 ### Episode Termination
 1. Reaching the goal or fall into one of the holes
+2. The environment also returns `done` if it has stepped 100 times.
 
 ### Solved Requirements
 Reaching the goal without falling into hole over 100 consecutive trials.
