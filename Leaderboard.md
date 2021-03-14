@@ -239,6 +239,13 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 | [Udacity DRLND Team](https://www.udacity.com/course/deep-reinforcement-learning-nanodegree--nd893) | N/A | [writeup](https://github.com/udacity/deep-reinforcement-learning/blob/master/ddpg-bipedal/DDPG.ipynb)| [gif](https://user-images.githubusercontent.com/10624937/42135608-be87357e-7d12-11e8-8eca-e6d5fabdba6b.gif) |
 
 
+### BipedalWalker-v3
+
+| User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
+|-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
+| [ZhiqingXiao](https://github.com/zhiqingxiao) | 0 (use close-form preset policy) | [writeup](https://github.com/ZhiqingXiao/OpenAIGymSolution/blob/master/BipedalWalker-v3/bipedalwalker_v3_close_form.ipynb) |  |
+
+
 ### BipedalWalkerHardcore-v2
 
 
