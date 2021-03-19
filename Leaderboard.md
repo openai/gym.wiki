@@ -413,6 +413,7 @@ This task was introduced in [Dietterich2000] to illustrate some issues in hierar
 |[Michael Schock](https://github.com/mjschock)|9.716 | [writeup](https://github.com/mjschock/deep-reinforcement-learning/blob/a97df2bbb8735590d622befe14b0059efbeb2457/lab-taxi/OpenAI%20Gym%20Taxi-v2.ipynb)||19790|
 |[giskmov](https://github.com/giskmov)|9.700 | [writeup](https://github.com/giskmov/OpenAI-Gym-Taxi-v2/blob/master/taxi_v2_97.ipynb)||
 |[Hari Iyer](https://github.com/iyerhari5)|9.634 | [writeup](https://github.com/iyerhari5/reinforcement-learning/blob/master/Taxi-v2/agent.py)||
+|[Jin.P](https://github.com/parkjin-nim)|9.617 | [writeup](https://github.com/parkjin-nim/Deep_reinforcement_learning/tree/master/lab-taxi) ||
 |[jo4x962k7JL](https://github.com/jo4x962k7JL)|9.600 | [writeup](https://github.com/jo4x962k7JL/OpenAI-Gym-Taxi-v2/blob/master/Taxi-v2.ipynb)||
 |[Delton Oliver](https://github.com/the-john)|9.59 | [writeup](https://github.com/the-john/OpenAI_Gym_Taxi-v2/blob/master/OpenAI_Gym_Taxi-v2.ipynb)||
 |[Eka Kurniawan](https://github.com/ekaakurniawan)|9.59 | [writeup](https://github.com/ekaakurniawan/DRLND/blob/master/assignments/P1-Intro/L8-Lab-Taxi/lab-taxi.ipynb) ||
@@ -433,8 +434,8 @@ This task was introduced in [Dietterich2000] to illustrate some issues in hierar
 |[Tristan Frizza](https://github.com/tfrizza)|9.358 | [writeup](https://github.com/tfrizza/deep-reinforcement-learning/blob/master/lab-taxi/agent.py) ||
 |[Mahaveer Jain](https://github.com/mjain85)|9.296 | [writeup](https://github.com/mjain85/openAI-Taxi/blob/master/taxi.ipynb) ||
 |[Mostafa Elhoushi](https://github.com/mostafaelhoushi) |9.2926 | [writeup](https://github.com/mostafaelhoushi/OpenAI-Gym-Taxi-v2) ||
+|[Rajiv Krishnakumar](https://github.com/rajkk1)|9.277 | [writeup](https://github.com/rajkk1/deep-reinforcement-learning/tree/master/lab-taxi)||20000|
 |[Brungi Vishwa Sourab](https://github.com/vishwasourab)|9.23 | [writeup](https://github.com/vishwasourab/openai_Taxi_v2/blob/master/Taxi_V2.ipynb) ||
-|[Jin.P](https://github.com/parkjin-nim)|9.617 | [writeup](https://github.com/parkjin-nim/Deep_reinforcement_learning/tree/master/lab-taxi) ||
 
 <a name="TaxiV3"></a>
 ### Taxi-v3
