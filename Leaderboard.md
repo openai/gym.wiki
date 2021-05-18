@@ -208,6 +208,7 @@ Landing pad is always at coordinates (0,0). Coordinates are the first two number
 | [liu](https://github.com/createamind/DRL)    | 57 (Average:100)                  | [Write-up](https://github.com/createamind/DRL/tree/master/spinup/envs/LunarLander) |           |
 | [BS Haney](https://github.com/Bhaney44)    | 100                  | [Write-up](https://github.com/Bhaney44/OpenAI_Lunar_Lander_B) | [YouTube](https://www.youtube.com/watch?v=vb15JFOEtLg) |
 | [Nextgrid.ai 🔥](https://github.com/nextgrid/deep-learning-labs-openAI)        | 178                    | [writeup](https://github.com/nextgrid/deep-learning-labs-openAI/blob/main/lunarlandercontinues)  | [Video](https://www.youtube.com/watch?v=yhj-t5V9TkY)  |
+| [shnippi](https://github.com/shnippi)        | 422                    | [writeup](https://github.com/shnippi/GYM)  |       | 
 | [Felix Nica](https://github.com/FelixNica)    | 556                  | [Write-up](https://github.com/FelixNica/OpenAI_LunarLanderContinuous_TD3) | [YouTube](https://www.youtube.com/watch?v=u2_a69Mgask) |
 | [Nikhil Barhate](https://github.com/nikhilbarhate99)    | 1500                  | [Write-up](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2) | [GIF](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2/blob/master/gif/GIF-TWO.gif) |
 |[Jootten](https://github.com/jootten) | 2472 | [Write-up](https://github.com/jootten/A2C_Lunar_Lander) | [YouTube](https://youtu.be/ok_LtkVtMFo) |
