@@ -245,6 +245,7 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
 | [ZhiqingXiao](https://github.com/zhiqingxiao) | 0 (use close-form preset policy) | [writeup](https://github.com/ZhiqingXiao/OpenAIGymSolution/blob/master/BipedalWalker-v3/bipedalwalker_v3_close_form.ipynb) |  |
+| [shnippi](https://github.com/shnippi) | 925 | [writeup](https://github.com/shnippi/GYM) |  |
 
 
 ### BipedalWalkerHardcore-v2
