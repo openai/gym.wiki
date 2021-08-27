@@ -27,7 +27,7 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 |--------------|-----------------------|----------|-------| 
 | [Zhiqing Xiao](https://github.com/zhiqingxiao) | 0 (use close-form preset policy) | [writeup](https://github.com/ZhiqingXiao/OpenAIGymSolution/tree/master/CartPole-v0) |
 | [Hengjian Jia](https://github.com/henryjia) | 0 (use close-form PID policy) | [code/writeup](https://gist.github.com/HenryJia/23db12d61546054aa43f8dc587d9dc2c) |
-| [Keavnn](https://github.com/StepNeverStop)        | 0                    | [writeup](https://github.com/StepNeverStop/RLs/tree/master/gym_Leaderboard/CartPole-v0)  |       |
+| [Keavnn](https://github.com/StepNeverStop)        | 0                    | [writeup](https://github.com/StepNeverStop/RLs/tree/archived_gym_leaderboard/gym_Leaderboard/CartPole-v0)  |       |
 | [Shakti Kumar](https://github.com/shaktikshri)        | 0                    | [writeup](https://github.com/shaktikshri/adaptiveSystems/blob/master/RL_Benchmarks/README.md)  | [Video](https://github.com/shaktikshri/adaptiveSystems/blob/master/RL_Benchmarks/episode.gif)  |
 | [Nextgrid.ai 🔥](https://github.com/nextgrid/deep-learning-labs-openAI)        | 0                    | [writeup](https://github.com/nextgrid/deep-learning-labs-openAI/blob/main/cartpole/README.md)  | [Video](https://www.youtube.com/watch?v=a0oA5VmVFhQ&feature=youtu.be)  |
 | [iRyanBell](https://github.com/iRyanBell)        | 2                    | [writeup](https://github.com/iRyanBell/dqn_cartpole/blob/master/cartpole.ipynb)  |       | 
@@ -73,7 +73,7 @@ A car is on a one-dimensional track, positioned between two "mountains". The goa
 |--------------------|-----------------------|----------|-------| 
 |[Zhiqing Xiao](https://github.com/ZhiqingXiao)|0 (use close-form preset policy) |[writeup](https://github.com/ZhiqingXiao/OpenAIGymSolution/blob/master/MountainCar-v0_close_form/mountaincar_v0_close_form.ipynb)||
 |[Leocus](https://github.com/leocus)| 10 (1150) |[writeup](https://arxiv.org/abs/2012.07723)||
-| [Keavnn](https://github.com/StepNeverStop)        | 47                    | [writeup](https://github.com/StepNeverStop/RLs/tree/master/gym_Leaderboard/MountainCar-v0)  |       |
+| [Keavnn](https://github.com/StepNeverStop)        | 47                    | [writeup](https://github.com/StepNeverStop/RLs/tree/archived_gym_leaderboard/gym_Leaderboard/MountainCar-v0)  |       |
 |[Zhiqing Xiao](https://github.com/ZhiqingXiao)|75|[writeup](https://github.com/ZhiqingXiao/OpenAIGymSolution/tree/master/MountainCar-v0)|[video](https://github.com/ZhiqingXiao/OpenAIGymSolution/tree/master/MountainCar-v0/records)|
 |[Mohith Sakthivel](https://github.com/roboticist-by-day)| 90 | [writeup](https://github.com/roboticist-by-day/learn_rl_notebook/tree/master/scripts/openai_leaderboard) |
 | [Tiger37](https://github.com/Tiger767) | 224 | [writeup](https://github.com/Tiger767/OpenAIGymResults/tree/master/MountainCar-v0) | [video](https://www.youtube.com/watch?v=V2eJdqS8T9Q)
@@ -102,7 +102,7 @@ Here, this is the continuous version.
 | [Zhiqing Xiao](https://github.com/zhiqingxiao) | 0 (use close-form preset policy) | [writeup](https://github.com/ZhiqingXiao/OpenAIGymSolution/tree/master/MountainCarContinuous-v0) |
 | [Ashioto](https://github.com/Ashioto)   | 1                     | [writeup](https://gist.github.com/Ashioto/10ec680395db48ddac1ad848f5f7382c#file-actorcritic-py) |       | 
 | [Nextgrid.ai 🤖](https://github.com/nextgrid/deep-learning-labs-openAI)   | 9                     | [writeup](https://github.com/nextgrid/deep-learning-labs-openAI/tree/main/MountainCarContinuous-v0) | [Video](https://github.com/nextgrid/deep-learning-labs-openAI/tree/main/MountainCarContinuous-v0)      | 
-| [Keavnn](https://github.com/StepNeverStop)   | 11                     | [writeup](https://github.com/StepNeverStop/RLs/tree/master/gym_Leaderboard/MountainCarContinuous-v0) |       | 
+| [Keavnn](https://github.com/StepNeverStop)   | 11                     | [writeup](https://github.com/StepNeverStop/RLs/tree/archived_gym_leaderboard/gym_Leaderboard/MountainCarContinuous-v0) |       | 
 | [camigord](https://github.com/camigord) | 18                    | [writeup](https://gist.github.com/camigord/48d193a61c624a20071465bcf3504565#file-readme-md)     |       | 
 | [Tobias Steidle](https://github.com/tobiassteidle) | 32                    | [writeup](https://github.com/tobiassteidle/Reinforcement-Learning/tree/master/OpenAI/MountainCarContinuous-v0) | [video](https://www.youtube.com/watch?v=RGKRfxfEFEA)|
 | [lirnli](https://github.com/lirnli)     | 33                    | [writeup](https://gist.github.com/lirnli/d46639c867e1a4620fa3002326bd2f1f#file-ddpg-md)         |       | 
@@ -175,7 +175,7 @@ Landing pad is always at coordinates (0,0). Coordinates are the first two number
 
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------|
-| [Keavnn](https://github.com/StepNeverStop)        | 16                    | [writeup](https://github.com/StepNeverStop/RLs/tree/master/gym_Leaderboard/LunarLander-v2)  |       | 
+| [Keavnn](https://github.com/StepNeverStop)        | 16                    | [writeup](https://github.com/StepNeverStop/RLs/tree/archived_gym_leaderboard/gym_Leaderboard/LunarLander-v2)  |       | 
 | [liu](https://github.com/createamind/DRL)    | 29 (Average:100)             | [Write-up](https://github.com/createamind/DRL/tree/master/spinup/envs/LunarLander) |       | 
 | [Ash Bellett](https://github.com/ashbellett) | 101 | [Write-up](https://github.com/ashbellett/reinforcement-learning/tree/master/dqn) | [Video](https://github.com/ashbellett/reinforcement-learning/tree/master/dqn/output/video) |
 | [Nextgrid.ai 🔥](https://github.com/nextgrid/deep-learning-labs-openAI)        | 133                    | [writeup](https://github.com/nextgrid/deep-learning-labs-openAI/tree/main/lunarlander)  | [Video](https://www.youtube.com/watch?v=OKQFbvNj6JI&feature=youtu.be)  |
@@ -206,7 +206,7 @@ Landing pad is always at coordinates (0,0). Coordinates are the first two number
  
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
-| [Keavnn](https://github.com/StepNeverStop)        | 30                    | [writeup](https://github.com/StepNeverStop/RLs/tree/master/gym_Leaderboard/LunarLanderContinuous-v2)  |       | 
+| [Keavnn](https://github.com/StepNeverStop)        | 30                    | [writeup](https://github.com/StepNeverStop/RLs/tree/archived_gym_leaderboard/gym_Leaderboard/LunarLanderContinuous-v2)  |       | 
 | [liu](https://github.com/createamind/DRL)    | 57 (Average:100)                  | [Write-up](https://github.com/createamind/DRL/tree/master/spinup/envs/LunarLander) |           |
 | [BS Haney](https://github.com/Bhaney44)    | 100                  | [Write-up](https://github.com/Bhaney44/OpenAI_Lunar_Lander_B) | [YouTube](https://www.youtube.com/watch?v=vb15JFOEtLg) |
 | [Nextgrid.ai 🔥](https://github.com/nextgrid/deep-learning-labs-openAI)        | 178                    | [writeup](https://github.com/nextgrid/deep-learning-labs-openAI/blob/main/lunarlandercontinues)  | [Video](https://www.youtube.com/watch?v=yhj-t5V9TkY)  |
