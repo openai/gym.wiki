@@ -147,7 +147,8 @@ The acrobot system includes two joints and two links, where the joint between th
 | marunowskia        | -59.31 ± 1.23                |          |       | 
 | MontrealAI         | -60.82 ± 0.06                |          |       | 
 | [BS Haney](https://github.com/Bhaney44)   | -61.8              | [Write-up](https://github.com/Bhaney44/Acrobot/tree/master) |   [YouTube](https://www.youtube.com/watch?v=7x5KrtiOaCM&feature=youtu.be)   | 
-| [Felix Nica](https://github.com/FelixNica)  | -63.13 ± 2.65     | [Write-up](https://github.com/FelixNica/OpenAI_Acrobot_D3QN)         | [YouTube](https://www.youtube.com/watch?v=JQP8gL-WAwE) |   
+| [Felix Nica](https://github.com/FelixNica)  | -63.13 ± 2.65     | [Write-up](https://github.com/FelixNica/OpenAI_Acrobot_D3QN)         | [YouTube](https://www.youtube.com/watch?v=JQP8gL-WAwE) |
+[Nick Kaparinos](https://github.com/NickKaparinos) |-64.30 ± 4.10|[Write-up](https://github.com/NickKaparinos/OpenAI-Gym-Projects) |[gif](https://github.com/NickKaparinos/OpenAI-Gym-Projects/blob/master/Classic%20Control/Acrobot/results/openaigym.video.38.37714.video000000.gif) |   
 | Daniel Barbosa     | -67.18                       | [writeup](https://github.com/danielnbarbosa/angela)         |       |
 | [Mahmood Khordoo](https://gihub.com/khordoo)| -68.63 | [writeup](https://github.com/khordoo/Deep-Reinforcement-Learning-with-PyTorch/blob/example/examples/DQN/acrobat_v1_rainbow.ipynb) | [gif](https://github.com/khordoo/Deep-Reinforcement-Learning-with-PyTorch/tree/example/examples)|
 | lirnli             | -72.09 ± 1.15                |          |       | 
@@ -182,6 +183,7 @@ Landing pad is always at coordinates (0,0). Coordinates are the first two number
 | [Aman Arora](https://github.com/amanaroratc) | 141 | [Write-up](https://github.com/amanaroratc/rlthesis/blob/main/Final_presentation.pdf) | [Under progress] | 
 | [A. Myachin](https://github.com/furfa) and [R. Potemin](https://github.com/poteminr)    | 231                  | [Write-up](https://github.com/poteminr/LunarLander-v2.0-BestSolve/blob/master/Scripts/MAIN.py) | [GIF](https://github.com/furfa/LunarLander-v2-Solve/blob/master/img/preview.gif) |
 | [Daniel T. Plop](https://github.com/plopd)    | 295                  | [Write-up](https://github.com/plopd/deep-reinforcement-learning/blob/master/dqn/Deep_Q_Network.ipynb) | [GIF](https://github.com/plopd/deep-reinforcement-learning/blob/master/dqn/results/trained_agent.gif) |
+|[Nick Kaparinos](https://github.com/NickKaparinos) |420|[Write-up](https://github.com/NickKaparinos/OpenAI-Gym-Projects) |[gif](https://github.com/NickKaparinos/OpenAI-Gym-Projects/blob/master/Box2D/LunarLander/results/lunarlander.gif) |
 | [Sanket Thakur](https://github.com/sanketsans/openAIenv/tree/master/DQN/LunarLander)    | 454                  | [Write-up](https://github.com/sanketsans/openAIenv/blob/master/DQN/LunarLander/LunarLander_DQN.ipynb) | [Video](https://github.com/sanketsans/openAIenv/blob/master/DQN/LunarLander/LunarLander_DQN/openaigym.video.4.10315.video000000.mp4) |
 | [Mahmood Khordoo](https://github.com/khordoo) | 602 | [Writup](https://github.com/khordoo/Deep-Reinforcement-Learning-with-PyTorch/blob/example/examples/DQN/lunarlander_v2-dqn-n-step.py) | [gif](https://github.com/khordoo/Deep-Reinforcement-Learning-with-PyTorch/tree/example/examples) |
 | [Christoph Powazny](https://github.com/cpow-89)    | 658                  | [writeup](https://github.com/cpow-89/Extended-Deep-Q-Learning-For-Open-AI-Gym-Environments) | [gif](https://raw.githubusercontent.com/cpow-89/Extended-Deep-Q-Learning-For-Open-AI-Gym-Environments/master/images/Lunar_Lander_v2.gif) |
@@ -210,6 +212,7 @@ Landing pad is always at coordinates (0,0). Coordinates are the first two number
 | [liu](https://github.com/createamind/DRL)    | 57 (Average:100)                  | [Write-up](https://github.com/createamind/DRL/tree/master/spinup/envs/LunarLander) |           |
 | [BS Haney](https://github.com/Bhaney44)    | 100                  | [Write-up](https://github.com/Bhaney44/OpenAI_Lunar_Lander_B) | [YouTube](https://www.youtube.com/watch?v=vb15JFOEtLg) |
 | [Nextgrid.ai 🔥](https://github.com/nextgrid/deep-learning-labs-openAI)        | 178                    | [writeup](https://github.com/nextgrid/deep-learning-labs-openAI/blob/main/lunarlandercontinues)  | [Video](https://www.youtube.com/watch?v=yhj-t5V9TkY)  |
+|[Nick Kaparinos](https://github.com/NickKaparinos) |300|[Write-up](https://github.com/NickKaparinos/OpenAI-Gym-Projects) |[gif](https://github.com/NickKaparinos/OpenAI-Gym-Projects/blob/master/Box2D/LunarLanderContinuous/results/gif.gif) |
 | [shnippi](https://github.com/shnippi)        | 422                    | [writeup](https://github.com/shnippi/GYM)  |       | 
 | [Felix Nica](https://github.com/FelixNica)    | 556                  | [Write-up](https://github.com/FelixNica/OpenAI_LunarLanderContinuous_TD3) | [YouTube](https://www.youtube.com/watch?v=u2_a69Mgask) |
 | [Nikhil Barhate](https://github.com/nikhilbarhate99)    | 1500                  | [Write-up](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2) | [GIF](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2/blob/master/gif/GIF-TWO.gif) |
@@ -247,6 +250,7 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
 | [ZhiqingXiao](https://github.com/zhiqingxiao) | 0 (use close-form preset policy) | [writeup](https://github.com/ZhiqingXiao/OpenAIGymSolution/blob/master/BipedalWalker-v3/bipedalwalker_v3_close_form.ipynb) |  |
+|[Nick Kaparinos](https://github.com/NickKaparinos) |800|[Write-up](https://github.com/NickKaparinos/OpenAI-Gym-Projects) |[gif](https://github.com/NickKaparinos/OpenAI-Gym-Projects/blob/master/Box2D/BipedalWalker/results/gif2.gif) |
 | [shnippi](https://github.com/shnippi) | 925 | [writeup](https://github.com/shnippi/GYM) |  |
 
 
