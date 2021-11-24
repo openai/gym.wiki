@@ -28,7 +28,7 @@ Then, insert a `wrapper` call after you make the env.
 
 ``` python
 env = gym.make(ENV_NAME)
-env = wrappers.Monitor(env, './videos/' + str(time()) + '/')
+env = wrappers.RecordVideo(env, './videos/' + str(time()) + '/')
 ```
 
 This will save `.mp4` files to `./videos/1234/something.mp4`
