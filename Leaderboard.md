@@ -489,5 +489,3 @@ The agent controls the movement of a character in a grid world. Some tiles of th
 | User         | 100 Episodes Best Average Reward | Write-up | Video | Solved In Episode |
 |--------------|----------------------------------|----------|-------|-------------------|
 |[Sukesh Shenoy](https://github.com/sukesh167)|85|[writeup](https://github.com/sukesh167/OpenAI_GYM_TOY_TEXT_FrozenLake8x8-v0/tree/master)
-
-test
