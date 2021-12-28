@@ -290,6 +290,7 @@ Easiest continuous control task to learn from pixels, a top-down racing environm
 | [ctallec](https://github.com/ctallec) | N/A | 870 ± 120 | [writeup](https://ctallec.github.io/world-models/) | [video](https://ctallec.github.io/world-models/) |
 | [agaier](http://github.com/agaier/) and [hardmaru](https://github.com/hardmaru) | N/A | 893 ± 74 | [writeup](https://weightagnostic.github.io) | [video](https://weightagnostic.github.io) |
 | [jperod](https://github.com/jperod/) |      N/A             | 905 ± 24  | [writeup](https://github.com/jperod/AI-self-driving-race-car-Deep-Reinforcement-Learning/blob/master/SI_Final_Project.pdf) | [Video](https://youtu.be/C9CZpbuOz04)     |
+| [JinayJain](https://github.com/JinayJain/) | N/A | 909 ± 10 | [writeup](https://github.com/JinayJain/deep-racing) | [video](https://youtu.be/s1uKkmNiNhM)
 
 
 (*) They used reward shaping (added some score back when the agent dies) during training to make training work better, but unfortunately kept the artificial shaped score for evaluation. When testing their agent using their model (and also trying to train it from scratch, which performed worse), we got a score of 820. We have filed an [issue](https://github.com/Rafael1s/Deep-Reinforcement-Learning-Udacity/issues/3). We found a similar problem with another PPO repo [here](https://github.com/xtma/pytorch_car_caring/issues/2).
