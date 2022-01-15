@@ -4,7 +4,7 @@
 
 ### Details
 
-* Name: Pendulum-v0
+* Name: Pendulum-v1
 * Category: Classic Control  
 * [Leaderboard Page](https://github.com/openai/gym/wiki/Leaderboard#pendulum-v0)
 * Old links:
