@@ -4,7 +4,7 @@
 * [Leaderboard](https://github.com/openai/gym/wiki/Leaderboard)
 * [Environments](https://github.com/openai/gym/wiki/Environments)
   * [CartPole-v0](https://github.com/openai/gym/wiki/CartPole-v0)
-  * [Pendulum-v0](https://github.com/openai/gym/wiki/Pendulum-v1)
+  * [Pendulum-v1](https://github.com/openai/gym/wiki/Pendulum-v1)
   * [MountainCar-v0](https://github.com/openai/gym/wiki/MountainCar-v0)
   * [MountainCarContinuous-v0](https://github.com/openai/gym/wiki/MountainCarContinuous-v0)
   * [BipedalWalker-v2](https://github.com/openai/gym/wiki/BipedalWalker-v2)
