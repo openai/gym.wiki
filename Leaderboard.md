@@ -272,6 +272,11 @@ Hardcore version with ladders, stumps, pitfalls. Time limit is increased due to 
 | [lerrytang](https://github.com/lerrytang/) and [hardmaru](https://github.com/hardmaru) | N/A | 300 | [writeup](https://cloud.google.com/blog/products/ai-machine-learning/how-to-run-evolution-strategies-on-google-kubernetes-engine) | [video](http://blog.otoro.net/2017/11/12/evolving-stable-strategies/) |
 | [hardmaru](https://github.com/hardmaru) | N/A | 313 ± 53 | [writeup](https://github.com/hardmaru/estool) | [video](https://github.com/hardmaru/estool) |
 
+### BipedalWalkerHardcore-v3
+| User                                            | Episodes before solve | 100-Episode Average Score | Write-up                                                                                                                 | Video | 
+|-------------------------------------------------|-----------------------|---------------------------|--------------------------------------------------------------------------------------------------------------------------|-------| 
+|[Nick Kaparinos](https://github.com/NickKaparinos) |15500|305.40 ± 21.35|[Write-up](https://github.com/NickKaparinos/OpenAI-Gym-Projects) |[gif](https://github.com/NickKaparinos/OpenAI-Gym-Projects/blob/master/Box2D/BipedalWalkerHardcore/results/hardcore.gif) |
+
 ### CarRacing-v0
 
 <img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31704419-298c707e-b396-11e7-8858-b9041db8198e.PNG">
