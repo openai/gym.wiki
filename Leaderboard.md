@@ -287,6 +287,7 @@ Easiest continuous control task to learn from pixels, a top-down racing environm
 
 | User                                  | Episodes before solve | 100-Episode Average Score | Write-up                                                                                                                               | Video | 
 |---------------------------------------|-----------------------|---------------------------|----------------------------------------------------------------------------------------------------------------------------------------|-------| 
+| [lmclupr](https://github.com/irvpet/SSCI) | N/A                   | 913 ± 26 | [writeup](https://arxiv.org/abs/2111.02202) |       | 
 | [lmclupr](https://github.com/lmclupr) | N/A                   | N/A| [writeup](https://gist.github.com/lmclupr/b35c89b2f8f81b443166e88b787b03ab#file-race-car-cv2-nn-network-td0-15-possible-actions-ipynb) |       | 
 | [IPAM-AMD](https://github.com/AMD-RIPS/RL-2018) | 900                   | 907 ± 24 | [writeup](https://github.com/AMD-RIPS/RL-2018/blob/master/documents/leaderboard/IPAM-AMD-Car_Racing.ipynb) | [Video](https://drive.google.com/file/d/1DQU4yCsq6nbVJB6WKoXlED9YFGDselIu/view)     |
 | [hardmaru](https://github.com/hardmaru) | N/A | 906 ± 21 | [writeup](https://worldmodels.github.io) | [Videos](http://blog.otoro.net/2018/06/09/world-models-experiments/) |  
