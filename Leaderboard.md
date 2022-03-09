@@ -121,7 +121,7 @@ The inverted pendulum swingup problem is a classic problem in the control litera
 
 | User                                        | Best 100-episode performance | Write-up                                                                                            | Video | 
 |---------------------------------------------|------------------------------|-----------------------------------------------------------------------------------------------------|-------| 
-|[KanishkNavale](https://github.com/KanishkNavale)| -106.9528 | [MultiAgent TD3](https://github.com/KanishkNavale/Cooperative-Deep-RL-Multi-Agents)| |
+|[KanishkNavale](https://github.com/KanishkNavale)| -106.9528 | [MultiAgent Policy](https://github.com/KanishkNavale/Naive-MultiAgent-ReinforcementLearning)| |
 | [msinto93](https://github.com/msinto93)         | -123.11 ± 6.86               | [D4PG](https://github.com/msinto93/D4PG) |       | 
 | [msinto93](https://github.com/msinto93)         | -123.79 ± 6.90               | [DDPG](https://github.com/msinto93/DDPG) |       | 
 | [heerad](https://github.com/heerad)         | -134.48 ± 9.07               | [writeup](https://gist.github.com/heerad/1983d50c6657a55298b67e69a2ceeb44#file-ddpg-pendulum-v0-py) |       | 
