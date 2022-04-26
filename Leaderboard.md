@@ -276,6 +276,7 @@ Hardcore version with ladders, stumps, pitfalls. Time limit is increased due to 
 | User                                            | Episodes before solve | 100-Episode Average Score | Write-up                                                                                                                 | Video | 
 |-------------------------------------------------|-----------------------|---------------------------|--------------------------------------------------------------------------------------------------------------------------|-------| 
 |[Nick Kaparinos](https://github.com/NickKaparinos) |15500|305.40 ± 21.35|[Write-up](https://github.com/NickKaparinos/OpenAI-Gym-Projects) |[gif](https://github.com/NickKaparinos/OpenAI-Gym-Projects/blob/master/Box2D/BipedalWalkerHardcore/results/hardcore.gif) |
+|[Alister Maguire](https://github.com/aowen87)|NA|313|[Write-up](https://github.com/aowen87/ppo_and_friends) |[gif](https://github.com/aowen87/ppo_and_friends/blob/main/gifs/BipedalWalkerHardcore.gif) |
 
 ### CarRacing-v0
 
