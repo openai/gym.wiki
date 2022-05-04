@@ -10,6 +10,7 @@
   * [BipedalWalker-v2](https://github.com/openai/gym/wiki/BipedalWalker-v2)
   * [Humanoid-V1](https://github.com/openai/gym/wiki/Humanoid-V1)
   * [Riverraid-v0](https://github.com/openai/gym/wiki/Riverraid-v0)
+  * [Atlantis-v0](https://github.com/openai/gym/wiki/Leaderboard#atlantis-v0)
   * [Breakout-v0](https://github.com/openai/gym/wiki/Leaderboard#breakout-v0)
   * [Pong-v0](https://github.com/openai/gym/wiki/Leaderboard#pong-v0)
   * [MsPacman-v0](https://github.com/openai/gym/wiki/Leaderboard#mspacman-v0)
