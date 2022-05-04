@@ -367,6 +367,11 @@ The food is randomly spawned inside of the valid window while checking it does n
 | [carsonprindle](https://github.com/carsonprindle) | .44 ± .04            | [writeup](https://github.com/carsonprindle/OpenAIExam2018) |       | 
 
 ## Atari Games
+### Atlantis-v0
+| User                                              | Best 100-episode performance | Write-up                                                                                         | 
+|---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|
+| msemple1111 | 62,500 ± 0                | [writeup](https://github.com/MElena14/COMP341/blob/main/assignment2.ipynb) |
+
 ### Breakout-v0
 | User                                              | Best 100-episode performance | Write-up                                                                                         | 
 |---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|
