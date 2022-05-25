@@ -377,9 +377,10 @@ The food is randomly spawned inside of the valid window while checking it does n
 |---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|
 | ppwwyyxx | 760.07 ± 18.37                | [writeup](https://github.com/tensorpack/tensorpack/tree/master/examples/A3C-Gym) |
 
-### Pong-v0
+### Pong-v5
 | User                                              | Best 100-episode performance | Write-up                                                                                         | 
 |---------------------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|
+[Nick Kaparinos](https://github.com/NickKaparinos) |21.00 ± 0.00|[Write-up](https://github.com/NickKaparinos/OpenAI-Gym-Projects) |[gif](https://github.com/NickKaparinos/OpenAI-Gym-Projects/blob/master/Atari/Pong/Results/pong.gif) |   
 | ppwwyyxx | 20.81 ± 0.04                | [writeup](https://github.com/tensorpack/tensorpack/tree/master/examples/A3C-Gym) |
 
 ### MsPacman-v0
