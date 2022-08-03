@@ -46,4 +46,5 @@ Starting state is at the top left corner
 2. The environment also returns `done` if it has stepped 100 times.
 
 ### Solved Requirements
-Reaching the goal without falling into hole over 100 consecutive trials.
+ - For the deterministic case (is_slippery=False): Reaching the goal without falling into hole over 100 consecutive trials.
+ - For the stochastic case (is_slippery=True): Reaching an average reward of 0.9 over 100 episodes.
