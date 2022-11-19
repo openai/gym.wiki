@@ -232,6 +232,7 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
+| [Lauren](https://github.com/Lauren-Stumpf)    | 110            | [writeup](https://github.com/Lauren-Stumpf/Reinforcement_Learning_Coursework) | [Video](https://github.com/Lauren-Stumpf/Reinforcement_Learning_Coursework/blob/main/bipedal_walker_score%3D330.gif) |
 | [Nextgrid.ai 😎](https://github.com/nextgrid/deep-learning-labs-openAI)    | 164            | [writeup](https://github.com/nextgrid/deep-learning-labs-openAI/tree/main/BipedalWalker-v3) | [Video](https://youtu.be/7PJFJWpD-sM) |
 | [liu](https://github.com/createamind/DRL)    | 200 (AverageEpRet:338)           | [writeup](https://github.com/createamind/DRL/blob/master/spinup/envs/BipedalWalkerHardcore) |  |
 | [Nikhil Barhate](https://github.com/nikhilbarhate99)    | 800           | [writeup](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2) | [gif](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2/blob/master/gif/GIF-ONE.gif) |
