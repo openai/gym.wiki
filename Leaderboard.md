@@ -313,7 +313,7 @@ v1: Changed track completion logic and added domain randomization (0.24.0)
 
 | User                                  | Episodes before solve | 100-Episode Average Score | Write-up                                                                                                                               | Video | 
 |---------------------------------------|-----------------------|---------------------------|----------------------------------------------------------------------------------------------------------------------------------------|-------| 
-| [Ceudan](https://github.com/Ceudan) | 925                   | 917 | [writeup](https://github.com/Ceudan/Car-Racing) |[video](https://user-images.githubusercontent.com/78922263/177021714-fc82a6ff-e44c-4936-bf50-61a8f3a372f1.mp4)       | 
+| [Ray Coden Mercurius](https://github.com/Ceudan) | 925                   | 917 | [writeup](https://github.com/Ceudan/Car-Racing) |[video](https://user-images.githubusercontent.com/78922263/177021714-fc82a6ff-e44c-4936-bf50-61a8f3a372f1.mp4)       | 
 
 
 ## MuJoCo
