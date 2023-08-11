@@ -491,6 +491,7 @@ This task was introduced in [Dietterich2000] to illustrate some issues in hierar
 |[yurkovak](https://github.com/yurkovak) |9.19| [writeup](https://github.com/yurkovak/deep-reinforcement-learning/blob/master/lab-taxi/Hyper_search.ipynb) | | 20000 |
 |[crazyleg](https://github.com/crazyleg)|9.07| [writeup](https://github.com/crazyleg/gym-taxi-v2-v3-solution) ||
 |[rahulkaplesh](https://github.com/rahulkaplesh) | 8.97 | [writeup+Notebook](https://github.com/rahulkaplesh/ReinforcementLearning/tree/master/Taxi-v3) | | 20000 |
+|[Mattia-Scarpa](https://github.com/Mattia-Scarpa) | 8.83| [writeup](https://github.com/Mattia-Scarpa/RL-openai-gym-Taxy-v3_solution/tree/main) | | 20000 |
 |[Tiger37](https://github.com/Tiger767) | 8.8| [writeup](https://github.com/Tiger767/OpenAIGymResults/tree/master/Taxi-v3) | | 20000 |
 |[take2rohit](https://github.com/tak2rohit) | 8.57| [writeup+Notebook](https://github.com/take2rohit/taxi_v3_openai) | [video](https://github.com/take2rohit/taxi_v3_openai/blob/master/result.gif) | 5000 |
 
