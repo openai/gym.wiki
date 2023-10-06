@@ -281,7 +281,7 @@ Hardcore version with ladders, stumps, pitfalls. Time limit is increased due to 
 ### BipedalWalkerHardcore-v3
 | User                                            | Episodes before solve | 100-Episode Average Score | Write-up                                                                                                                 | Video | 
 |-------------------------------------------------|-----------------------|---------------------------|--------------------------------------------------------------------------------------------------------------------------|-------| 
-| [timurgepard 🤴](https://github.com/timurgepard)    | 3000 (Monte-Carlo🌊 & Temporal Difference🔥)     | 305.0 | [writeup](https://github.com/timurgepard/uDDPG/tree/main) |  |
+| [timurgepard 🤴](https://github.com/timurgepard)    | 1500 (Symphony🎹)     | 300.0 | [writeup](https://github.com/timurgepard/Simphony/tree/main) |  |
 | [Yoggi Voltbro](https://github.com/yoggi56/bipedal_walker_research) | 7280 | 302.92 ± 10.82 |[write-up](https://github.com/yoggi56) | [video](https://youtu.be/h9M4VnhJPTs) |
 |[Nick Kaparinos](https://github.com/NickKaparinos) |15500|305.40 ± 21.35|[Write-up](https://github.com/NickKaparinos/OpenAI-Gym-Projects) |[gif](https://github.com/NickKaparinos/OpenAI-Gym-Projects/blob/master/Box2D/BipedalWalkerHardcore/results/hardcore.gif) |
 |[Alister Maguire](https://github.com/aowen87)|N/A|313|[Write-up](https://github.com/aowen87/ppo_and_friends) |[gif](https://github.com/aowen87/ppo_and_friends/blob/main/gifs/BipedalWalkerHardcore.gif) |
