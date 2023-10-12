@@ -361,8 +361,8 @@ Make 3D humanoid robot walk forward as fast as possible.
 * *The 3D bipedal robot is designed to simulate a human
 * *The robot model is based on work by Tassa, Erez, and Todorov [Tassa12].*
 
-| User | 100-Episode Average Score | Write-up | Video |
-| --- | --- | --- | --- |
+| User | Episodes before solve | 100-Episode Average Score | Write-up   | Video | 
+| --- | --- | --- | --- | --- |
 
 ## PyGame Learning Environment
 
