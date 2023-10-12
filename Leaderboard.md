@@ -354,7 +354,7 @@ Make a four-legged creature walk forward as fast as possible.
 
 ### Humanoid-v4
 
-<img align="right" width="200" src="https://user-images.githubusercontent.com/13238473/274487003-a178e55c-fcf8-47fd-b401-6cb7dd49f725.png">
+<img align="right" width="200" src="https://user-images.githubusercontent.com/13238473/274489739-bc4c08e4-f5ff-4cb1-83c8-9bc531eab61f.png">
 Make 3D humanoid robot walk forward as fast as possible.
 
 * *Humanoid-v4 is an unsolved environment, which means it does not have a specified reward threshold at which it's considered solved.*
