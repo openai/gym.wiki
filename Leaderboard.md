@@ -352,6 +352,18 @@ Make a four-legged creature walk forward as fast as possible.
 | [pat-coady](https://github.com/pat-coady) | 69154                 | [writeup](https://gist.github.com/pat-coady/bac60888f011199aad72d2f1e6f5a4fa#file-ant-ipynb)        |       | 
 | [joschu](https://github.com/joschu)       | N/A                   | [writeup](https://gist.github.com/joschu/f8c5e6ba94d8bbd8c13ee2fbd6c4a604#file-1-cem-v1-writeup-md) |       | 
 
+### Humanoid-v4
+
+<img align="right" width="200" src="https://user-images.githubusercontent.com/13238473/274487003-a178e55c-fcf8-47fd-b401-6cb7dd49f725.png">
+Make 3D humanoid robot walk forward as fast as possible.
+
+* *Humanoid-v4 is an unsolved environment, which means it does not have a specified reward threshold at which it's considered solved.*
+* *The 3D bipedal robot is designed to simulate a human
+* *The robot model is based on work by Tassa, Erez, and Todorov [Tassa12].*
+
+| User | 100-Episode Average Score | Write-up | Video |
+| --- | --- | --- | --- |
+
 ## PyGame Learning Environment
 
 ### FlappyBird-v0
