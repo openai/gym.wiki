@@ -358,7 +358,7 @@ Make a four-legged creature walk forward as fast as possible.
 Make 3D humanoid robot walk forward as fast as possible.
 
 * *Humanoid-v4 is an unsolved environment, which means it does not have a specified reward threshold at which it's considered solved.*
-* *The 3D bipedal robot is designed to simulate a human
+* *The 3D bipedal robot is designed to simulate a human. Humanoid-v4 defines "solving" as acquiring human like motions.
 * *The robot model is based on work by Tassa, Erez, and Todorov [Tassa12].*
 
 | User | Episodes before solve | 100-Episode Average Score | Write-up   | Video | 
