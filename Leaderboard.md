@@ -366,6 +366,7 @@ Make 3D humanoid robot walk forward as fast as possible.
 | User | Episodes before solve | 100-Episode Average Score | Write-up   | Video | 
 | --- | --- | --- | --- | --- |
 | [timurgepard 🤴](https://github.com/timurgepard)    | 1000 (Symphony🎹 Robot-like)     | 10,000.0 | [writeup](https://github.com/timurgepard/Simphony/tree/main) |  |
+| [timurgepard 🤴](https://github.com/timurgepard)    | 1500 (Symphony🎹 Human-like)     | 8,000.0 (limited by 1000 steps) | [writeup](https://github.com/timurgepard/Simphony/tree/main) |  |
 
 ## PyGame Learning Environment
 
