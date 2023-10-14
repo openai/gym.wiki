@@ -368,6 +368,18 @@ Make 3D humanoid robot walk forward as fast as possible.
 | [timurgepard 🤴](https://github.com/timurgepard)    | 1000 (Symphony🎹 Robot-like)     | 10,000.0 | [writeup](https://github.com/timurgepard/Simphony/tree/main) |  |
 | [timurgepard 🤴](https://github.com/timurgepard)    | 2000 (Symphony🎹 Human-like)     | 12000.0 (limited by 2000 steps) | [writeup](https://github.com/timurgepard/Simphony/tree/main) |  |
 
+### HalfCheetah-v4
+<img align="right" width="200" alt="half_cheetah" src="https://github.com/openai/gym/assets/60650661/461b6400-9851-4f51-8d5d-70042772f0f3">
+Make a 2-dimensional robot walk forward as fast as possible.
+
+* The HalfCheetah is a 2-dimensional robot consisting of 9 body parts and 8 joints connecting them (including two paws).
+* The goal is to apply a torque on the joints to make the cheetah run forward (right) as fast as possible.
+* *This environment is based on the work by P. Wawrzyński*
+
+| User | Episodes before solve | Write-up | Video |
+|-------------------------------------------|-----------------------|-----------------------------------------------------------------------------------------------------|-------|
+| [tareknaser](https://github.com/tareknaser)| N/A|[writeup](https://github.com/tareknaser/GSoC23-mlpack-RL-Report/blob/main/src/half_cheetah/HalfCheetah_Writeup.md)| [video](https://github.com/tareknaser/GSoC23-mlpack-RL-Report/blob/main/src/half_cheetah/half_cheetah.gif) |
+
 ## PyGame Learning Environment
 
 ### FlappyBird-v0
