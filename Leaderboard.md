@@ -252,9 +252,9 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
-| [timurgepard 🤴](https://github.com/timurgepard)    | 70 (Symphony🎹 fast)     | [writeup](https://github.com/timurgepard/symphony_bipedal_walker/tree/main) |  | |
+| [timurgepard 🤴](https://github.com/timurgepard)    | 70 (Symphony🎹 fast)     | [writeup](https://github.com/timurgepard/Simphony/tree/main) |  | |
 | [timurgepard](https://github.com/timurgepard)    | 100 (Monte-Carlo🌊 & Temporal Difference🔥)     | [writeup](https://github.com/timurgepard/uDDPG/tree/main) |  |
-| [timurgepard](https://github.com/timurgepard)    | 370 (Symphony🎹 gradual)     | [writeup](https://github.com/timurgepard/symphony_bipedal_walker/tree/main) | [video](https://youtu.be/YiQyz4st618) | |
+| [timurgepard](https://github.com/timurgepard)    | 370 (Symphony🎹 gradual)     | [writeup](https://github.com/timurgepard/Simphony/tree/main) | [video](https://youtu.be/YiQyz4st618) | |
 | [Nandino Cakar](https://github.com/nandinocakar) | 474 | [writeup](https://github.com/NandinoCakar/BipedalWalker-SAC) |  |
 | [Yoggi Voltbro](https://github.com/yoggi56) | 696 | [write-up](https://github.com/yoggi56/bipedal_walker_research) | [video](https://youtu.be/p78kRgPZoAA) |
 | [ZhiqingXiao](https://github.com/zhiqingxiao) | 0 (use close-form preset policy) | [writeup](https://github.com/ZhiqingXiao/OpenAIGymSolution/blob/master/BipedalWalker-v3/bipedalwalker_v3_close_form.ipynb) |  |
