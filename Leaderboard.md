@@ -254,7 +254,6 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
 | [timurgepard 🤴](https://github.com/timurgepard)    | 50 (Symphony🎹 robot_like)     | [writeup](https://github.com/timurgepard/Simphony/tree/main) | [video](https://youtu.be/j6QcECrFvX8) | |
 | [timurgepard](https://github.com/timurgepard)    | 100 (Monte-Carlo🌊 & Temporal Difference🔥)     | [writeup](https://github.com/timurgepard/uDDPG/tree/main) |  |
-| [timurgepard](https://github.com/timurgepard)    | 390 (Symphony🎹 human_like)     | [writeup](https://github.com/timurgepard/Simphony/tree/main) | [video](https://youtu.be/YiQyz4st618) | |
 | [Nandino Cakar](https://github.com/nandinocakar) | 474 | [writeup](https://github.com/NandinoCakar/BipedalWalker-SAC) |  |
 | [Yoggi Voltbro](https://github.com/yoggi56) | 696 | [write-up](https://github.com/yoggi56/bipedal_walker_research) | [video](https://youtu.be/p78kRgPZoAA) |
 | [ZhiqingXiao](https://github.com/zhiqingxiao) | 0 (use close-form preset policy) | [writeup](https://github.com/ZhiqingXiao/OpenAIGymSolution/blob/master/BipedalWalker-v3/bipedalwalker_v3_close_form.ipynb) |  |
@@ -366,7 +365,7 @@ Make 3D humanoid robot walk forward as fast as possible.
 | User | Episodes before solve | 100-Episode Average Score | Write-up   | Video | 
 | --- | --- | --- | --- | --- |
 | [timurgepard 🤴](https://github.com/timurgepard)    | 1000 (Symphony🎹 Robot-like)     | 10,000.0 | [writeup](https://github.com/timurgepard/Simphony/tree/main) |  |
-| [timurgepard 🤴](https://github.com/timurgepard)    | 2400 (Symphony🎹 Human-like)     | 8500.0 (limited by 2000 steps) | [writeup](https://github.com/timurgepard/Simphony/tree/main) | [video](https://youtu.be/Hwa1XfJS5Nc) |
+
 
 ### HalfCheetah-v4
 <img align="right" width="200" alt="half_cheetah" src="https://github.com/openai/gym/assets/60650661/461b6400-9851-4f51-8d5d-70042772f0f3">
