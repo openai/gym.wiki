@@ -252,7 +252,7 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 
 | User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
 |-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
-| [timurgepard](https://github.com/timurgepard)    | 50 (Symphony🎹 )     | [writeup](https://github.com/timurgepard/Simphony/tree/main) | [video](https://youtu.be/j6QcECrFvX8) | |
+| [timurgepard](https://github.com/timurgepard)    | 70 (Symphony🎹 ver 2.0)     | [writeup](https://github.com/timurgepard/Simphony/tree/main) | [video](https://youtu.be/j6QcECrFvX8) | |
 | [timurgepard](https://github.com/timurgepard)    | 100 (Monte-Carlo🌊 & Temporal Difference🔥)     | [writeup](https://github.com/timurgepard/uDDPG/tree/main) |  |
 | [Nandino Cakar](https://github.com/nandinocakar) | 474 | [writeup](https://github.com/NandinoCakar/BipedalWalker-SAC) |  |
 | [Yoggi Voltbro](https://github.com/yoggi56) | 696 | [write-up](https://github.com/yoggi56/bipedal_walker_research) | [video](https://youtu.be/p78kRgPZoAA) |
