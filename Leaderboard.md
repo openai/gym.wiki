@@ -377,6 +377,7 @@ Make a 2-dimensional robot walk forward as fast as possible.
 
 | User | Episodes before solve | Write-up | Video |
 |-------------------------------------------|-----------------------|-----------------------------------------------------------------------------------------------------|-------|
+| [timurgepard](https://github.com/timurgepard) | 25 (Symphony🎹)  |[writeup](https://github.com/timurgepard/Simphony/tree/main)| [video](https://youtu.be/aAuvCO_LDvA) |
 | [tareknaser](https://github.com/tareknaser)| N/A|[writeup](https://github.com/tareknaser/GSoC23-mlpack-RL-Report/blob/main/src/half_cheetah/HalfCheetah_Writeup.md)| [video](https://github.com/tareknaser/GSoC23-mlpack-RL-Report/blob/main/src/half_cheetah/half_cheetah.gif) |
 
 ## PyGame Learning Environment
