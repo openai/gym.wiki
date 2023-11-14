@@ -348,11 +348,12 @@ Make a four-legged creature walk forward as fast as possible.
 * *Ant-v1 defines "solving" as getting average reward of 6000.0 over 100 consecutive trials.*
 * *This task originally appeared in [Schulman15].*
 
-| User                                      | Episodes before solve | Write-up                                                                                            | Video | 
-|-------------------------------------------|-----------------------|-----------------------------------------------------------------------------------------------------|-------| 
-| [zlw21gxy](https://github.com/zlw21gxy)| 1000|[writeup](https://arxiv.org/pdf/1908.11494.pdf)|      |
-| [pat-coady](https://github.com/pat-coady) | 69154                 | [writeup](https://gist.github.com/pat-coady/bac60888f011199aad72d2f1e6f5a4fa#file-ant-ipynb)        |       | 
-| [joschu](https://github.com/joschu)       | N/A                   | [writeup](https://gist.github.com/joschu/f8c5e6ba94d8bbd8c13ee2fbd6c4a604#file-1-cem-v1-writeup-md) |       | 
+| User | Episode |100-Episode Average Score | Write-up | Video |
+| --- | --- | --- | --- | --- |
+| [timurgepard](https://github.com/timurgepard/Simphony/tree/main)| 700 | 9320.0 (ep steps 2000) (Symphony🎹 ver 2.0)|[writeup](https://github.com/timurgepard/Simphony/tree/main)|[video](https://youtu.be/tA7D6aakUA4)|
+| [zlw21gxy](https://github.com/zlw21gxy)| 1000| N/A |[writeup](https://arxiv.org/pdf/1908.11494.pdf)|      |
+| [pat-coady](https://github.com/pat-coady) | 69154 | N/A | [writeup](https://gist.github.com/pat-coady/bac60888f011199aad72d2f1e6f5a4fa#file-ant-ipynb)        |       | 
+| [joschu](https://github.com/joschu)       | N/A | N/A | [writeup](https://gist.github.com/joschu/f8c5e6ba94d8bbd8c13ee2fbd6c4a604#file-1-cem-v1-writeup-md) |       | 
 
 ### Humanoid-v4
 
