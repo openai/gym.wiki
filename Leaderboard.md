@@ -330,14 +330,15 @@ Make a two-dimensional bipedal robot walk forward as fast as possible.
 * *Walker2d-v1 is an unsolved environment, which means it does not have a specified reward threshold at which it's considered solved.*
 * *The robot model is based on work by Erez, Tassa, and Todorov [Erez11].*
 
-| User | 100-Episode Average Score | Write-up | Video |
-| --- | --- | --- | --- |
-| [zlw21gxy](https://github.com/zlw21gxy)| 7197.15|[writeup](https://arxiv.org/pdf/1908.11494.pdf)|      |
-| [pat-coady](https://github.com/pat-coady/) | 7167.24 | [link](https://gist.github.com/pat-coady/e9aab9b1de85c28f5eff4d55d63db5cf#file-walker2d-ipynb) | [video](https://gym.openai.com/evaluations/eval_ntItD029SsiNvxn0WGJdw/) |
-| [joschu](https://gist.github.com/joschu/) | 5594.75 | [link](https://gist.github.com/joschu/6de0710846dff7230543016fc7639f82#file-2-trpo-scripts-txt) | [video](https://gym.openai.com/evaluations/eval_3KevpXcVQnifFFwGX70xag/) |
-|[Nick Kaparinos](https://github.com/NickKaparinos) |5317.38 ± 15.86 |[Write-up](https://github.com/NickKaparinos/OpenAI-Gym-Projects) |[gif](https://github.com/NickKaparinos/OpenAI-Gym-Projects/blob/master/MuJoCo/Walker2d/results/walker2d.gif) |
-| [songrotek](https://github.com/songrotek) | 1222.12 | [link](https://gist.github.com/songrotek/72a901b4570006f84a98dfa295555e75#file-ddpg) | [video](https://gym.openai.com/evaluations/eval_JYZtl35TryxzjnhJJIWA/) |
-| [BS Haney](https://github.com/Bhaney44) | 1190 | [Write-up](https://github.com/Bhaney44/Walker2d-v2) | [YouTube](https://www.youtube.com/watch?v=3z7H-ivud-U) |
+| User | Episode |100-Episode Average Score | Write-up | Video |
+| --- | --- | --- | --- | --- |
+| [timurgepard](https://github.com/timurgepard/Simphony/tree/main)| 450 | 7670.0 (Symphony🎹 ver 2.0)|[writeup](https://github.com/timurgepard/Simphony/tree/main)|[video](https://youtu.be/KS0Dqa24e_o)|
+| [zlw21gxy](https://github.com/zlw21gxy)| N/A | 7197.15|[writeup](https://arxiv.org/pdf/1908.11494.pdf)|      |
+| [pat-coady](https://github.com/pat-coady/) | N/A | 7167.24 | [link](https://gist.github.com/pat-coady/e9aab9b1de85c28f5eff4d55d63db5cf#file-walker2d-ipynb) | [video](https://gym.openai.com/evaluations/eval_ntItD029SsiNvxn0WGJdw/) |
+| [joschu](https://gist.github.com/joschu/) | N/A | 5594.75 | [link](https://gist.github.com/joschu/6de0710846dff7230543016fc7639f82#file-2-trpo-scripts-txt) | [video](https://gym.openai.com/evaluations/eval_3KevpXcVQnifFFwGX70xag/) |
+|[Nick Kaparinos](https://github.com/NickKaparinos) | N/A |5317.38 ± 15.86 |[Write-up](https://github.com/NickKaparinos/OpenAI-Gym-Projects) |[gif](https://github.com/NickKaparinos/OpenAI-Gym-Projects/blob/master/MuJoCo/Walker2d/results/walker2d.gif) |
+| [songrotek](https://github.com/songrotek) | N/A | 1222.12 | [link](https://gist.github.com/songrotek/72a901b4570006f84a98dfa295555e75#file-ddpg) | [video](https://gym.openai.com/evaluations/eval_JYZtl35TryxzjnhJJIWA/) |
+| [BS Haney](https://github.com/Bhaney44) | N/A | 1190 | [Write-up](https://github.com/Bhaney44/Walker2d-v2) | [YouTube](https://www.youtube.com/watch?v=3z7H-ivud-U) |
 
 ### Ant-v1
 
