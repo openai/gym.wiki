@@ -331,7 +331,7 @@ Make a two-dimensional bipedal robot walk forward as fast as possible.
 
 | User | Episode |100-Episode Average Score | Write-up | Video |
 | --- | --- | --- | --- | --- |
-| [timurgepard](https://github.com/timurgepard/Simphony/tree/main)| 500 | 7920.0 (ep steps 2000) (Symphony🎹 ver 2.0)|[writeup](https://github.com/timurgepard/Simphony/tree/main)|[video](https://youtu.be/KS0Dqa24e_o)|
+| [timurgepard](https://github.com/timurgepard/Simphony/tree/main)| 500 | 7920.0 (ep steps 2000) (Symphony🎹 ver 2.0)|[writeup](https://github.com/timurgepard/Simphony/tree/main)|[video](https://youtu.be/S5L0Kglf9UY)|
 | [timurgepard](https://github.com/timurgepard/Simphony/tree/main)| 450 | 7670.0 (ep steps 2000) (Symphony🎹 ver 2.0)|[writeup](https://github.com/timurgepard/Simphony/tree/main)|[video](https://youtu.be/KS0Dqa24e_o)|
 | [zlw21gxy](https://github.com/zlw21gxy)| N/A | 7197.15|[writeup](https://arxiv.org/pdf/1908.11494.pdf)|      |
 | [pat-coady](https://github.com/pat-coady/) | N/A | 7167.24 | [link](https://gist.github.com/pat-coady/e9aab9b1de85c28f5eff4d55d63db5cf#file-walker2d-ipynb) | [video](https://gym.openai.com/evaluations/eval_ntItD029SsiNvxn0WGJdw/) |
