@@ -366,7 +366,7 @@ Make 3D humanoid robot walk forward as fast as possible.
 
 | User | Episodes before solve | 100-Episode Average Score | Write-up   | Video | 
 | --- | --- | --- | --- | --- |
-| [timurgepard](https://github.com/timurgepard)    | 1500 (Symphony🎹 ver 2.0)     | 12,600.0 | [writeup](https://github.com/timurgepard/Simphony/tree/main) | [video](https://youtu.be/20yuPY0lA-M) |
+| [timurgepard](https://github.com/timurgepard)    | 1500 (ep steps 2000) (Symphony🎹 ver 2.0)     | 12,600.0 | [writeup](https://github.com/timurgepard/Simphony/tree/main) | [video](https://youtu.be/20yuPY0lA-M) |
 
 
 ### HalfCheetah-v4
