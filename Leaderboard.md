@@ -355,6 +355,20 @@ Make a four-legged creature walk forward as fast as possible.
 | [pat-coady](https://github.com/pat-coady) | 69154 | N/A | [writeup](https://gist.github.com/pat-coady/bac60888f011199aad72d2f1e6f5a4fa#file-ant-ipynb)        |       | 
 | [joschu](https://github.com/joschu)       | N/A | N/A | [writeup](https://gist.github.com/joschu/f8c5e6ba94d8bbd8c13ee2fbd6c4a604#file-1-cem-v1-writeup-md) |       | 
 
+### HalfCheetah-v4
+<img align="right" width="200" alt="half_cheetah" src="https://github.com/openai/gym/assets/60650661/461b6400-9851-4f51-8d5d-70042772f0f3">
+Make a 2-dimensional robot walk forward as fast as possible.
+
+* The HalfCheetah is a 2-dimensional robot consisting of 9 body parts and 8 joints connecting them (including two paws).
+* The goal is to apply a torque on the joints to make the cheetah run forward (right) as fast as possible.
+* *This environment is based on the work by P. Wawrzyński*
+
+| User | Episodes before solve | Write-up | Video |
+|-------------------------------------------|-----------------------|-----------------------------------------------------------------------------------------------------|-------|
+| [timurgepard](https://github.com/timurgepard) | 25 (Symphony🎹 ver 2.0)  |[writeup](https://github.com/timurgepard/Simphony/tree/main)| [video](https://youtu.be/aAuvCO_LDvA) |
+| [tareknaser](https://github.com/tareknaser)| N/A|[writeup](https://github.com/tareknaser/GSoC23-mlpack-RL-Report/blob/main/src/half_cheetah/HalfCheetah_Writeup.md)| [video](https://github.com/tareknaser/GSoC23-mlpack-RL-Report/blob/main/src/half_cheetah/half_cheetah.gif) |
+
+
 ### Humanoid-v4
 
 <img align="right" width="200" src="https://user-images.githubusercontent.com/13238473/274489739-bc4c08e4-f5ff-4cb1-83c8-9bc531eab61f.png">
@@ -369,18 +383,6 @@ Make 3D humanoid robot walk forward as fast as possible.
 | [timurgepard](https://github.com/timurgepard)    | 1500  | 12,600.0 (ep steps 2000) (Symphony🎹 ver 2.0) | [writeup](https://github.com/timurgepard/Simphony/tree/main) | [video](https://youtu.be/20yuPY0lA-M) |
 
 
-### HalfCheetah-v4
-<img align="right" width="200" alt="half_cheetah" src="https://github.com/openai/gym/assets/60650661/461b6400-9851-4f51-8d5d-70042772f0f3">
-Make a 2-dimensional robot walk forward as fast as possible.
-
-* The HalfCheetah is a 2-dimensional robot consisting of 9 body parts and 8 joints connecting them (including two paws).
-* The goal is to apply a torque on the joints to make the cheetah run forward (right) as fast as possible.
-* *This environment is based on the work by P. Wawrzyński*
-
-| User | Episodes before solve | Write-up | Video |
-|-------------------------------------------|-----------------------|-----------------------------------------------------------------------------------------------------|-------|
-| [timurgepard](https://github.com/timurgepard) | 25 (Symphony🎹 ver 2.0)  |[writeup](https://github.com/timurgepard/Simphony/tree/main)| [video](https://youtu.be/aAuvCO_LDvA) |
-| [tareknaser](https://github.com/tareknaser)| N/A|[writeup](https://github.com/tareknaser/GSoC23-mlpack-RL-Report/blob/main/src/half_cheetah/HalfCheetah_Writeup.md)| [video](https://github.com/tareknaser/GSoC23-mlpack-RL-Report/blob/main/src/half_cheetah/half_cheetah.gif) |
 
 ## PyGame Learning Environment
 
