@@ -382,7 +382,19 @@ Make 3D humanoid robot walk forward as fast as possible.
 | --- | --- | --- | --- | --- |
 | [timurgepard](https://github.com/timurgepard)    | 1500  | 12,600.0 (ep steps 2000) (Symphony🎹 ver 2.0) | [writeup](https://github.com/timurgepard/Simphony/tree/main) | [video](https://youtu.be/20yuPY0lA-M) |
 
+### HumanoidStandup-v4
 
+<img align="right" width="200" src="https://user-images.githubusercontent.com/13238473/283983923-3c467b84-0034-4dd2-8878-11704f734635.png">
+
+Make the humanoid standup and then keep it standing by applying torques on the various hinges.
+
+* *The environment starts with the humanoid laying on the ground, and then the goal of the environment is to make the humanoid standup and then keep it standing by applying torques on the various hinges.
+* * The 3D bipedal robot is designed to simulate a human. It has a torso (abdomen) with a pair of legs and arms. The legs each consist of two links, and so the arms (representing the knees and elbows respectively). 
+* *This environment is based on the environment introduced by Tassa, Erez and Todorov in [“Synthesis and stabilization of complex behaviors through online trajectory optimization”](https://ieeexplore.ieee.org/document/6386025). 
+
+| User | Episodes before solve | 100-Episode Average Score | Write-up   | Video | 
+| --- | --- | --- | --- | --- |
+| [timurgepard](https://github.com/timurgepard)    | 3000(step 9,000,000, ep steps 300)  | 133000.0 (ep steps 1000) (Symphony🎹 ver 2.0) | [writeup](https://github.com/timurgepard/Simphony/tree/main) |  |
 
 ## PyGame Learning Environment
 
