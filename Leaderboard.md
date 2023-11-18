@@ -394,7 +394,7 @@ Make the humanoid standup and then keep it standing by applying torques on the v
 
 | User | Episodes before solve | 100-Episode Average Score | Write-up   | Video | 
 | --- | --- | --- | --- | --- |
-| [timurgepard](https://github.com/timurgepard)    | 3200 (step 960k, ep steps 300)  | 310000.0 (ep steps 1000) (Symphony🎹 ver 2.0) | [writeup](https://github.com/timurgepard/Simphony/tree/main) |  |
+| [timurgepard](https://github.com/timurgepard)    | 3200 (step 960k, ep steps 300)  | 310000.0 (ep steps 1000) (Symphony🎹 ver 2.0) | [writeup](https://github.com/timurgepard/Simphony/tree/main) | [video](https://youtu.be/GrOEHvgwMAs) |
 
 ## PyGame Learning Environment
 
