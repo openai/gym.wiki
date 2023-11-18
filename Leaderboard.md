@@ -374,9 +374,9 @@ Make a 2-dimensional robot walk forward as fast as possible.
 <img align="right" width="200" src="https://user-images.githubusercontent.com/13238473/274489739-bc4c08e4-f5ff-4cb1-83c8-9bc531eab61f.png">
 Make 3D humanoid robot walk forward as fast as possible.
 
-* *Humanoid-v4 is an unsolved environment, which means it does not have a specified reward threshold at which it's considered solved.
-* *The 3D bipedal robot is designed to simulate a human. Humanoid-v4 defines "solving" as acquiring human like motions.
-* *The robot model is based on work by Tassa, Erez, and Todorov [Tassa12].*
+* Humanoid-v4 is an unsolved environment, which means it does not have a specified reward threshold at which it's considered solved.
+* The 3D bipedal robot is designed to simulate a human. Humanoid-v4 defines "solving" as acquiring human like motions.
+* The robot model is based on work by Tassa, Erez, and Todorov [Tassa12].*
 
 | User | Episodes before solve | 100-Episode Average Score | Write-up   | Video | 
 | --- | --- | --- | --- | --- |
@@ -388,9 +388,9 @@ Make 3D humanoid robot walk forward as fast as possible.
 
 Make the humanoid standup and then keep it standing by applying torques on the various hinges.
 
-* *The environment starts with the humanoid laying on the ground, and then the goal of the environment is to make the humanoid standup and then keep it standing by applying torques on the various hinges.
-* * The 3D bipedal robot is designed to simulate a human. It has a torso (abdomen) with a pair of legs and arms. The legs each consist of two links, and so the arms (representing the knees and elbows respectively). 
-* *This environment is based on the environment introduced by Tassa, Erez and Todorov in [“Synthesis and stabilization of complex behaviors through online trajectory optimization”](https://ieeexplore.ieee.org/document/6386025). 
+* The environment starts with the humanoid laying on the ground, and then the goal of the environment is to make the humanoid standup and then keep it standing by applying torques on the various hinges.
+* The 3D bipedal robot is designed to simulate a human. It has a torso (abdomen) with a pair of legs and arms. The legs each consist of two links, and so the arms (representing the knees and elbows respectively). 
+* This environment is based on the environment introduced by Tassa, Erez and Todorov in [“Synthesis and stabilization of complex behaviors through online trajectory optimization”](https://ieeexplore.ieee.org/document/6386025). 
 
 | User | Episodes before solve | 100-Episode Average Score | Write-up   | Video | 
 | --- | --- | --- | --- | --- |
