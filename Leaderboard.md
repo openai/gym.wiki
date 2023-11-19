@@ -267,7 +267,7 @@ Hardcore version with ladders, stumps, pitfalls. Time limit is increased due to 
 
 | User  | Version | Episodes before solve | 100-Episode Average Score | Write-up  | Video | 
 |---|---|---|---|---|---|
-| [Yoggi Voltbro](https://github.com/yoggi56/bipedal_walker_research) | 3.0   7280 | 302.92 ± 10.82 |[write-up](https://github.com/yoggi56) | [video](https://youtu.be/h9M4VnhJPTs) |
+| [Yoggi Voltbro](https://github.com/yoggi56/bipedal_walker_research) | 3.0 | 7280 | 302.92 ± 10.82 |[write-up](https://github.com/yoggi56) | [video](https://youtu.be/h9M4VnhJPTs) |
 |[Nick Kaparinos](https://github.com/NickKaparinos) | 3.0  |15500|305.40 ± 21.35|[Write-up](https://github.com/NickKaparinos/OpenAI-Gym-Projects) |[gif](https://github.com/NickKaparinos/OpenAI-Gym-Projects/blob/master/Box2D/BipedalWalkerHardcore/results/hardcore.gif) |
 | [liu](https://github.com/createamind/DRL) | 2.0 |  N/A   | 319 (average of 10000 trials) | [writeup](https://github.com/createamind/DRL/blob/master/spinup/envs/BipedalWalkerHardcore) |   | 
 | [DollarAkshay](https://github.com/DollarAkshay) | 2.0 |  N/A | N/A | [writeup](https://gist.github.com/DollarAkshay/0453d8ef144b2dd35056180229ec42f4#file-openai_bipedalwalkerhardcore_v2-py) |   | 
