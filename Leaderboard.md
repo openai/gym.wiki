@@ -236,6 +236,7 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 | User | Episodes before solve | Write-up  | Video | 
 |---|---|---|---| 
 | [timurgepard](https://github.com/timurgepard)| 70 (Symphony🎹 ver 2.0)  | [writeup](https://github.com/timurgepard/Simphony/tree/main) | [video](https://youtu.be/j6QcECrFvX8) |
+| [timurgepard](https://github.com/timurgepard)| 100 (Monte-Carlo🌊 & Temporal Difference🔥)| [writeup](https://github.com/timurgepard/uDDPG/tree/main) |  |
 | [Lauren](https://github.com/Lauren-Stumpf)    | 110            | [writeup](https://github.com/Lauren-Stumpf/Reinforcement_Learning_Coursework) | [Video](https://github.com/Lauren-Stumpf/Reinforcement_Learning_Coursework/blob/main/bipedal_walker_score%3D330.gif) |
 | [Mathias Åsberg 😎](https://github.com/nextgrid/deep-learning-labs-openAI)    | 164            | [writeup](https://github.com/nextgrid/deep-learning-labs-openAI/tree/main/BipedalWalker-v3) | [Video](https://youtu.be/7PJFJWpD-sM) |
 | [liu](https://github.com/createamind/DRL)    | 200 (AverageEpRet:338)           | [writeup](https://github.com/createamind/DRL/blob/master/spinup/envs/BipedalWalkerHardcore) |  |
