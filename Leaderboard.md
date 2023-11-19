@@ -217,13 +217,14 @@ Landing pad is always at coordinates (0,0). Coordinates are the first two number
 | [Mathias Åsberg 🔥](https://github.com/nextgrid/deep-learning-labs-openAI)        | 178                    | [writeup](https://github.com/nextgrid/deep-learning-labs-openAI/blob/main/lunarlandercontinues)  | [Video](https://www.youtube.com/watch?v=yhj-t5V9TkY)  |
 |[Nick Kaparinos](https://github.com/NickKaparinos) |300|[Write-up](https://github.com/NickKaparinos/OpenAI-Gym-Projects) |[gif](https://github.com/NickKaparinos/OpenAI-Gym-Projects/blob/master/Box2D/LunarLanderContinuous/results/gif.gif) |
 | [shnippi](https://github.com/shnippi)        | 422                    | [writeup](https://github.com/shnippi/GYM)  |       | 
+| [Nandino Cakar](https://github.com/nandinocakar) | 474 | [writeup](https://github.com/NandinoCakar/BipedalWalker-SAC) |  |
 | [Felix Nica](https://github.com/FelixNica)    | 556                  | [Write-up](https://github.com/FelixNica/OpenAI_LunarLanderContinuous_TD3) | [YouTube](https://www.youtube.com/watch?v=u2_a69Mgask) |
 | [Nikhil Barhate](https://github.com/nikhilbarhate99)    | 1500                  | [Write-up](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2) | [GIF](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2/blob/master/gif/GIF-TWO.gif) |
 |[Jootten](https://github.com/jootten) | 2472 | [Write-up](https://github.com/jootten/A2C_Lunar_Lander) | [YouTube](https://youtu.be/ok_LtkVtMFo) |
 | [Tom](https://github.com/TomeASilva)    | 5000               | [Write-up](https://github.com/TomeASilva/A3C-algorithm-implementation-for-continous-and-multidimensional-actions) | [YouTube](https://www.youtube.com/watch?v=YH27CMsuSN4&feature=youtu.be) |
 | [Sigve Rokenes](https://github.com/evgiz)    | 5300                  | [Write-up](http://evgiz.net/article/2019/02/10/) | [GIF](http://evgiz.net/article/2019/02/10/img/lunarlander.gif) |
 
-### BipedalWalker-v2
+### BipedalWalker-v2 and BipedalWalker-v3
 
 <img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31702845-786ae5a2-b38e-11e7-8a8c-0952bf6490c0.PNG">
 Reward is given for moving forward, total 300+ points up to the far end. If the robot falls, it gets -100. Applying motor torque costs a small amount of points, more optimal agent will get better score. State consists of hull angle speed, angular velocity, horizontal speed, vertical speed, position of joints and joints angular speed, legs contact with ground, and 10 lidar rangefinder measurements. There's no coordinates in the state vector.
@@ -232,13 +233,19 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 * *BipedalWalker-v2 defines "solving" as getting average reward of 300 over 100 consecutive trials.*
 * *by @olegklimov*
 
-| User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
-|-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
+| User | Episodes before solve | Write-up  | Video | 
+|---|---|---|---| 
+| [timurgepard](https://github.com/timurgepard)| 70 (Symphony🎹 ver 2.0)  | [writeup](https://github.com/timurgepard/Simphony/tree/main) | [video](https://youtu.be/j6QcECrFvX8) |
+| [timurgepard](https://github.com/timurgepard)| 100 (Monte-Carlo🌊 & Temporal Difference🔥)| [writeup](https://github.com/timurgepard/uDDPG/tree/main) | 
+ |
 | [Lauren](https://github.com/Lauren-Stumpf)    | 110            | [writeup](https://github.com/Lauren-Stumpf/Reinforcement_Learning_Coursework) | [Video](https://github.com/Lauren-Stumpf/Reinforcement_Learning_Coursework/blob/main/bipedal_walker_score%3D330.gif) |
 | [Mathias Åsberg 😎](https://github.com/nextgrid/deep-learning-labs-openAI)    | 164            | [writeup](https://github.com/nextgrid/deep-learning-labs-openAI/tree/main/BipedalWalker-v3) | [Video](https://youtu.be/7PJFJWpD-sM) |
 | [liu](https://github.com/createamind/DRL)    | 200 (AverageEpRet:338)           | [writeup](https://github.com/createamind/DRL/blob/master/spinup/envs/BipedalWalkerHardcore) |  |
+| [Yoggi Voltbro](https://github.com/yoggi56) | 696 | [write-up](https://github.com/yoggi56/bipedal_walker_research) | [video](https://youtu.be/p78kRgPZoAA) |
 | [Nikhil Barhate](https://github.com/nikhilbarhate99)    | 800           | [writeup](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2) | [gif](https://github.com/nikhilbarhate99/TD3-PyTorch-BipedalWalker-v2/blob/master/gif/GIF-ONE.gif) |
+|[Nick Kaparinos](https://github.com/NickKaparinos) |800|[Write-up](https://github.com/NickKaparinos/OpenAI-Gym-Projects) |[gif](https://github.com/NickKaparinos/OpenAI-Gym-Projects/blob/master/Box2D/BipedalWalker/results/gif2.gif) |
 | [Vinit & Abhimanyu](https://github.com/vinits5/augmented-random-search.git)    | 910           | [writeup](https://github.com/vinits5/augmented-random-search) | [Video](https://www.youtube.com/watch?v=oZ55u_Vveao&feature=youtu.be) |
+| [shnippi](https://github.com/shnippi) | 925 | [writeup](https://github.com/shnippi/GYM) |  |
 | [M](https://github.com/Mindgames)    | 960           | [writeup](https://github.com/Mindgames/BipedalWalker-V2/blob/master/README.md) | [Video](https://www.youtube.com/watch?v=oJHE2c7ZU40&feature=youtu.be) |
 |[mayurmadnani](https://github.com/mayurmadnani)|1000|[Write-up](https://github.com/mayurmadnani/BipedalWalker/) | [Youtube](https://www.youtube.com/watch?v=jFnHAG23TDs)|
 | [Rafael1s](https://github.com/Rafael1s/Deep-Reinforcement-Learning-Udacity)|1795|[Write-up](https://github.com/Rafael1s/Deep-Reinforcement-Learning-Udacity/tree/master/BipedalWalker-TwinDelayed-DDPG%20(TD3))|[Youtube](https://youtu.be/g01mIFbxVns)
@@ -247,20 +254,7 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 | [alirezamika](https://github.com/alirezamika)         | N/A                   | [writeup](https://gist.github.com/alirezamika/c7144e4961708ef3481e0b5c34c38600#file-bipedal-es-gist)   |       | 
 | [404akhan](https://github.com/404akhan)               | N/A                   | [writeup](https://gist.github.com/404akhan/44f39c9a13f28d59d0000ab8bdb22e21#file-bipedal-py)           |       | 
 | [Udacity DRLND Team](https://www.udacity.com/course/deep-reinforcement-learning-nanodegree--nd893) | N/A | [writeup](https://github.com/udacity/deep-reinforcement-learning/blob/master/ddpg-bipedal/DDPG.ipynb)| [gif](https://user-images.githubusercontent.com/10624937/42135608-be87357e-7d12-11e8-8eca-e6d5fabdba6b.gif) |
-
-
-### BipedalWalker-v3
-
-| User                                                  | Episodes before solve | Write-up                                                                                               | Video | 
-|-------------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------|-------| 
-| [timurgepard](https://github.com/timurgepard)    | 70 (Symphony🎹 ver 2.0)     | [writeup](https://github.com/timurgepard/Simphony/tree/main) | [video](https://youtu.be/j6QcECrFvX8) | |
-| [timurgepard](https://github.com/timurgepard)    | 100 (Monte-Carlo🌊 & Temporal Difference🔥)     | [writeup](https://github.com/timurgepard/uDDPG/tree/main) |  |
-| [Nandino Cakar](https://github.com/nandinocakar) | 474 | [writeup](https://github.com/NandinoCakar/BipedalWalker-SAC) |  |
-| [Yoggi Voltbro](https://github.com/yoggi56) | 696 | [write-up](https://github.com/yoggi56/bipedal_walker_research) | [video](https://youtu.be/p78kRgPZoAA) |
 | [ZhiqingXiao](https://github.com/zhiqingxiao) | 0 (use close-form preset policy) | [writeup](https://github.com/ZhiqingXiao/OpenAIGymSolution/blob/master/BipedalWalker-v3/bipedalwalker_v3_close_form.ipynb) |  |
-|[Nick Kaparinos](https://github.com/NickKaparinos) |800|[Write-up](https://github.com/NickKaparinos/OpenAI-Gym-Projects) |[gif](https://github.com/NickKaparinos/OpenAI-Gym-Projects/blob/master/Box2D/BipedalWalker/results/gif2.gif) |
-| [shnippi](https://github.com/shnippi) | 925 | [writeup](https://github.com/shnippi/GYM) |  |
-
 
 
 ### BipedalWalkerHardcore-v2
