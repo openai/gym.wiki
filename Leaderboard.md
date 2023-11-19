@@ -257,7 +257,7 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 
 
 
-### BipedalWalkerHardcore-v2
+### BipedalWalkerHardcore-v2 and BipedalWalkerHardcore-v3
 
 
 <img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31704513-996d6a56-b396-11e7-8a05-5bd45b35d352.PNG">
@@ -265,21 +265,18 @@ Hardcore version with ladders, stumps, pitfalls. Time limit is increased due to 
 
 * *BipedalWalkerHardcore-v2 defines "solving" as getting average reward of 300 over 100 consecutive trials.*
 
-| User                                            | Episodes before solve | 100-Episode Average Score | Write-up                                                                                                                 | Video | 
-|-------------------------------------------------|-----------------------|---------------------------|--------------------------------------------------------------------------------------------------------------------------|-------| 
-| [liu](https://github.com/createamind/DRL) | N/A                   | 319 (average of 10000 trials)                   | [writeup](https://github.com/createamind/DRL/blob/master/spinup/envs/BipedalWalkerHardcore) |       | 
-| [DollarAkshay](https://github.com/DollarAkshay) | N/A                   | N/A                   | [writeup](https://gist.github.com/DollarAkshay/0453d8ef144b2dd35056180229ec42f4#file-openai_bipedalwalkerhardcore_v2-py) |       | 
-| [ryogrid](https://github.com/ryogrid)           | N/A                   | N/A                   | [writeup](https://gist.github.com/ryogrid/f344aa0909c5eda5ecbf95d3ccbd99f7#file-ai_gym_dqn-py)                           |       | 
-| [dgriff777](https://github.com/dgriff777) | N/A | 300 | [writeup](https://github.com/dgriff777/a3c_continuous/blob/master/README.md) | [video](https://github.com/dgriff777/a3c_continuous/blob/master/README.md) |
-| [lerrytang](https://github.com/lerrytang/) and [hardmaru](https://github.com/hardmaru) | N/A | 300 | [writeup](https://cloud.google.com/blog/products/ai-machine-learning/how-to-run-evolution-strategies-on-google-kubernetes-engine) | [video](http://blog.otoro.net/2017/11/12/evolving-stable-strategies/) |
-| [hardmaru](https://github.com/hardmaru) | N/A | 313 ± 53 | [writeup](https://github.com/hardmaru/estool) | [video](https://github.com/hardmaru/estool) |
+| User  | Version | Episodes before solve | 100-Episode Average Score | Write-up  | Video | 
+|---|---|---|---|---|---|
+| [Yoggi Voltbro](https://github.com/yoggi56/bipedal_walker_research) | 3.0   7280 | 302.92 ± 10.82 |[write-up](https://github.com/yoggi56) | [video](https://youtu.be/h9M4VnhJPTs) |
+|[Nick Kaparinos](https://github.com/NickKaparinos) | 3.0  |15500|305.40 ± 21.35|[Write-up](https://github.com/NickKaparinos/OpenAI-Gym-Projects) |[gif](https://github.com/NickKaparinos/OpenAI-Gym-Projects/blob/master/Box2D/BipedalWalkerHardcore/results/hardcore.gif) |
+| [liu](https://github.com/createamind/DRL) | 2.0 |  N/A   | 319 (average of 10000 trials) | [writeup](https://github.com/createamind/DRL/blob/master/spinup/envs/BipedalWalkerHardcore) |   | 
+| [DollarAkshay](https://github.com/DollarAkshay) | 2.0 |  N/A | N/A | [writeup](https://gist.github.com/DollarAkshay/0453d8ef144b2dd35056180229ec42f4#file-openai_bipedalwalkerhardcore_v2-py) |   | 
+| [ryogrid](https://github.com/ryogrid)  | 2.0 |  N/A  | N/A  | [writeup](https://gist.github.com/ryogrid/f344aa0909c5eda5ecbf95d3ccbd99f7#file-ai_gym_dqn-py)                           |       | 
+| [dgriff777](https://github.com/dgriff777) | 2.0 | N/A | 300 | [writeup](https://github.com/dgriff777/a3c_continuous/blob/master/README.md) | [video](https://github.com/dgriff777/a3c_continuous/blob/master/README.md) |
+| [lerrytang](https://github.com/lerrytang/) and [hardmaru](https://github.com/hardmaru) | 2.0 | N/A | 300 | [writeup](https://cloud.google.com/blog/products/ai-machine-learning/how-to-run-evolution-strategies-on-google-kubernetes-engine) | [video](http://blog.otoro.net/2017/11/12/evolving-stable-strategies/) |
+| [hardmaru](https://github.com/hardmaru) | 2.0 | N/A | 313 ± 53 | [writeup](https://github.com/hardmaru/estool) | [video](https://github.com/hardmaru/estool) |
+|[Alister Maguire](https://github.com/aowen87)| 3.0 |N/A|313|[Write-up](https://github.com/aowen87/ppo_and_friends) |[gif](https://github.com/aowen87/ppo_and_friends/blob/main/gifs/BipedalWalkerHardcore.gif) |
 
-### BipedalWalkerHardcore-v3
-| User                                            | Episodes before solve | 100-Episode Average Score | Write-up                                                                                                                 | Video | 
-|-------------------------------------------------|-----------------------|---------------------------|--------------------------------------------------------------------------------------------------------------------------|-------| 
-| [Yoggi Voltbro](https://github.com/yoggi56/bipedal_walker_research) | 7280 | 302.92 ± 10.82 |[write-up](https://github.com/yoggi56) | [video](https://youtu.be/h9M4VnhJPTs) |
-|[Nick Kaparinos](https://github.com/NickKaparinos) |15500|305.40 ± 21.35|[Write-up](https://github.com/NickKaparinos/OpenAI-Gym-Projects) |[gif](https://github.com/NickKaparinos/OpenAI-Gym-Projects/blob/master/Box2D/BipedalWalkerHardcore/results/hardcore.gif) |
-|[Alister Maguire](https://github.com/aowen87)|N/A|313|[Write-up](https://github.com/aowen87/ppo_and_friends) |[gif](https://github.com/aowen87/ppo_and_friends/blob/main/gifs/BipedalWalkerHardcore.gif) |
 
 ### CarRacing-v0
 
