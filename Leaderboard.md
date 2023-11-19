@@ -249,11 +249,12 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 |[mayurmadnani](https://github.com/mayurmadnani)|1000|[Write-up](https://github.com/mayurmadnani/BipedalWalker/) | [Youtube](https://www.youtube.com/watch?v=jFnHAG23TDs)|
 | [Rafael1s](https://github.com/Rafael1s/Deep-Reinforcement-Learning-Udacity)|1795|[Write-up](https://github.com/Rafael1s/Deep-Reinforcement-Learning-Udacity/tree/master/BipedalWalker-TwinDelayed-DDPG%20(TD3))|[Youtube](https://youtu.be/g01mIFbxVns)
 | [chitianqilin](https://github.com/chitianqilin)|47956                  | [writeup](https://github.com/InsectRobotics/DynamicSynapseSimplifiedPublic/tree/master)         | [Youtube](https://youtu.be/B7mLVY1NKgI)|
+| [ZhiqingXiao](https://github.com/zhiqingxiao) | 0 (use close-form preset policy) | [writeup](https://github.com/ZhiqingXiao/OpenAIGymSolution/blob/master/BipedalWalker-v3/bipedalwalker_v3_close_form.ipynb) |  |
 | [koltafrickenfer](https://github.com/koltafrickenfer) | N/A                   | [writeup](https://gist.github.com/koltafrickenfer/7465e70d0f0f34581eda42d8342318d0#file-gistfile1-txt) | [youtube](https://www.youtube.com/watch?v=kq5GK4zndHw)      | 
 | [alirezamika](https://github.com/alirezamika)         | N/A                   | [writeup](https://gist.github.com/alirezamika/c7144e4961708ef3481e0b5c34c38600#file-bipedal-es-gist)   |       | 
 | [404akhan](https://github.com/404akhan)               | N/A                   | [writeup](https://gist.github.com/404akhan/44f39c9a13f28d59d0000ab8bdb22e21#file-bipedal-py)           |       | 
 | [Udacity DRLND Team](https://www.udacity.com/course/deep-reinforcement-learning-nanodegree--nd893) | N/A | [writeup](https://github.com/udacity/deep-reinforcement-learning/blob/master/ddpg-bipedal/DDPG.ipynb)| [gif](https://user-images.githubusercontent.com/10624937/42135608-be87357e-7d12-11e8-8eca-e6d5fabdba6b.gif) |
-| [ZhiqingXiao](https://github.com/zhiqingxiao) | 0 (use close-form preset policy) | [writeup](https://github.com/ZhiqingXiao/OpenAIGymSolution/blob/master/BipedalWalker-v3/bipedalwalker_v3_close_form.ipynb) |  |
+
 
 
 ### BipedalWalkerHardcore-v2
