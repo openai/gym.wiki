@@ -98,12 +98,13 @@ Here, this is the continuous version.
 * *MountainCarContinuous-v0 defines "solving" as getting average reward of 90.0 over 100 consecutive trials.*
 * *This problem was first described by Andrew Moore in his PhD thesis [Moore90].*
 
-| User                                    | Episodes before solve | Write-up                                                                                        | Video | 
-|-----------------------------------------|-----------------------|-------------------------------------------------------------------------------------------------|-------| 
+| User | Episodes before solve | Write-up | Video | 
+|---|---|---|---| 
 | [Zhiqing Xiao](https://github.com/zhiqingxiao) | 0 (use close-form preset policy) | [writeup](https://github.com/ZhiqingXiao/OpenAIGymSolution/tree/master/MountainCarContinuous-v0) |
-| [Ashioto](https://github.com/Ashioto)   | 1                     | [writeup](https://gist.github.com/Ashioto/10ec680395db48ddac1ad848f5f7382c#file-actorcritic-py) |       | 
-| [Mathias Åsberg 🤖](https://github.com/nextgrid/deep-learning-labs-openAI)   | 9                     | [writeup](https://github.com/nextgrid/deep-learning-labs-openAI/tree/main/MountainCarContinuous-v0) | [Video](https://github.com/nextgrid/deep-learning-labs-openAI/tree/main/MountainCarContinuous-v0)      | 
-| [Keavnn](https://github.com/StepNeverStop)   | 11                     | [writeup](https://github.com/StepNeverStop/RLs/tree/archived_gym_leaderboard/gym_Leaderboard/MountainCarContinuous-v0) |       | 
+| [Ashioto](https://github.com/Ashioto)   | 1  | [writeup](https://gist.github.com/Ashioto/10ec680395db48ddac1ad848f5f7382c#file-actorcritic-py) |     | 
+| [timurgepard](https://github.com/timurgepard)   | 5 (Symphony🎹 ver 2.0) | [writeup](https://github.com/timurgepard/Simphony)  | [video](https://youtu.be/vLXf3-zSaPY)      
+| [Mathias Åsberg 🤖](https://github.com/nextgrid/deep-learning-labs-openAI)   | 9 | [writeup](https://github.com/nextgrid/deep-learning-labs-openAI/tree/main/MountainCarContinuous-v0) | [Video](https://github.com/nextgrid/deep-learning-labs-openAI/tree/main/MountainCarContinuous-v0)      | 
+| [Keavnn](https://github.com/StepNeverStop)   | 11  | [writeup](https://github.com/StepNeverStop/RLs/tree/archived_gym_leaderboard/gym_Leaderboard/MountainCarContinuous-v0) |       | 
 | [camigord](https://github.com/camigord) | 18                    | [writeup](https://gist.github.com/camigord/48d193a61c624a20071465bcf3504565#file-readme-md)     |       | 
 | [Tobias Steidle](https://github.com/tobiassteidle) | 32                    | [writeup](https://github.com/tobiassteidle/Reinforcement-Learning/tree/master/OpenAI/MountainCarContinuous-v0) | [video](https://www.youtube.com/watch?v=RGKRfxfEFEA)|
 | [lirnli](https://github.com/lirnli)     | 33                    | [writeup](https://gist.github.com/lirnli/d46639c867e1a4620fa3002326bd2f1f#file-ddpg-md)         |       | 
