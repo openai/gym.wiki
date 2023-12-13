@@ -269,6 +269,7 @@ Hardcore version with ladders, stumps, pitfalls. Time limit is increased due to 
 
 | User  | Version | Episodes before solve | 100-Episode Average Score | Write-up  | Video | 
 |---|---|---|---|---|---|
+| [honghaow](https://github.com/honghaow) | 3.0 | 3593 | 312.10 |[write-up](https://github.com/honghaow/FORK/blob/master/BipedalWalkerHardcore/) | [video](https://www.youtube.com/watch?v=pzzP8fA5Ipg) |
 | [Yoggi Voltbro](https://github.com/yoggi56/bipedal_walker_research) | 3.0 | 7280 | 302.92 ± 10.82 |[write-up](https://github.com/yoggi56) | [video](https://youtu.be/h9M4VnhJPTs) |
 |[Nick Kaparinos](https://github.com/NickKaparinos) | 3.0  |15500|305.40 ± 21.35|[Write-up](https://github.com/NickKaparinos/OpenAI-Gym-Projects) |[gif](https://github.com/NickKaparinos/OpenAI-Gym-Projects/blob/master/Box2D/BipedalWalkerHardcore/results/hardcore.gif) |
 | [liu](https://github.com/createamind/DRL) | 2.0 |  N/A   | 319 (average of 10000 trials) | [writeup](https://github.com/createamind/DRL/blob/master/spinup/envs/BipedalWalkerHardcore) |   | 
