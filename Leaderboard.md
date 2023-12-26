@@ -394,7 +394,7 @@ Make the humanoid standup and then keep it standing by applying torques on the v
 
 ### Pusher-v4
 
-<img align="right" width="200" src="![image](https://github.com/openai/gym/assets/13238473/caa2da43-beae-4153-a840-25acba03718c)">
+<img align="right" width="200" src="https://private-user-images.githubusercontent.com/13238473/292930655-c55645af-55ce-464b-9c29-3d3f8f2db860.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTEiLCJleHAiOjE3MDM2MzQ1MzQsIm5iZiI6MTcwMzYzNDIzNCwicGF0aCI6Ii8xMzIzODQ3My8yOTI5MzA2NTUtYzU1NjQ1YWYtNTVjZS00NjRiLTljMjktM2QzZjhmMmRiODYwLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFJV05KWUFYNENTVkVINTNBJTJGMjAyMzEyMjYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjMxMjI2VDIzNDM1NFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTk4MTZmNDVhNmYwNGJkMGM5MDYzMmQyZGMxYTEyMjQ3ZjhhYWQxZjEwZTllNDg4NzhhMmU0ZDRhNjc5YWYxNTImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.KYJBcuaiFLLE0NjbQzhP7KMYLGjzrdwbVgUMmMUxzUo">
 
 “Pusher” is a multi-jointed robot arm which is very similar to that of a human. The goal is to move a target cylinder (called object) to a goal position using the robot’s end effector (called fingertip). The robot consists of shoulder, elbow, forearm, and wrist joints.
 
