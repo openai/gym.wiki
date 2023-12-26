@@ -391,6 +391,17 @@ Make the humanoid standup and then keep it standing by applying torques on the v
 | --- | --- | --- | --- | --- |
 | [timurgepard](https://github.com/timurgepard)    | 3200 (step 960k, ep steps 300)  | ~320000.0 (Symphony🎹 ver 2.0) | [writeup](https://github.com/timurgepard/Simphony/tree/main) | [video](https://youtu.be/GrOEHvgwMAs) |
 
+
+### Pusher-v4
+
+<img align="right" width="200" src="![image](https://github.com/openai/gym/assets/13238473/caa2da43-beae-4153-a840-25acba03718c)">
+
+“Pusher” is a multi-jointed robot arm which is very similar to that of a human. The goal is to move a target cylinder (called object) to a goal position using the robot’s end effector (called fingertip). The robot consists of shoulder, elbow, forearm, and wrist joints.
+
+| User | Episodes before solve | 100-Episode Average Score | Write-up   | Video | 
+| --- | --- | --- | --- | --- |
+| [timurgepard](https://github.com/timurgepard)    | 350  | -45.0 (Symphony🎹 ver 2.0) | [writeup](https://github.com/timurgepard/Simphony/tree/main) | [video](https://youtu.be/QTG2-n-pWEI) |
+
 ## PyGame Learning Environment
 
 ### FlappyBird-v0
