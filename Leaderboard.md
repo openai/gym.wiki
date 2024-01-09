@@ -236,6 +236,7 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 
 | User | Version |Episodes before solve | Write-up  | Video | 
 |---|---|---|---|---| 
+|[Benjamin](https://github.com/Belon18) & [Thor](https://github.com/ThorKampOpstrup)| 3.0 | 57 (TRPO with OU action noise) |[writeup](https://github.com/ThorKampOpstrup/Project-in-Artificial-Intelligence-gym-challenge-) |  | 
 | [timurgepard](https://github.com/timurgepard)| 3.0 | 70 (Symphony🎹 ver 2.0)  | [writeup](https://github.com/timurgepard/Simphony/tree/main) | [video](https://youtu.be/j6QcECrFvX8) |
 | [timurgepard](https://github.com/timurgepard)| 3.0 | 100 (Monte-Carlo🌊 & Temporal Difference🔥)| [writeup](https://github.com/timurgepard/uDDPG/tree/main) |  |
 | [Lauren](https://github.com/Lauren-Stumpf)    | 2.0 | 110            | [writeup](https://github.com/Lauren-Stumpf/Reinforcement_Learning_Coursework) | [Video](https://github.com/Lauren-Stumpf/Reinforcement_Learning_Coursework/blob/main/bipedal_walker_score%3D330.gif) |
