@@ -405,7 +405,7 @@ Make the humanoid standup and then keep it standing by applying torques on the v
 
 ### Swimmer-v4
 
-<img align="right" width="200" src="https://gymnasium.farama.org/_images/swimmer.gif">
+<img align="right" width="200" src="https://private-user-images.githubusercontent.com/13238473/300699205-701d9213-ac2d-449b-8d5b-746e26743c63.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MDY1OTU3ODAsIm5iZiI6MTcwNjU5NTQ4MCwicGF0aCI6Ii8xMzIzODQ3My8zMDA2OTkyMDUtNzAxZDkyMTMtYWMyZC00NDliLThkNWItNzQ2ZTI2NzQzYzYzLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDAxMzAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwMTMwVDA2MTgwMFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWVjNzNkNzJiYWRmOWU4ODYzNjU2MDAzZGM5ZjE5ODM4YjNiYmFmMTVjMGUyZmU4ZGJhMzdhNzhjNDFkNmFlYmImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.0_iGVJ6_8lIsaz1nYQd45gAFJgWsQ-0Mo7KS4cjbAxk">
 
 The swimmer consist of three  segments ('links') and two articulation joints (’rotors’) - one rotor joint connecting exactly two links to form a linear chain. The swimmer is suspended in a two dimensional pool, and the goal is to move as fast as possible towards the right by applying torque on the rotors and using the fluids friction.
 
