@@ -411,7 +411,7 @@ The swimmer consist of three  segments ('links') and two articulation joints (�
 
 | User | Episodes before solve | 100-Episode Average Score | Write-up   | Video | 
 | --- | --- | --- | --- | --- |
-| [timurgepard](https://github.com/timurgepard)    | 100  | 205.0 (Symphony🎹 ver 2.0) | [writeup](https://github.com/timurgepard/Simphony/tree/main) | [video](https://youtu.be/QTG2-n-pWEI) |
+| [timurgepard](https://github.com/timurgepard)    | 100  | 205.0 (Symphony🎹 ver 2.0) | [writeup](https://github.com/timurgepard/Simphony/tree/main) |  |
 
 ## PyGame Learning Environment
 
