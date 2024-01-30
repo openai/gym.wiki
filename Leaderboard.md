@@ -403,6 +403,16 @@ Make the humanoid standup and then keep it standing by applying torques on the v
 | --- | --- | --- | --- | --- |
 | [timurgepard](https://github.com/timurgepard)    | 350  | -45.0 (Symphony🎹 ver 2.0) | [writeup](https://github.com/timurgepard/Simphony/tree/main) | [video](https://youtu.be/QTG2-n-pWEI) |
 
+### Swimmer-v4
+
+<img align="right" width="200" src="https://gymnasium.farama.org/_images/swimmer.gif">
+
+The swimmer consist of three  segments ('links') and two articulation joints (’rotors’) - one rotor joint connecting exactly two links to form a linear chain. The swimmer is suspended in a two dimensional pool, and the goal is to move as fast as possible towards the right by applying torque on the rotors and using the fluids friction.
+
+| User | Episodes before solve | 100-Episode Average Score | Write-up   | Video | 
+| --- | --- | --- | --- | --- |
+| [timurgepard](https://github.com/timurgepard)    | 100  | 205.0 (Symphony🎹 ver 2.0) | [writeup](https://github.com/timurgepard/Simphony/tree/main) | [video](https://youtu.be/QTG2-n-pWEI) |
+
 ## PyGame Learning Environment
 
 ### FlappyBird-v0
