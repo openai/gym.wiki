@@ -317,6 +317,16 @@ v1: Changed track completion logic and added domain randomization (0.24.0)
 
 ## MuJoCo
 
+### Inverted Pendulum
+
+<img align="right" width="200" src="https://gymnasium.farama.org/_images/inverted_pendulum.gif">
+
+This environment involves a cart that can be moved linearly, with a pole fixed on it at one end and having another end free. The cart can be pushed left or right, and the goal is to balance the pole on the top of the cart by applying forces on the cart.
+
+| User | Episode |100-Episode Average Score | Write-up | Video |
+| --- | --- | --- | --- | --- |
+| [timurgepard](https://github.com/timurgepard/Simphony/tree/main)| 56 | 1000.0 (Symphony🎹 ver 2.0)|[writeup](https://github.com/timurgepard/Simphony/tree/main)||
+
 ### Walker2d-v1 and Walker 2d-v2
 
 <img align="right" width="200" src="https://user-images.githubusercontent.com/8510097/31702336-36cd4606-b38b-11e7-9b59-4d5018de8572.PNG">
