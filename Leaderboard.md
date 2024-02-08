@@ -319,7 +319,7 @@ v1: Changed track completion logic and added domain randomization (0.24.0)
 
 ### Inverted Pendulum
 
-<img align="right" width="200" src="https://gymnasium.farama.org/_images/inverted_pendulum.gif">
+<img align="right" width="200" src="https://private-user-images.githubusercontent.com/13238473/303102750-acf047ee-224f-4ee0-9868-5dbb8506350a.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MDczMzIxMzIsIm5iZiI6MTcwNzMzMTgzMiwicGF0aCI6Ii8xMzIzODQ3My8zMDMxMDI3NTAtYWNmMDQ3ZWUtMjI0Zi00ZWUwLTk4NjgtNWRiYjg1MDYzNTBhLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDAyMDclMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwMjA3VDE4NTAzMlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTZmMTA0NWI1MGQ3YWExY2NkNDZiNzUzYjYzMTc5NzM0ZDdkYjNkYjBjYzc0MDVkZDE2ZTIyOWM0NGYwMTg2YzEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.2o5kFdYc-T1QneVkbEwmgT2Imlkb5KsjBjpRuv-S_TU">
 
 This environment involves a cart that can be moved linearly, with a pole fixed on it at one end and having another end free. The cart can be pushed left or right, and the goal is to balance the pole on the top of the cart by applying forces on the cart.
 
