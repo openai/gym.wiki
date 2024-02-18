@@ -215,6 +215,7 @@ Landing pad is always at coordinates (0,0). Coordinates are the first two number
 | [liu](https://github.com/createamind/DRL)    | 57 (Average:100)                  | [Write-up](https://github.com/createamind/DRL/tree/master/spinup/envs/LunarLander) |           |
 | [timurgepard](https://github.com/timurgepard)  | 90 (Symphony🎹 ver 2.1) | [writeup](https://github.com/timurgepard/Simphony)  | [video](https://youtu.be/7RA7GqHfdb0)| 
 | [BS Haney](https://github.com/Bhaney44)    | 100                  | [Write-up](https://github.com/Bhaney44/OpenAI_Lunar_Lander_B) | [YouTube](https://www.youtube.com/watch?v=vb15JFOEtLg) |
+| [timurgepard](https://github.com/timurgepard)  | 140 (Symphony🎹 ver 2.0) | [writeup](https://github.com/timurgepard/Simphony)  | [video](https://youtu.be/7RA7GqHfdb0)| 
 | [Mathias Åsberg 🔥](https://github.com/nextgrid/deep-learning-labs-openAI)        | 178                    | [writeup](https://github.com/nextgrid/deep-learning-labs-openAI/blob/main/lunarlandercontinues)  | [Video](https://www.youtube.com/watch?v=yhj-t5V9TkY)  |
 |[Nick Kaparinos](https://github.com/NickKaparinos) |300|[Write-up](https://github.com/NickKaparinos/OpenAI-Gym-Projects) |[gif](https://github.com/NickKaparinos/OpenAI-Gym-Projects/blob/master/Box2D/LunarLanderContinuous/results/gif.gif) |
 | [shnippi](https://github.com/shnippi)        | 422                    | [writeup](https://github.com/shnippi/GYM)  |       | 
