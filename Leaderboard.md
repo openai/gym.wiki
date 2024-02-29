@@ -237,7 +237,7 @@ Reward is given for moving forward, total 300+ points up to the far end. If the 
 
 | User | Version |Episodes before solve | Write-up  | Video | 
 |---|---|---|---|---| 
-| [timurgepard](https://github.com/timurgepard)| 3.0 | 27 (Symphony🎹 ver 3.0, no ep step limit)  | [writeup](https://github.com/timurgepard/Simphony/tree/main/3_0) | [video](https://youtu.be/j6QcECrFvX8) |
+| [timurgepard](https://github.com/timurgepard)| 3.0 | 28 (Symphony🎹 ver 3.0, no ep step limit)  | [writeup](https://github.com/timurgepard/Simphony/tree/main/3_0) | [video](https://youtu.be/j6QcECrFvX8) |
 | [timurgepard](https://github.com/timurgepard)| 3.0 | 40 (Symphony🎹 ver 2.0, no ep step limit)  | [writeup](https://github.com/timurgepard/Simphony/tree/main) | [video](https://youtu.be/j6QcECrFvX8) |
 |[Benjamin](https://github.com/Belon18) & [Thor](https://github.com/ThorKampOpstrup)| 3.0 | 57 (TRPO with OU action noise) |[writeup](https://github.com/ThorKampOpstrup/Project-in-Artificial-Intelligence-gym-challenge-) |  | 
 | [timurgepard](https://github.com/timurgepard)| 3.0 | 100 (Monte-Carlo🌊 & Temporal Difference🔥)| [writeup](https://github.com/timurgepard/uDDPG/tree/main) |  |
