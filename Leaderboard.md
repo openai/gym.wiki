@@ -30,7 +30,7 @@ A pole is attached by an un-actuated joint to a cart, which moves along a fricti
 | [Keavnn](https://github.com/StepNeverStop)        | 0                    | [writeup](https://github.com/StepNeverStop/RLs/tree/archived_gym_leaderboard/gym_Leaderboard/CartPole-v0)  |       |
 | [Shakti Kumar](https://github.com/shaktikshri)        | 0                    | [writeup](https://github.com/shaktikshri/adaptiveSystems/blob/master/RL_Benchmarks/README.md)  | [Video](https://github.com/shaktikshri/adaptiveSystems/blob/master/RL_Benchmarks/episode.gif)  |
 | [Mathias Åsberg 🔥](https://github.com/nextgrid/deep-learning-labs-openAI)        | 0                    | [writeup](https://github.com/nextgrid/deep-learning-labs-openAI/blob/main/cartpole/README.md)  | [Video](https://www.youtube.com/watch?v=a0oA5VmVFhQ&feature=youtu.be)  |
-| [Adrien Kegreisz ] (https://github.com/Adrienkgz) | 0 ( pre-trained q-network / Infinite Cartpole ) | [writeup](https://github.com/Adrienkgz/Projects/tree/main/CartpoleV1)|      |
+| [Adrien Kegreisz] (https://github.com/Adrienkgz) | 0 ( pre-trained q-network / Infinite Cartpole ) | [writeup](https://github.com/Adrienkgz/Projects/tree/main/CartpoleV1)|      |
 | [iRyanBell](https://github.com/iRyanBell)        | 2                    | [writeup](https://github.com/iRyanBell/dqn_cartpole/blob/master/cartpole.ipynb)  |       | 
 | [Adam](https://github.com/adamprice97)        | 3 (36)                    | [writeup](https://github.com/adamprice97/Control/blob/master/PSOCartpole.ipynb)  |       |
 | [Daniel Sallander](https://github.com/DanielSallander)        | 4                    | [writeup](https://github.com/DanielSallander/Cartpole-XGBoost/blob/master/Cartpole.ipynb)  |       |
